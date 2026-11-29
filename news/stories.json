@@ -12,33 +12,10 @@
      "summary": "Toll caps and road spending are the big freight issues in the Victorian election. Costings for the road plans are out.",
      "who": "Carriers paying Victorian tolls and anyone running Victorian roads.",
      "when": "",
-     "story": "Freight issues in the Victorian election centre on toll caps and road spending. Election costings set out each side's road spending plans. Our data does not give the toll cap amounts or which projects get funded.",
+     "story": "",
      "impact": "A toll cap would change the cost of runs that use Victorian toll roads. Fleet owners should read the costings and be ready to reprice contracts if tolls change.",
      "topic": "Fuel and costs",
      "outlets": 3,
-     "verified": false,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": []
-    }
-   ]
-  },
-  {
-   "slug": "2026-11-29-140-8-million-plan-to-flood-proof-an-interstate",
-   "first_day": "2026-11-29",
-   "updated_day": "2026-11-29",
-   "versions": [
-    {
-     "day": "2026-11-29",
-     "headline": "$140.8 million plan to flood proof an interstate freight route",
-     "summary": "A $140.8 million plan aims to flood proof a major interstate freight route.",
-     "who": "Linehaul operators who lose runs when that route floods.",
-     "when": "",
-     "story": "A $140.8 million plan aims to flood proof a major interstate freight route. Our data does not name the route. A concept design for a $141 million Newell Highway upgrade also came out yesterday. The figures are close, but our data does not say if they are the same project. The news lands while floods have the Calder shut in three places.",
-     "impact": "Flood closures cost carriers hours, as the Calder shows today. Watch for the route and the build timeline before planning around it.",
-     "topic": "Weather and disruption",
-     "outlets": 1,
      "verified": false,
      "sources": [
       "Industry report"
@@ -58,16 +35,19 @@
      "summary": "A concept design is out for a $141 million Newell Highway upgrade.",
      "who": "Melbourne to Brisbane linehaul and anyone running the Newell.",
      "when": "",
-     "story": "The concept design for a $141 million Newell Highway upgrade has been released. Our data does not say which section it covers or when work starts. The Newell carries the inland Melbourne to Brisbane run.",
+     "story": "The Newell carries the inland Melbourne to Brisbane run.\n\nA $140.8 million plan aims to flood proof a major interstate freight route. The news lands while floods have the Calder shut in three places.",
      "impact": "Newell operators should read the design to see which section it touches. Watch for work dates so you can plan around lane closures.",
      "topic": "Roads and infrastructure",
-     "outlets": 1,
+     "outlets": 2,
      "verified": false,
      "sources": [
       "Industry report"
      ],
      "ids": []
     }
+   ],
+   "aliases": [
+    "2026-11-29-140-8-million-plan-to-flood-proof-an-interstate"
    ]
   },
   {
@@ -81,7 +61,7 @@
      "summary": "Queensland has changed low loader access rules. The aim is to cut permit requirements.",
      "who": "Queensland low loader operators and the shippers who book them.",
      "when": "",
-     "story": "Queensland has changed access arrangements for low loaders. The goal is to cut the number of permits operators need. Our data does not list which routes or loads are covered.",
+     "story": "The goal is to cut the number of permits operators need.",
      "impact": "Fewer permits could mean less paperwork and quicker bookings for low loader work. Operators should check the new access terms before applying for their next permit.",
      "topic": "Rules and regulation",
      "outlets": 1,
@@ -104,7 +84,7 @@
      "summary": "Fair Work has stopped a rail freight disruption planned for the Christmas period.",
      "who": "Shippers and carriers relying on rail for Christmas freight.",
      "when": "",
-     "story": "Fair Work has stepped in to halt rail freight disruption over Christmas. Our data does not say which operator or which lines were involved. Our data does not give the details of the action either.",
+     "story": "",
      "impact": "Shippers who had planned to move rail freight onto road should check with their rail operator before changing bookings.",
      "topic": "Workforce",
      "outlets": 1,
@@ -127,7 +107,7 @@
      "summary": "The Transport Workers Union has warned of disruptions involving fuel and dangerous goods.",
      "who": "Fuel and dangerous goods carriers and their customers.",
      "when": "",
-     "story": "The Transport Workers Union has warned of possible disruptions involving fuel and dangerous goods. Our data does not say what is causing them or when they could start. The national diesel terminal gate price is 230.9 cents a litre, down 35.6 cents in 30 days.",
+     "story": "The national diesel terminal gate price is 230.9 cents a litre, down 35.6 cents in 30 days.",
      "impact": "If you carry fuel or dangerous goods, or depend on fuel deliveries, stay in touch with your supplier. Wait for detail before changing plans.",
      "topic": "Fuel and costs",
      "outlets": 1,
@@ -135,9 +115,7 @@
      "sources": [
       "Industry report"
      ],
-     "ids": [
-      "news-8157234978"
-     ]
+     "ids": []
     }
    ]
   },
@@ -152,7 +130,7 @@
      "summary": "Hino has issued a voluntary safety recall. The fault is the Takata airbag problem.",
      "who": "Fleets and owner drivers running Hino trucks.",
      "when": "Now",
-     "story": "Hino has issued a voluntary safety recall. It is tied to the Takata airbag issue. Our data does not say which models or build years are covered. Owners should get the detail from Hino or their dealer.",
+     "story": "Owners should get the detail from Hino or their dealer.",
      "impact": "Fleet managers should check every Hino on the books against the recall and book the work in. Plan cover for any unit that goes into the workshop.",
      "topic": "Safety and enforcement",
      "outlets": 1,
@@ -177,7 +155,7 @@
      "summary": "Penske Truck Leasing has launched in Tasmania.",
      "who": "Tasmanian operators who lease or hire trucks have another supplier.",
      "when": "Now",
-     "story": "Penske Truck Leasing has launched in Tasmania. Our data does not give pricing, fleet size or locations. It adds another leasing option in the state.",
+     "story": "It adds another leasing option in the state.",
      "impact": "Tasmanian fleets coming up to a lease renewal have another name to get a quote from. Compare prices before you renew.",
      "topic": "General",
      "outlets": 1,
@@ -202,7 +180,7 @@
      "summary": "Truck sales in Australia have fallen back to where they were in 2017.",
      "who": "Truck dealers, and fleets deciding when to buy new.",
      "when": "",
-     "story": "Australian truck sales have slumped to 2017 levels. Our data does not include the figures behind the fall or the reasons for it. Watch for the full numbers.",
+     "story": "Watch for the full numbers.",
      "impact": "Slow sales may leave dealers keener to deal. Fleets due to replace units could ask for sharper prices, but check the full figures first.",
      "topic": "General",
      "outlets": 1,
@@ -227,7 +205,7 @@
      "summary": "The Australian Trucking Association (ATA) election is giving owner drivers and small fleets a platform.",
      "who": "Owner drivers and small fleet owners who want a say in industry policy.",
      "when": "",
-     "story": "The Australian Trucking Association (ATA) is holding an election. It is being seen as a platform for owner drivers and small fleets. Our data does not name the candidates or give the voting dates.",
+     "story": "",
      "impact": "Small operators should find out who is standing and what they back. Your voice at the ATA shapes the policy you end up working under.",
      "topic": "Workforce",
      "outlets": 1,
@@ -252,7 +230,7 @@
      "summary": "Inflation and diesel costs top the list of challenges for Australian farmers. The national terminal gate average is 230.9 cents a litre.",
      "who": "Carriers hauling for farm customers, who may feel the pressure on rates.",
      "when": "",
-     "story": "Australian farmers rate inflation and diesel as their top challenges. The national average terminal gate price was 230.9 cents a litre on 27 November. That is up 32.2 per cent on 12 months ago. It is down 11.4 cents over 7 days and 35.6 cents over 30 days.",
+     "story": "The national average terminal gate price was 230.9 cents a litre on 27 November. That is up 32.2 per cent on 12 months ago. It is down 11.4 cents over 7 days and 35.6 cents over 30 days.",
      "impact": "Farm customers under cost pressure may push back on fuel levies. With diesel down 35.6 cents in 30 days, check your levy still matches the price.",
      "topic": "Fuel and costs",
      "outlets": 1,
