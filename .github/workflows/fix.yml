@@ -29,6 +29,8 @@ on:
     # Times are UTC and cannot follow daylight saving, so each Sydney time is listed at both offsets and the code
     # checks whether it is really time. GitHub can start a timed job 5 to 20 minutes late, so builds start early and
     # nothing is set for minute 0.
+    # If the Actions tab shows no "Scheduled" runs at all, GitHub has not registered this list: an edit to this file
+    # registers it again (30 Nov 2026: no timed run happened in the first six hours).
     - cron: "7 * * * *"            # hourly: collect only
     - cron: "40 8,9 * * *"         # 19:40 Sydney: draft tomorrow's industry news
     - cron: "15 17,18 * * *"       # 04:15 Sydney: build the Daily FIX
