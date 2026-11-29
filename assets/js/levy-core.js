@@ -69,11 +69,14 @@
 
   /* ---------- the levy ----------
      input: { series, calcDate, baseDate, basePrice (optional, c/L inc GST),
+              curPrice (optional, c/L inc GST: the price paid now, for levies that follow the RETAIL price),
               days (7|14|30), window ('match'|'day'), basis ('ex'|'net'|'inc'),
               weight (percent), rate ($, optional), lp100 (L/100 km, optional) } */
   function compute(i) {
     const days = +i.days || 30;
-    const curInc = i.window === 'day' ? priceAt(i.series, i.calcDate) : avgTo(i.series, i.calcDate, days);
+    /* Retail levies: the user types today's pump price, so the published wholesale series is not used for "now". */
+    const curManual = i.curPrice != null && i.curPrice !== '' && +i.curPrice > 0;
+    const curInc = curManual ? +i.curPrice : (i.window === 'day' ? priceAt(i.series, i.calcDate) : avgTo(i.series, i.calcDate, days));
     const manual = i.basePrice != null && i.basePrice !== '' && +i.basePrice > 0;
     const baseInc = manual ? +i.basePrice
       : (i.window === 'day' ? priceAt(i.series, i.baseDate) : avgTo(i.series, i.baseDate, days));
@@ -86,7 +89,7 @@
     const pct = diff / base;
     const levy = pct * w;
     const out = {
-      curInc, baseInc, cur, base, diff, pct, weight: w, levy, manual, days,
+      curInc, baseInc, cur, base, diff, pct, weight: w, levy, manual, curManual, days,
       ftcCur: taxAt(i.calcDate), ftcBase: taxAt(baseTaxDate)
     };
     if (+i.rate > 0) { out.rate = +i.rate; out.levyDollars = out.rate * levy; out.total = out.rate + out.levyDollars; }

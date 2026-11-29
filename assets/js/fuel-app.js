@@ -9,7 +9,9 @@
   const $ = id => document.getElementById(id);
   const $$ = sel => [...document.querySelectorAll(sel)];
   const STORE = 'fx_levy_v2';
-  const DEF = { city: 'National', base: '12m', bp: '', bpg: 'inc', w: 30, freq: 30, basis: 'ex', win: 'match', cd: '', rate: '1000', lp: '', range: 12 };
+  /* pt = price type: 'tgp' (terminal gate price, the wholesale price AIP publishes daily) or 'retail' (the pump price the
+     user pays; np is that price, typed in, because there is no national retail feed in the page yet). */
+  const DEF = { city: 'National', base: '12m', bp: '', bpg: 'inc', w: 30, freq: 30, basis: 'ex', win: 'match', cd: '', rate: '1000', lp: '', range: 12, pt: 'tgp', np: '' };
   const W_PRESETS = [30, 25, 15];       /* FTL / linehaul, LTL / regional, local / metro */
   const BASIS = { ex: 'ex GST', net: 'after fuel tax credit', inc: 'inc GST' };
   const FREQ = { 7: 'weekly', 14: 'fortnightly', 30: 'monthly', 91: 'quarterly' };
@@ -31,6 +33,7 @@
     if (!BASIS[S.basis]) S.basis = DEF.basis;
     if (!FREQ[S.freq]) S.freq = DEF.freq;
     if (S.bpg !== 'ex') S.bpg = 'inc';
+    if (S.pt !== 'retail') S.pt = 'tgp';
     UI.wCustom = !W_PRESETS.includes(+S.w);
     UI.baseDate = /^\d{4}-/.test(S.base);
   })();
@@ -57,14 +60,17 @@
   }
   /* The base price people type: dollars a litre ($1.20) or cents a litre (120), with or without GST.
      Returned as cents a litre including GST, the unit the price data uses. */
-  function bpCents() {
-    const v = parseFloat(String(S.bp).replace(/[$,\s]/g, '').replace(/c(\/?l)?$/i, ''));
+  function cents(txt) {
+    const v = parseFloat(String(txt).replace(/[$,\s]/g, '').replace(/c(\/?l)?$/i, ''));
     if (!(v > 0)) return null;
     const c = v < 10 ? v * 100 : v;
     return S.bpg === 'ex' ? c * (1 + L.GST) : c;
   }
+  const bpCents = () => cents(S.bp);
+  const npCents = () => cents(S.np);            /* the retail price paid now */
+  const retail = () => S.pt === 'retail';
   const inputs = over => Object.assign({
-    series: series(), calcDate: calcDate(), baseDate: baseDate(), basePrice: S.bp === '' ? '' : bpCents(),
+    series: series(), calcDate: calcDate(), baseDate: baseDate(), basePrice: S.bp === '' ? '' : bpCents(), curPrice: retail() ? npCents() : '',
     days: S.freq, window: S.win, basis: S.basis, weight: S.w, rate: S.rate, lp100: S.lp
   }, over || {});
 
@@ -81,6 +87,11 @@
   function syncControls() {
     $$('input[name=freq]').forEach(r => { r.checked = +r.value === +S.freq; });
     $$('input[name=bpg]').forEach(r => { r.checked = r.value === S.bpg; });
+    $$('input[name=pt]').forEach(r => { r.checked = r.value === S.pt; });
+    $('retailBox').hidden = !retail(); setVal('nowprice', S.np);
+    $('baseOr').hidden = $('baseChips').hidden = retail();          /* the date shortcuts read the wholesale series */
+    $('bpLbl').textContent = retail() ? 'Retail diesel price in your rates, a litre' : 'Diesel price in your rates, a litre';
+    $('histBox').hidden = retail();
     $('freqWarn').hidden = +S.freq !== 91;
     $$('input[name=basis]').forEach(r => { r.checked = r.value === S.basis; });
     $$('input[name=win]').forEach(r => { r.checked = r.value === S.win; });
@@ -92,7 +103,7 @@
     press('#cityChips [data-city]', b => b.dataset.city === S.city);
     press('#lpChips [data-lp]', b => String(b.dataset.lp) === String(S.lp));
     press('#rangeChips [data-r]', b => +b.dataset.r === +S.range);
-    $('baseDateBox').hidden = !UI.baseDate || !!S.bp;
+    $('baseDateBox').hidden = retail() || !UI.baseDate || !!S.bp;
     $('wBox').hidden = !UI.wCustom;
     const adv = [BASIS[S.basis], S.win === 'day' ? 'exact day' : null, S.cd ? 'as at ' + D(calcDate()) : null].filter(Boolean);
     $('advSum').textContent = adv.join(', ');
@@ -106,9 +117,13 @@
     $('cityname').textContent = CITY(S.city);
     const wBad = !(S.w >= 1 && S.w <= 80);
     $('wErr').textContent = wBad ? 'Enter a figure between 1% and 80%.' : '';
-    const bc = bpCents(), bpBad = S.bp !== '' && !(bc >= 30 && bc <= 500);
-    $('baseErr').textContent = bpBad ? 'Enter the price as dollars a litre ($1.20) or cents a litre (120).' : (!S.bp && bd >= cd ? 'That date is not before today’s prices. Pick an earlier date.' : '');
-    const r = wBad || bpBad ? null : L.compute(inputs());
+    const bc = bpCents(), nc = npCents();
+    const bpBad = (S.bp !== '' && !(bc >= 30 && bc <= 500)) || (retail() && S.bp === '');
+    const npBad = retail() && !(nc >= 30 && nc <= 500);
+    $('baseErr').textContent = retail() && S.bp === '' ? 'Enter the retail price that was built into your rates.'
+      : bpBad ? 'Enter the price as dollars a litre ($1.20) or cents a litre (120).' : (!S.bp && bd >= cd ? 'That date is not before today’s prices. Pick an earlier date.' : '');
+    $('npErr').textContent = npBad ? (S.np === '' ? 'Enter the retail price you pay now.' : 'Enter the price as dollars a litre ($2.05) or cents a litre (205).') : '';
+    const r = wBad || bpBad || npBad ? null : L.compute(inputs());
     last = r;
     syncControls(); save();
     if (!r) { $('levy').textContent = '–'; $('barLevy').textContent = '–'; $('jobOut').textContent = ''; return; }
@@ -122,7 +137,7 @@
 
     /* the same levy one review period earlier, so people can see the trend */
     const prevDate = L.addDays(cd, -S.freq);
-    const prev = prevDate >= first() ? L.compute(inputs({ calcDate: prevDate })) : null;
+    const prev = !retail() && prevDate >= first() ? L.compute(inputs({ calcDate: prevDate })) : null;
     if (prev) {
       const dv = (r.levy - prev.levy) * 100, up = dv > 0.005, down = dv < -0.005;
       $('delta').innerHTML = 'Last ' + PERIOD[S.freq] + ' it was ' + pct(prev.levy) +
@@ -134,8 +149,9 @@
     $('nowP').textContent = r.curInc.toFixed(1);
     $('thenLbl').textContent = r.manual ? 'In your rates' : 'When your rates were set';
     $('thenD').textContent = r.manual ? (S.bpg === 'ex' ? 'your figure, plus GST' : 'your figure') : D(bd);
-    $('nowD').textContent = D(cd);
-    $('boardCap').textContent = 'Wholesale diesel, cents a litre inc GST, ' + CITY(S.city) + (S.win === 'day' ? '' : ', ' + FREQ[S.freq] + ' average') + '. ' +
+    $('nowD').textContent = retail() ? 'your pump price' : D(cd);
+    $('boardCap').textContent = (retail() ? 'Retail diesel (the pump price), cents a litre inc GST, your own figures. '
+      : 'Terminal gate price (wholesale diesel), cents a litre inc GST, ' + CITY(S.city) + (S.win === 'day' ? '' : ', ' + FREQ[S.freq] + ' average') + '. ') +
       (r.diff >= 0 ? 'Up ' : 'Down ') + Math.abs(r.curInc - r.baseInc).toFixed(1) + 'c.';
 
     const rate = +S.rate;
@@ -149,14 +165,15 @@
 
     const win = S.win === 'day' ? 'price on the day' : FREQ[S.freq] + ' average';
     const rows = [
-      ['Diesel now, ' + win + ' to ' + D(cd) + ', ' + BASIS[S.basis], cpl(r.cur)],
+      [(retail() ? 'Retail diesel now, your figure' : 'Diesel now, terminal gate price, ' + win + ' to ' + D(cd)) + ', ' + BASIS[S.basis], cpl(r.cur)],
       ['Diesel in your rates, ' + (r.manual ? 'your figure' : win + ' to ' + D(bd)) + ', ' + BASIS[S.basis], cpl(r.base)],
       ['Change', (r.diff >= 0 ? '+' : '') + r.diff.toFixed(1) + ' c/L, which is ' + (r.pct >= 0 ? '+' : '') + (r.pct * 100).toFixed(2) + '%'],
       ['Fuel share of your costs', (r.weight * 100).toFixed(1) + '%'],
       ['Fuel levy = ' + (r.pct * 100).toFixed(2) + '% × ' + (r.weight * 100).toFixed(1) + '%', txt]
     ];
     $('workings').innerHTML = rows.map((x, i) => '<li' + (i === rows.length - 1 ? ' class="total"' : '') + '><span>' + x[0] + '</span><b>' + x[1] + '</b></li>').join('');
-    let note = 'Prices are Australian Institute of Petroleum terminal gate prices, the wholesale price published every business day. Ex GST divides the published price by 1.1.';
+    let note = retail() ? 'Prices are the retail (pump) prices you entered: the price in your rates and the price you pay now. Ex GST divides each price by 1.1.'
+      : 'Prices are Australian Institute of Petroleum terminal gate prices, the wholesale price published every business day. Ex GST divides the published price by 1.1.';
     if (S.basis === 'net') {
       note += ' Fuel tax credit taken off: ' + r.ftcBase.ftc + ' c/L at the base date, ' + r.ftcCur.ftc + ' c/L now.';
       if (r.ftcBase.check || r.ftcCur.check) note += ' Rates before 3 Aug 2026 are excise less road user charge; confirm them with the ATO.';
@@ -240,6 +257,8 @@
   }));
   on('basedate', 'change', e => { if (e.target.value) { S.base = e.target.value; render(); } });
   on('baseprice', 'input', e => { S.bp = e.target.value; soon(); });
+  on('nowprice', 'input', e => { S.np = e.target.value; soon(); });
+  $$('input[name=pt]').forEach(r => r.addEventListener('change', e => { S.pt = e.target.value; render(); if (retail() && !S.np) $('nowprice').focus(); track('Price type', { type: S.pt }); }));
   $$('#wChips [data-w]').forEach(b => b.addEventListener('click', () => {
     if (b.dataset.w === 'custom') { UI.wCustom = true; render(); $('weight').focus(); }
     else { UI.wCustom = false; S.w = +b.dataset.w; render(); }
@@ -259,14 +278,14 @@
   on('lp100', 'input', e => { S.lp = e.target.value; soon(); });
   $$('#lpChips [data-lp]').forEach(b => b.addEventListener('click', () => { S.lp = b.dataset.lp; render(); }));
   $$('#rangeChips [data-r]').forEach(b => b.addEventListener('click', () => { S.range = +b.dataset.r; render(); }));
-  on('reset', 'click', () => { Object.assign(S, DEF); UI.wCustom = UI.baseDate = false; $('baseprice').value = ''; render(); toast('Back to the defaults'); });
+  on('reset', 'click', () => { Object.assign(S, DEF); UI.wCustom = UI.baseDate = false; $('baseprice').value = ''; $('nowprice').value = ''; render(); toast('Back to the defaults'); });
   if (S.lp) $('kmBox').open = true;
 
   /* ---------- send, copy, customer letter ---------- */
   function summary() {
     if (!last) return '';
     return 'Fuel levy ' + pct(last.levy) + '. Diesel ' + last.curInc.toFixed(1) + 'c/L now vs ' + last.baseInc.toFixed(1) + 'c/L in our rates (' +
-      CITY(S.city) + ' wholesale, ' + FREQ[S.freq] + ' review to ' + D(calcDate()) + '), fuel ' + (last.weight * 100).toFixed(0) + '% of costs.';
+      (retail() ? 'retail price, ' + FREQ[S.freq] + ' review' : CITY(S.city) + ' terminal gate price, ' + FREQ[S.freq] + ' review to ' + D(calcDate())) + '), fuel ' + (last.weight * 100).toFixed(0) + '% of costs.';
   }
   let tt; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2400); }
   async function copy(text, msg) {
