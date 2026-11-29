@@ -1,0 +1,150 @@
+# FREIGHTIX timer.
+#
+# This file only keeps time. On each tick it fetches the private code (jamieparknz/freightrix) and runs one script from
+# it, network-watch/runner.sh, which decides what is due, builds it, and publishes this website. Nothing that decides
+# what readers see lives here.
+#
+# Why here: GitHub runs timed jobs free of charge in public repositories, and this is the public one.
+#
+# This repository is public, so this job's log is public too. runner.sh therefore prints one short status line per
+# step and nothing else. The full detail goes to a private log kept with the code.
+#
+# Until the CODE_REPO_TOKEN secret is added the job does nothing and says so.
+#
+# Secrets (Settings > Secrets and variables > Actions > Secrets):
+#   CODE_REPO_TOKEN            required. A fine grained token for jamieparknz/freightrix only, Contents: read and write.
+#   CLAUDE_CODE_OAUTH_TOKEN    the writer. From `claude setup-token` (uses the Claude subscription, no API credit).
+#                              Without it, or ANTHROPIC_API_KEY, the editions are the plain version with no written stories.
+#   ANTHROPIC_API_KEY          optional. If set it is used instead of the token above.
+#   ELEVENLABS_API_KEY         optional. Without it no new audio episode is made.
+#   SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, EDITOR_KEY, EDITOR_EMAILS    needed before any email is sent.
+#   BEEHIIV_API_KEY            optional, with the variable NEWSLETTER_VIA=beehiiv.
+# Variables (same page, Variables tab), all optional:
+#   LIVE_SENDS=1 sends subscriber emails. FROM_EMAIL, SITE_URL, SENDER_IDENTITY, REVIEW_REQUIRED, REVIEW_MODE,
+#   FREIGHTRIX_INDEX, FREIGHTRIX_CLI_MODEL, NEWSLETTER_VIA, BEEHIIV_PUBLICATION_ID, BEEHIIV_CAN_POST.
+name: FIX editions
+
+on:
+  schedule:
+    # Times are UTC and cannot follow daylight saving, so each Sydney time is listed at both offsets and the code
+    # checks whether it is really time. GitHub can start a timed job 5 to 20 minutes late, so builds start early and
+    # nothing is set for minute 0.
+    - cron: "7 * * * *"            # hourly: collect only
+    - cron: "40 8,9 * * *"         # 19:40 Sydney: draft tomorrow's industry news
+    - cron: "15 17,18 * * *"       # 04:15 Sydney: build the Daily FIX
+    - cron: "55 17,18 * * *"       # 04:55 Sydney: send the Daily FIX, refresh the website for 05:00
+    - cron: "40 18,19 * * *"       # 05:40 Sydney: build the Linehaul AM Briefing
+    - cron: "56 18,19 * * *"       # 05:56 Sydney: send it, refresh the website for 06:00
+    - cron: "45 22,23 * * *"       # 09:45 Sydney: build the 10:00 urgent update
+    - cron: "56 22,23 * * *"       # 09:56 Sydney: send it if required, refresh the website for 10:00
+    - cron: "45 2,3 * * *"         # 13:45 Sydney: build the 14:00 urgent update
+    - cron: "56 2,3 * * *"         # 13:56 Sydney: send it if required, refresh the website for 14:00
+    - cron: "40 4,5 * * *"         # 15:40 Sydney: build the Linehaul PM Briefing
+    - cron: "56 4,5 * * *"         # 15:56 Sydney: send it, refresh the website for 16:00
+    - cron: "33 6,7 * * 1"         # Monday 17:30 Sydney: draft the Weekly FIX
+    - cron: "56 8,9 * * 1"         # Monday 19:56 Sydney: send the Weekly FIX, refresh the website for 20:00
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "site = collect and publish the website now. schedule = do whatever is due right now."
+        type: choice
+        default: site
+        options: [site, schedule, collect, build, send]
+
+concurrency:
+  group: fix-editions            # one run at a time: they share the history
+  cancel-in-progress: false
+
+permissions:
+  contents: write                # publish the built website to this repository
+  pages: write                   # ask GitHub Pages to rebuild after a publish
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Is the timer set up?
+        id: setup
+        env:
+          CODE_REPO_TOKEN: ${{ secrets.CODE_REPO_TOKEN }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$CODE_REPO_TOKEN" ]; then echo "Not set up yet: add the CODE_REPO_TOKEN secret. Nothing was run."; exit 0; fi
+          echo "ready=1" >> "$GITHUB_OUTPUT"
+          if [ -z "$ANTHROPIC_API_KEY" ] && [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "cli=1" >> "$GITHUB_OUTPUT"; fi
+
+      # Official GitHub actions, pinned to an exact commit so a changed tag cannot change what runs here.
+      - name: This website
+        if: steps.setup.outputs.ready == '1'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1        # v7
+        with: { path: site, persist-credentials: false }
+
+      - name: The private code
+        if: steps.setup.outputs.ready == '1'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1        # v7
+        with: { repository: jamieparknz/freightrix, token: "${{ secrets.CODE_REPO_TOKEN }}", path: code, persist-credentials: false }
+
+      - if: steps.setup.outputs.ready == '1'
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0    # v7
+        with: { python-version: "3.12" }
+
+      - name: Tools
+        if: steps.setup.outputs.ready == '1'
+        run: |
+          pip install -q -r code/requirements.txt
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+
+      - if: steps.setup.outputs.cli == '1'
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1      # v7
+        with: { node-version: "22" }
+
+      - name: The writer (Claude command line, signed in with the subscription token)
+        if: steps.setup.outputs.cli == '1'
+        run: |
+          npm install -g --silent @anthropic-ai/claude-code@2.1.332 || npm install -g --silent @anthropic-ai/claude-code \
+            || echo "The writer could not be installed: this run makes the plain editions."
+
+      - name: Run
+        id: run
+        if: steps.setup.outputs.ready == '1'
+        env:
+          JOB: ${{ github.event_name == 'schedule' && 'schedule' || inputs.job }}
+          SITE_DIR: ${{ github.workspace }}/site
+          DATA_DIR: ${{ runner.temp }}/fix-data
+          DATA_PUSH_URL: https://x-access-token:${{ secrets.CODE_REPO_TOKEN }}@github.com/jamieparknz/freightrix.git
+          SITE_PUSH_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FREIGHTRIX_FORCE_API: "1"
+          FREIGHTRIX_CLI_MODEL: ${{ vars.FREIGHTRIX_CLI_MODEL }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL || 'https://nhgewidrqosscmjqyesz.supabase.co' }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EDITOR_KEY: ${{ secrets.EDITOR_KEY }}
+          EDITOR_EMAILS: ${{ secrets.EDITOR_EMAILS || vars.EDITOR_EMAILS }}
+          BEEHIIV_API_KEY: ${{ secrets.BEEHIIV_API_KEY }}
+          FROM_EMAIL: ${{ vars.FROM_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SENDER_IDENTITY: ${{ vars.SENDER_IDENTITY }}
+          FREIGHTRIX_API_URL: ${{ vars.FREIGHTRIX_API_URL || 'https://nhgewidrqosscmjqyesz.supabase.co/functions/v1/api' }}
+          FREIGHTRIX_DOMAIN: ${{ vars.FREIGHTRIX_DOMAIN || 'freightix.co' }}
+          FREIGHTRIX_INDEX: ${{ vars.FREIGHTRIX_INDEX }}
+          FREIGHTRIX_SUPABASE_KEY: ${{ vars.FREIGHTRIX_SUPABASE_KEY }}
+          REVIEW_REQUIRED: ${{ vars.REVIEW_REQUIRED }}
+          REVIEW_MODE: ${{ vars.REVIEW_MODE }}
+          NEWSLETTER_VIA: ${{ vars.NEWSLETTER_VIA }}
+          BEEHIIV_PUBLICATION_ID: ${{ vars.BEEHIIV_PUBLICATION_ID }}
+          BEEHIIV_CAN_POST: ${{ vars.BEEHIIV_CAN_POST }}
+          LIVE_SENDS: ${{ vars.LIVE_SENDS }}
+        run: bash code/network-watch/runner.sh "$JOB"
+
+      # A publish is a push to main, which GitHub Pages picks up. This asks for the rebuild as well, in case a push made
+      # by a workflow does not start one.
+      - name: Ask GitHub Pages to rebuild
+        if: steps.run.outputs.published == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent && echo "pages rebuild requested" || echo "pages rebuild not requested (the push usually starts one by itself)"
