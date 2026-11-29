@@ -2,7 +2,7 @@
   "name": "FREIGHTIX",
   "short_name": "FREIGHTIX",
   "description": "Australian freight intelligence: road and linehaul disruptions, fuel and freight news.",
-  "start_url": "index.html",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0A1630",
   "theme_color": "#0A1630",
