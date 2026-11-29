@@ -8,10 +8,13 @@
   const L = window.Levy;
   const $ = id => document.getElementById(id);
   const $$ = sel => [...document.querySelectorAll(sel)];
-  const STORE = 'fx_levy_v2';
+  const STORE = 'fx_levy_v3';      /* v3 (29 Nov 2026): the calculator starts blank, so answers saved by the old pre-filled version are not read */
   /* pt = price type: 'tgp' (terminal gate price, the wholesale price AIP publishes daily) or 'retail' (the pump price the
      user pays; np is that price, typed in, because there is no national retail feed in the page yet). */
-  const DEF = { city: 'National', base: '12m', bp: '', bpg: 'inc', w: 30, freq: 30, basis: 'ex', win: 'match', cd: '', rate: '1000', lp: '', range: 12, pt: 'tgp', np: '' };
+  /* Reader feedback, 29 Nov 2026: the calculator starts BLANK. Nothing is pre-filled or pre-selected for the five
+     questions (price type, base price, fuel weighting, location, period) or the job price, so the first figure a
+     person sees is worked out from their own numbers, never from ours. '' means "not answered yet". */
+  const DEF = { city: '', base: '', bp: '', bpg: 'inc', w: '', freq: '', basis: 'ex', win: 'match', cd: '', rate: '', lp: '', range: 12, pt: '', np: '' };
   const W_PRESETS = [30, 25, 15];       /* FTL / linehaul, LTL / regional, local / metro */
   const BASIS = { ex: 'ex GST', net: 'after fuel tax credit', inc: 'inc GST' };
   const FREQ = { 7: 'weekly', 14: 'fortnightly', 30: 'monthly', 91: 'quarterly' };
@@ -28,25 +31,27 @@
     Object.assign(S, saved);
     const q = new URLSearchParams(location.search);
     Object.keys(DEF).forEach(k => { if (q.has(k)) S[k] = q.get(k); });
-    S.w = +S.w || DEF.w; S.freq = +S.freq || DEF.freq; S.range = +S.range;
-    if (!F.daily[S.city]) S.city = DEF.city;
+    S.w = S.w === '' || S.w == null || isNaN(+S.w) ? '' : +S.w;
+    S.freq = FREQ[+S.freq] ? +S.freq : '';
+    S.range = isNaN(+S.range) ? DEF.range : +S.range;
+    if (!F.daily[S.city]) S.city = '';
     if (!BASIS[S.basis]) S.basis = DEF.basis;
-    if (!FREQ[S.freq]) S.freq = DEF.freq;
     if (S.bpg !== 'ex') S.bpg = 'inc';
-    if (S.pt !== 'retail') S.pt = 'tgp';
-    UI.wCustom = !W_PRESETS.includes(+S.w);
+    if (S.pt !== 'retail' && S.pt !== 'tgp') S.pt = '';
+    if (S.base && !/^(\d+m|fwc|\d{4}-\d{2}-\d{2})$/.test(S.base)) S.base = '';
+    UI.wCustom = S.w !== '' && !W_PRESETS.includes(+S.w);
     UI.baseDate = /^\d{4}-/.test(S.base);
   })();
   function save() {
     const q = new URLSearchParams();
-    Object.keys(DEF).forEach(k => { if (S[k] !== '' && String(S[k]) !== String(DEF[k])) q.set(k, S[k]); });
+    Object.keys(DEF).forEach(k => { if (S[k] !== '' && S[k] === S[k] && String(S[k]) !== String(DEF[k])) q.set(k, S[k]); });   /* S[k] === S[k] skips NaN */
     try { history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash); } catch (_) {}
     try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (_) {}
   }
   const shareUrl = () => location.href.split('#')[0];
 
   /* ---------- data helpers ---------- */
-  const series = () => F.daily[S.city];
+  const series = () => F.daily[S.city || 'National'];      /* the charts show Australia-wide until a location is picked */
   const first = () => series()[0][0];
   const latest = () => series()[series().length - 1][0];
   const clampDate = d => (!d ? latest() : d < first() ? first() : d > latest() ? latest() : d);
@@ -114,19 +119,41 @@
   function render() {
     const cd = calcDate(), bd = baseDate();
     $('dataDate').textContent = D(latest());
-    $('cityname').textContent = CITY(S.city);
-    const wBad = !(S.w >= 1 && S.w <= 80);
+    $('cityname').textContent = CITY(S.city || 'National');
+    /* What is still to answer. Nothing is worked out until all five are in. */
+    const todo = [];
+    if (!S.pt) todo.push('price type');
+    if (S.bp === '' && (retail() || !S.base)) todo.push('base price');
+    if (S.w === '') todo.push('fuel weighting');
+    if (!S.city) todo.push('location');
+    if (!S.freq) todo.push('calculation period');
+    const wBad = S.w !== '' && !(S.w >= 1 && S.w <= 80);
     $('wErr').textContent = wBad ? 'Enter a figure between 1% and 80%.' : '';
     const bc = bpCents(), nc = npCents();
-    const bpBad = (S.bp !== '' && !(bc >= 30 && bc <= 500)) || (retail() && S.bp === '');
+    const bpBad = S.bp !== '' && !(bc >= 30 && bc <= 500);
     const npBad = retail() && !(nc >= 30 && nc <= 500);
-    $('baseErr').textContent = retail() && S.bp === '' ? 'Enter the retail price that was built into your rates.'
-      : bpBad ? 'Enter the price as dollars a litre ($1.20) or cents a litre (120).' : (!S.bp && bd >= cd ? 'That date is not before today’s prices. Pick an earlier date.' : '');
-    $('npErr').textContent = npBad ? (S.np === '' ? 'Enter the retail price you pay now.' : 'Enter the price as dollars a litre ($2.05) or cents a litre (205).') : '';
-    const r = wBad || bpBad || npBad ? null : L.compute(inputs());
+    $('baseErr').textContent = bpBad ? 'Enter the price as dollars a litre ($1.20) or cents a litre (120).'
+      : (!S.bp && S.base && bd >= cd ? 'That date is not before today’s prices. Pick an earlier date.' : '');
+    $('npErr').textContent = npBad && S.np !== '' ? 'Enter the price as dollars a litre ($2.05) or cents a litre (205).' : '';
+    const r = todo.length || wBad || bpBad || npBad ? null : L.compute(inputs());
     last = r;
     syncControls(); save();
-    if (!r) { $('levy').textContent = '–'; $('barLevy').textContent = '–'; $('jobOut').textContent = ''; return; }
+    $$('[data-act]').forEach(b => { b.disabled = !r; });          /* nothing to send or print until there is a levy */
+    $('answer').classList.toggle('empty', !r);
+    if (!r) {
+      const done = 5 - todo.length;
+      $('levy').textContent = '%'; $('barLevy').textContent = '%';      /* blank: no figure until the five answers are in */ $('levy').classList.remove('neg'); lastShown = null;
+      $('delta').textContent = todo.length === 5 ? 'Answer the five questions and your levy appears here.'
+        : todo.length ? done + ' of 5 answered. Still to do: ' + todo.join(', ') + '.'
+        : retail() && S.np === '' ? 'Enter the retail price you pay now.' : 'Check the figure marked in red.';
+      $('jobOut').textContent = ''; $('kmOut').textContent = '';
+      $('thenP').textContent = '\u00a0'; $('nowP').textContent = '\u00a0'; $('thenD').textContent = ''; $('nowD').textContent = '';
+      $('thenLbl').textContent = 'When your rates were set';
+      $('boardCap').textContent = 'Diesel, cents a litre inc GST';
+      $('workings').innerHTML = ''; $('taxNote').textContent = '';
+      drawPrice(null); $('hist').innerHTML = '';
+      return;
+    }
 
     const txt = pct(r.levy);
     const big = $('levy');
@@ -223,14 +250,14 @@
   function drawPrice(r) {
     let s = series();
     if (S.range > 0) { const from = L.addMonths(latest(), -S.range); s = s.filter(p => p[0] >= from); }
-    const base = r.baseInc, vals = s.map(p => p[1]);
+    const vals = s.map(p => p[1]), base = r ? r.baseInc : vals[vals.length - 1];      /* no answer yet: the price line alone */
     const lo = Math.min(...vals, base), hi = Math.max(...vals, base), pad = (hi - lo) * 0.08 || 5;
     plot($('chart'), {
-      h: 230, data: s, min: lo - pad, max: hi + pad, label: 'Diesel price, ' + CITY(S.city),
+      h: 230, data: s, min: lo - pad, max: hi + pad, label: 'Diesel price, ' + CITY(S.city || 'National'),
       tick: t => t.toFixed(0) + 'c', fmt: v => v.toFixed(1) + 'c a litre',
       marks: (x, y) => '<polyline fill="none" stroke="#0A8FA3" stroke-width="2.5" stroke-linejoin="round" points="' + s.map((p, i) => x(i).toFixed(1) + ',' + y(p[1]).toFixed(1)).join(' ') + '"/>' +
-        '<line x1="40" x2="100%" y1="' + y(base) + '" y2="' + y(base) + '" stroke="#5A8F00" stroke-width="2" stroke-dasharray="6 4"/>' +
-        '<text x="46" y="' + (y(base) - 7) + '" font-size="12.5" font-weight="700" fill="#3E6B00">in your rates: ' + base.toFixed(1) + 'c</text>'
+        (!r ? '' : '<line x1="40" x2="100%" y1="' + y(base) + '" y2="' + y(base) + '" stroke="#5A8F00" stroke-width="2" stroke-dasharray="6 4"/>' +
+        '<text x="46" y="' + (y(base) - 7) + '" font-size="12.5" font-weight="700" fill="#3E6B00">in your rates: ' + base.toFixed(1) + 'c</text>')
     });
   }
   function drawHist() {
@@ -252,7 +279,7 @@
   $$('#cityChips [data-city]').forEach(b => b.addEventListener('click', () => { S.city = b.dataset.city; render(); }));
   $$('#baseChips [data-base]').forEach(b => b.addEventListener('click', () => {
     S.bp = ''; $('baseprice').value = '';
-    if (b.dataset.base === 'date') { UI.baseDate = true; S.base = baseDate(); render(); $('basedate').focus(); }
+    if (b.dataset.base === 'date') { UI.baseDate = true; S.base = /^\d{4}-/.test(S.base) ? S.base : ''; render(); $('basedate').focus(); }
     else { UI.baseDate = false; S.base = b.dataset.base; render(); }
   }));
   on('basedate', 'change', e => { if (e.target.value) { S.base = e.target.value; render(); } });
@@ -278,7 +305,11 @@
   on('lp100', 'input', e => { S.lp = e.target.value; soon(); });
   $$('#lpChips [data-lp]').forEach(b => b.addEventListener('click', () => { S.lp = b.dataset.lp; render(); }));
   $$('#rangeChips [data-r]').forEach(b => b.addEventListener('click', () => { S.range = +b.dataset.r; render(); }));
-  on('reset', 'click', () => { Object.assign(S, DEF); UI.wCustom = UI.baseDate = false; $('baseprice').value = ''; $('nowprice').value = ''; render(); toast('Back to the defaults'); });
+  on('reset', 'click', () => {
+    Object.assign(S, DEF); UI.wCustom = UI.baseDate = false;
+    ['baseprice', 'nowprice', 'rate', 'weight', 'lp100', 'fuelcost', 'totcost', 'basedate'].forEach(id => { $(id).value = ''; });
+    render(); toast('Cleared. Fill in your numbers.');
+  });
   if (S.lp) $('kmBox').open = true;
 
   /* ---------- send, copy, customer letter ---------- */
@@ -345,6 +376,6 @@
   const age = (Date.now() - Date.parse(latest() + 'T00:00:00Z')) / 864e5;
   if (age > 7) { $('stale').hidden = false; $('stale').textContent = 'Heads up: the latest prices are ' + Math.floor(age) + ' days old'; }
 
-  let rw; if (window.ResizeObserver) new ResizeObserver(() => { clearTimeout(rw); rw = setTimeout(() => last && (drawPrice(last), drawHist()), 100); }).observe($('chart'));
+  let rw; if (window.ResizeObserver) new ResizeObserver(() => { clearTimeout(rw); rw = setTimeout(() => { drawPrice(last); if (last) drawHist(); }, 100); }).observe($('chart'));
   render();
 })();

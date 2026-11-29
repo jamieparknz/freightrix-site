@@ -23,6 +23,12 @@
 .fl-for{font-size:13px;color:var(--mute-d)}
 .fl-big{font:800 clamp(64px,22vw,112px)/1 var(--cond);color:var(--lime);letter-spacing:-.02em;margin:6px 0 2px;transition:color .3s}
 .fl-big.neg{color:#7FE0FF}
+/* blank calculator (29 Nov 2026): no figure until the five questions are answered */
+/* Until there is a levy the panel is short: just the heading and what to do. The job price, the then and now board,
+   the per kilometre box, the workings and the send buttons all need a levy, so they wait for one. On a phone this
+   puts question 1 on the first screen. */
+.fl-answer.empty .fl-job,.fl-answer.empty .fl-board,.fl-answer.empty .fl-sub2,.fl-answer.empty .fl-actions{display:none}
+.fl-answer.empty .fl-big{opacity:.4}.fl-answer.empty .fl-delta{font-weight:700;color:#fff}.fl-btn:disabled{opacity:.45;cursor:not-allowed}
 .fl-big.flash{animation:flflash .5s}
 @keyframes flflash{from{opacity:.35}to{opacity:1}}
 .fl-delta{font-size:15px;margin:0 0 12px;color:#C9D6E0}
