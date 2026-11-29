@@ -26,25 +26,25 @@ name: FIX editions
 
 on:
   schedule:
-    # Times are UTC and cannot follow daylight saving, so each Sydney time is listed at both offsets and the code
-    # checks whether it is really time. GitHub can start a timed job 5 to 20 minutes late, so builds start early and
-    # nothing is set for minute 0.
+    # Times are UTC. The editions run on Brisbane time (UTC+10 all year, no daylight saving; since 30 Nov 2026), so each
+    # time needs one line. GitHub can start a timed job 5 to 20 minutes late, so builds start early and nothing is set for
+    # minute 0. The code (editions.py) checks whether it is really time, so a late or extra tick does nothing.
     # If the Actions tab shows no "Scheduled" runs at all, GitHub has not registered this list: an edit to this file
     # registers it again (30 Nov 2026: no timed run happened in the first six hours).
     - cron: "7 * * * *"            # hourly: collect only
-    - cron: "40 8,9 * * *"         # 19:40 Sydney: draft tomorrow's industry news
-    - cron: "15 17,18 * * *"       # 04:15 Sydney: build the Daily FIX
-    - cron: "55 17,18 * * *"       # 04:55 Sydney: send the Daily FIX, refresh the website for 05:00
-    - cron: "40 18,19 * * *"       # 05:40 Sydney: build the Linehaul AM Briefing
-    - cron: "56 18,19 * * *"       # 05:56 Sydney: send it, refresh the website for 06:00
-    - cron: "45 22,23 * * *"       # 09:45 Sydney: build the 10:00 urgent update
-    - cron: "56 22,23 * * *"       # 09:56 Sydney: send it if required, refresh the website for 10:00
-    - cron: "45 2,3 * * *"         # 13:45 Sydney: build the 14:00 urgent update
-    - cron: "56 2,3 * * *"         # 13:56 Sydney: send it if required, refresh the website for 14:00
-    - cron: "40 4,5 * * *"         # 15:40 Sydney: build the Linehaul PM Briefing
-    - cron: "56 4,5 * * *"         # 15:56 Sydney: send it, refresh the website for 16:00
-    - cron: "33 6,7 * * 1"         # Monday 17:30 Sydney: draft the Weekly FIX
-    - cron: "56 8,9 * * 1"         # Monday 19:56 Sydney: send the Weekly FIX, refresh the website for 20:00
+    - cron: "40 9 * * *"           # 19:40 Brisbane: draft tomorrow's industry news
+    - cron: "15 18 * * *"          # 04:15 Brisbane: build the Daily FIX
+    - cron: "55 18 * * *"          # 04:55 Brisbane: send the Daily FIX, refresh the website for 05:00
+    - cron: "40 19 * * *"          # 05:40 Brisbane: build the Linehaul AM Briefing
+    - cron: "56 19 * * *"          # 05:56 Brisbane: send it, refresh the website for 06:00
+    - cron: "45 23 * * *"          # 09:45 Brisbane: build the 10:00 urgent update
+    - cron: "56 23 * * *"          # 09:56 Brisbane: send it if required, refresh the website for 10:00
+    - cron: "45 3 * * *"           # 13:45 Brisbane: build the 14:00 urgent update
+    - cron: "56 3 * * *"           # 13:56 Brisbane: send it if required, refresh the website for 14:00
+    - cron: "40 5 * * *"           # 15:40 Brisbane: build the Linehaul PM Briefing
+    - cron: "56 5 * * *"           # 15:56 Brisbane: send it, refresh the website for 16:00
+    - cron: "33 7 * * 1"           # Monday 17:30 Brisbane: draft the Weekly FIX
+    - cron: "56 9 * * 1"           # Monday 19:56 Brisbane: send the Weekly FIX, refresh the website for 20:00
   workflow_dispatch:
     inputs:
       job:
