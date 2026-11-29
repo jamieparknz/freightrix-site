@@ -41,6 +41,14 @@ t('quarterly review averages the last 91 days', () => {
   near(r.curInc, 260);
 });
 
+t('retail levy: a typed pump price replaces the published series for "now"', () => {
+  // base 180 c/L in the rates, 207 c/L at the pump now, fuel 30% of costs: 15% rise x 30% = 4.5%
+  const r = L.compute({ series: S, baseDate: '2025-01-01', calcDate: '2025-06-01', basePrice: 180, curPrice: 207, window: 'day', basis: 'ex', weight: 30 });
+  near(r.levy * 100, 4.5);
+  near(r.curInc, 207);
+  assert.ok(r.curManual && r.manual);
+});
+
 t('price below base gives a negative levy (a discount)', () => {
   const r = L.compute({ series: S, baseDate: '2025-06-01', calcDate: '2025-06-01', basePrice: 260, window: 'day', basis: 'inc', weight: 30 });
   assert.ok(r.levy < 0);
