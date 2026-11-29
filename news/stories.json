@@ -2,6 +2,31 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-11-30-council-opens-automated-truck-wash-on-weekends",
+   "first_day": "2026-11-30",
+   "updated_day": "2026-11-30",
+   "versions": [
+    {
+     "day": "2026-11-30",
+     "headline": "Council opens automated truck wash on weekends",
+     "summary": "A council has opened its automated truck wash on weekends.",
+     "who": "Operators needing truck washes",
+     "when": "",
+     "story": "",
+     "impact": "Check the council's weekend hours before routing a truck there.",
+     "topic": "General",
+     "outlets": 1,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3582778765"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-11-29-victorian-election-puts-toll-caps-and-road-spending-on",
    "first_day": "2026-11-29",
    "updated_day": "2026-11-29",
