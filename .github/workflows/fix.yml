@@ -94,7 +94,9 @@ jobs:
         if: steps.setup.outputs.ready == '1'
         run: |
           pip install -q -r code/requirements.txt
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          # Refresh the package list first: the runner image's list goes stale and Ubuntu then answers 404.
+          # Audio is optional, so a failed ffmpeg install must never stop an edition.
+          (sudo apt-get update -qq > /dev/null && sudo apt-get install -y -qq ffmpeg > /dev/null) || echo "ffmpeg not installed: no new audio this run"
 
       - if: steps.setup.outputs.cli == '1'
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1      # v7
