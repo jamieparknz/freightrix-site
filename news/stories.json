@@ -2,6 +2,124 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-01-singleton-bypass-opens-b-doubles-skip-five-sets-of",
+   "first_day": "2026-12-01",
+   "updated_day": "2026-12-01",
+   "versions": [
+    {
+     "day": "2026-12-01",
+     "headline": "Singleton bypass opens, B doubles skip five sets of lights",
+     "summary": "The $700 million Singleton bypass is open. Trucks now skip five sets of lights in town.",
+     "who": "Carriers running through Singleton, NSW",
+     "when": "Now",
+     "story": "",
+     "impact": "Update run sheets and driver notes for the new route. Fewer stops through town should tighten your times.",
+     "topic": "Roads and infrastructure",
+     "outlets": 3,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-7926500654"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-01-natroad-pushes-fit-to-drive-checks-for-fatigue-compliance",
+   "first_day": "2026-12-01",
+   "updated_day": "2026-12-01",
+   "versions": [
+    {
+     "day": "2026-12-01",
+     "headline": "NatRoad pushes fit to drive checks for fatigue compliance",
+     "summary": "NatRoad is putting fit to drive checks at the centre of fatigue compliance.",
+     "who": "Fleet managers and owner drivers",
+     "when": "",
+     "story": "",
+     "impact": "Look at how your drivers are checked before a shift. Your records matter if fatigue compliance is questioned.",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-6814432444"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-01-owner-drivers-and-small-fleets-get-a-say-on",
+   "first_day": "2026-12-01",
+   "updated_day": "2026-12-01",
+   "versions": [
+    {
+     "day": "2026-12-01",
+     "headline": "Owner drivers and small fleets get a say on trucking policy",
+     "summary": "Owner drivers and small fleets now get a say on trucking policy. It hits small operators first.",
+     "who": "Owner drivers and small fleet owners",
+     "when": "",
+     "story": "",
+     "impact": "If you run one truck or a handful, have your say. Your costs and paperwork are what the policy will shape.",
+     "topic": "Workforce",
+     "outlets": 2,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-6807168667"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-11-28-hino-issues-voluntary-recall-over-takata-airbags",
+   "first_day": "2026-11-28",
+   "updated_day": "2026-12-01",
+   "versions": [
+    {
+     "day": "2026-11-28",
+     "headline": "Hino issues voluntary recall over Takata airbags",
+     "summary": "Hino has issued a voluntary safety recall. The fault is the Takata airbag problem.",
+     "who": "Fleets and owner drivers running Hino trucks.",
+     "when": "Now",
+     "story": "Owners should get the detail from Hino or their dealer.",
+     "impact": "Fleet managers should check every Hino on the books against the recall and book the work in. Plan cover for any unit that goes into the workshop.",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3256804341"
+     ]
+    },
+    {
+     "day": "2026-12-01",
+     "headline": "Hino recalls 300 Series trucks over airbags",
+     "summary": "Hino has started a voluntary recall of 300 Series airbags. It hits any fleet running the model.",
+     "who": "Operators of Hino 300 Series trucks",
+     "when": "",
+     "story": "",
+     "impact": "Check your fleet list for 300 Series units. Ask your Hino dealer about booking them in so no truck is off the road at a bad time.",
+     "topic": "General",
+     "outlets": 2,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-6704141372"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-11-30-council-opens-automated-truck-wash-on-weekends",
    "first_day": "2026-11-30",
    "updated_day": "2026-11-30",
@@ -141,31 +259,6 @@
       "Industry report"
      ],
      "ids": []
-    }
-   ]
-  },
-  {
-   "slug": "2026-11-28-hino-issues-voluntary-recall-over-takata-airbags",
-   "first_day": "2026-11-28",
-   "updated_day": "2026-11-28",
-   "versions": [
-    {
-     "day": "2026-11-28",
-     "headline": "Hino issues voluntary recall over Takata airbags",
-     "summary": "Hino has issued a voluntary safety recall. The fault is the Takata airbag problem.",
-     "who": "Fleets and owner drivers running Hino trucks.",
-     "when": "Now",
-     "story": "Owners should get the detail from Hino or their dealer.",
-     "impact": "Fleet managers should check every Hino on the books against the recall and book the work in. Plan cover for any unit that goes into the workshop.",
-     "topic": "Safety and enforcement",
-     "outlets": 1,
-     "verified": false,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": [
-      "news-3256804341"
-     ]
     }
    ]
   },
