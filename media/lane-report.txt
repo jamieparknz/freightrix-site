@@ -3,11 +3,17 @@ From FREIGHTIX. Free to quote with credit.
 
 Our log covers 1 of the 30 days in November 2026, so these figures are a partial month. The first full report comes when a whole month is logged.
 
-* No unplanned closures were logged on any freight lane in November 2026.
+* BNE to DRW was the worst main lane: closed for 19.2 hours across 1 unplanned closure, 83.1% of the time we logged.
+* The main interstate lanes had 2 unplanned closures and 28.1 lane hours closed in total. 10 of 12 main lanes had none.
+* The longest single closure was Hazard: Poor visibility on Landsborough Highway at Kuridala / McKinlay: 19.2 hours. It hit BNE to DRW.
+* The most common cause was breakdown or hazard: 1 of 2 closures.
 
 HOURS CLOSED BY LANE
-  none
+  BNE to DRW                     19.2 hrs  1 closures
+  MEL to BNE                      8.9 hrs  1 closures
 
 LONGEST CLOSURES
+  19.2 hrs  Hazard: Poor visibility on Landsborough Highway at Kuridala / McKinlay (BNE to DRW), from Sun 29 Nov, 14:04
+  8.9 hrs  Flooding: Long-term flooding on Leichhardt Highway at The Gums (MEL to BNE), from Mon 30 Nov, 15:04
 
 How we count: an unplanned record on the lane marked closed in the official feed, including one carriageway or a ramp. Overlapping closures are counted once. Long term closures are left out. Checked hourly, so a closure can read up to an hour long or short.
