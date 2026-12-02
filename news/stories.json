@@ -2,6 +2,107 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-03-truckies-face-new-27-632-fine-and-licence-suspensions",
+   "first_day": "2026-12-03",
+   "updated_day": "2026-12-03",
+   "versions": [
+    {
+     "day": "2026-12-03",
+     "headline": "Truckies face new $27,632 fine and licence suspensions",
+     "summary": "A new crackdown on Australian roads brings a $27,632 fine and licence suspensions for truckies.",
+     "who": "Truck drivers and operators",
+     "when": "",
+     "story": "",
+     "impact": "Check with your drivers and compliance person what the new penalties cover.",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3331820585"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-03-followmont-extends-into-nsw-for-long-standing-partner",
+   "first_day": "2026-12-03",
+   "updated_day": "2026-12-03",
+   "versions": [
+    {
+     "day": "2026-12-03",
+     "headline": "Followmont extends into NSW for long standing partner",
+     "summary": "Followmont is extending its operations into NSW for a long standing partner.",
+     "who": "NSW shippers and Followmont customers",
+     "when": "",
+     "story": "The partner is GPC, a 20 year partnership.",
+     "impact": "",
+     "topic": "Carriers",
+     "outlets": 2,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-1582536087"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-03-holcim-australia-acquires-burdett-s",
+   "first_day": "2026-12-03",
+   "updated_day": "2026-12-03",
+   "versions": [
+    {
+     "day": "2026-12-03",
+     "headline": "Holcim Australia acquires Burdett's",
+     "summary": "Holcim Australia has acquired Burdett's.",
+     "who": "Construction materials haulers",
+     "when": "",
+     "story": "",
+     "impact": "If you haul for either firm, check for changes to bookings.",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-729845252"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-03-dad-wins-castlemaine-top-trophy-after-entering-for-his",
+   "first_day": "2026-12-03",
+   "updated_day": "2026-12-03",
+   "versions": [
+    {
+     "day": "2026-12-03",
+     "headline": "Dad wins Castlemaine top trophy after entering for his son",
+     "summary": "A proud dad took out the top trophy at the Castlemaine Truck Show after entering for his son.",
+     "who": "",
+     "when": "",
+     "story": "The winner was a Kenworth T610.",
+     "impact": "",
+     "topic": "The Last Mile",
+     "outlets": 2,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-4717753594"
+     ],
+     "quirky": true
+    }
+   ]
+  },
+  {
    "slug": "2026-12-01-singleton-bypass-opens-b-doubles-skip-five-sets-of",
    "first_day": "2026-12-01",
    "updated_day": "2026-12-01",
