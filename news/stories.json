@@ -2,6 +2,81 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-06-liebherr-electric-dump-truck-starts-work",
+   "first_day": "2026-12-06",
+   "updated_day": "2026-12-06",
+   "versions": [
+    {
+     "day": "2026-12-06",
+     "headline": "Liebherr electric dump truck starts work",
+     "summary": "A Liebherr electric dump truck has started work.",
+     "who": "Heavy equipment and mining operators",
+     "when": "Now",
+     "story": "",
+     "impact": "One to watch for fleets weighing up electric heavy haulage.",
+     "topic": "General",
+     "outlets": 1,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-7787975670"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-06-heavy-vehicle-fee-increase-put-on-hold-again",
+   "first_day": "2026-12-06",
+   "updated_day": "2026-12-06",
+   "versions": [
+    {
+     "day": "2026-12-06",
+     "headline": "Heavy vehicle fee increase put on hold again",
+     "summary": "A new pause has been placed on the heavy vehicle fee increase. It hits every operator who pays heavy vehicle charges.",
+     "who": "Heavy vehicle operators",
+     "when": "",
+     "story": "",
+     "impact": "Hold off adjusting your charges budget until the rise is confirmed.",
+     "topic": "General",
+     "outlets": 2,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-2295613238"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-06-dhl-supply-chain-and-gxo-take-different-paths-to",
+   "first_day": "2026-12-06",
+   "updated_day": "2026-12-06",
+   "versions": [
+    {
+     "day": "2026-12-06",
+     "headline": "DHL Supply Chain and GXO take different paths to the adaptive warehouse",
+     "summary": "DHL Supply Chain and GXO are building adaptive warehouses in different ways.",
+     "who": "Depot managers and shippers",
+     "when": "",
+     "story": "",
+     "impact": "Shippers booking linehaul may see changes in how freight is received and dispatched.",
+     "topic": "Carriers",
+     "outlets": 1,
+     "verified": false,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-4450122612"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-03-truckies-face-new-27-632-fine-and-licence-suspensions",
    "first_day": "2026-12-03",
    "updated_day": "2026-12-03",
