@@ -26,32 +26,34 @@ name: FIX editions
 
 on:
   schedule:
-    # Times are UTC. The editions run on Brisbane time (UTC+10 all year, no daylight saving; since 30 Nov 2026), so each
-    # time needs one line. GitHub can start a timed job 5 to 20 minutes late, so builds start early and nothing is set for
-    # minute 0. The code (editions.py) checks whether it is really time, so a late or extra tick does nothing.
+    # Times are UTC. The editions run on Sydney time (since 7 Dec 2026), which is UTC+11 in daylight saving and UTC+10
+    # in winter, so every line names TWO hours: one for each. The code (editions.py) checks whether it is really time,
+    # so the tick for the other half of the year, and any late or extra tick, does nothing. GitHub can start a timed job
+    # 5 to 20 minutes late, so builds start early and nothing is set for minute 0.
     # If the Actions tab shows no "Scheduled" runs at all, GitHub has not registered this list: an edit to this file
     # registers it again (30 Nov 2026: no timed run happened in the first six hours).
-    - cron: "7 * * * *"            # hourly: collect only
-    - cron: "40 9 * * *"           # 19:40 Brisbane: draft tomorrow's industry news
-    # Second chances (6 Dec 2026). GitHub skipped every timed run from 17:16 to 20:47 that evening, so the editors'
-    # review invite never went. These extra ticks only raise the odds that one starts: each step still happens once
-    # (markers in ci.sh). The timer that does not skip is the Supabase one (supabase/migrations/..._timer.sql in the
-    # private repo), which needs its GitHub token in Supabase Vault.
-    - cron: "12 10 * * *"          # 20:12 Brisbane: evening draft and review invite, again if the 19:40 tick was skipped
-    - cron: "44 10 * * *"          # 20:44 Brisbane: and again
-    - cron: "15 18 * * *"          # 04:15 Brisbane: build the Daily FIX
-    - cron: "33 18 * * *"          # 04:33 Brisbane: again if the 04:15 tick was skipped
-    - cron: "55 18 * * *"          # 04:55 Brisbane: send the Daily FIX, refresh the website for 05:00
-    - cron: "40 19 * * *"          # 05:40 Brisbane: build the Linehaul AM Briefing
-    - cron: "56 19 * * *"          # 05:56 Brisbane: send it, refresh the website for 06:00
-    - cron: "45 23 * * *"          # 09:45 Brisbane: build the 10:00 urgent update
-    - cron: "56 23 * * *"          # 09:56 Brisbane: send it if required, refresh the website for 10:00
-    - cron: "45 3 * * *"           # 13:45 Brisbane: build the 14:00 urgent update
-    - cron: "56 3 * * *"           # 13:56 Brisbane: send it if required, refresh the website for 14:00
-    - cron: "40 5 * * *"           # 15:40 Brisbane: build the Linehaul PM Briefing
-    - cron: "56 5 * * *"           # 15:56 Brisbane: send it, refresh the website for 16:00
-    - cron: "33 7 * * 1"           # Monday 17:30 Brisbane: draft the Weekly FIX
-    - cron: "56 9 * * 1"           # Monday 19:56 Brisbane: send the Weekly FIX, refresh the website for 20:00
+    # GitHub also skips timed runs (6 Dec 2026: every run from 17:16 to 20:47), so some steps have second chances. Each
+    # step still happens once (markers in ci.sh). The timer that does not skip is the Supabase one
+    # (supabase/migrations/..._timer_sydney.sql in the private repo), which needs its GitHub token in Supabase Vault.
+    - cron: "7 * * * *"            # hourly: collect, and catch up on anything missed
+    - cron: "5 8,9 * * *"          # 19:05 draft tomorrow's industry news and invite the editors (Sunday to Thursday evenings)
+    - cron: "35 8,9 * * *"         # 19:35 again if the 19:05 tick was skipped
+    - cron: "10 9,10 * * *"        # 20:10 and again
+    - cron: "56 14,15 * * *"       # 01:56 refresh the website for 02:00
+    - cron: "15 17,18 * * *"       # 04:15 build the Daily FIX
+    - cron: "33 17,18 * * *"       # 04:33 again if the 04:15 tick was skipped
+    - cron: "42 17,18 * * *"       # 04:42 build the Linehaul AM Briefing
+    - cron: "55 17,18 * * *"       # 04:55 send the Daily FIX and the Linehaul AM Briefing, refresh the website for 05:00
+    - cron: "56 20,21 * * *"       # 07:56 refresh the website for 08:00
+    - cron: "45 0,23 * * *"        # 10:45 build the 11:00 urgent update
+    - cron: "56 0,23 * * *"        # 10:56 send it if required, refresh the website for 11:00
+    - cron: "45 2,3 * * *"         # 13:45 build the 14:00 urgent update
+    - cron: "56 2,3 * * *"         # 13:56 send it if required, refresh the website for 14:00
+    - cron: "40 4,5 * * *"         # 15:40 build the Linehaul PM Briefing
+    - cron: "56 4,5 * * *"         # 15:56 send it, refresh the website for 16:00
+    - cron: "56 5,6 * * *"         # 16:56 refresh the website for 17:00
+    - cron: "33 6,7 * * 1"         # Monday 17:33 draft the Weekly FIX
+    - cron: "56 8,9 * * *"         # 19:56 refresh the website for 20:00; on Monday, send the Weekly FIX
   workflow_dispatch:
     inputs:
       job:
