@@ -2,6 +2,418 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Bass Strait freight disruption risk as Strait Link workers prepare for industrial action vote",
+     "summary": "Freight services connecting Tasmania and mainland Australia could face disruption, with Strait Link Shipping employees set to vote on protected industrial action following a long-running enterprise bargaining dispute.",
+     "who": "",
+     "when": "",
+     "story": "The Fair Work Commission has rejected Strait Link's objection that the union moved too soon, clearing the way for a ballot sought by the CFMEU's Maritime Union of Australia division.\n\nBargaining has been underway since May 2022, with pay increases, leave entitlements, home port arrangements and allowances among the outstanding issues.\n\nThe ballot closes on 15 December 2026, with a compulsory conciliation conference also forming part of the Commission's process.\n\nAny industrial action could have implications for Bass Strait freight movements, shipping schedules and businesses relying on the route to move goods between Tasmania and the mainland.",
+     "impact": "Four years of bargaining highlights just how drawn-out this dispute has become. While no industrial action has been approved, the prospect of disruption is one freight operators and customers will be watching closely. Even the possibility of interruption is a reminder of how exposed supply chains can be when critical transport services face industrial action.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-01852e33"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Truck road user charge frozen, saving industry $90 million",
+     "summary": "Another cost increase has been taken off the table for Australia's trucking industry, with the Federal Government shelving its proposed 3 per cent heavy vehicle road user charge increase until at least July 2027.",
+     "who": "All heavy vehicle operators",
+     "when": "For another six months",
+     "story": "For transport operators already juggling elevated fuel prices, wages, maintenance and insurance costs, the decision will come as welcome news.\n\nThe proposed increase was due to take effect on 1 January 2027. Instead, the Government has confirmed the charge will remain frozen throughout the 2026\u201327 financial year, delivering an estimated $90 million in savings across the transport industry.\n\nIt won't solve the industry's cost pressures overnight, but at a time when every cent per kilometre matters, avoiding another increase is certainly better than absorbing one.",
+     "impact": "The trucking industry doesn't need another reminder that operating costs are high. Operators are dealing with those pressures every day. The decision to shelve the RUC increase is a welcome reprieve, particularly for businesses working with tight margins and limited capacity to absorb additional costs.",
+     "topic": "Rules and regulation",
+     "outlets": 8,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-707827639"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The government has frozen the truck road user charge at its current level, so the planned 3 per cent rise will not apply for another six months.",
+      "why_it_matters": "The road user charge is a fixed cost that feeds into every heavy vehicle quote and rate review. A freeze removes one planned increase while fuel costs remain high. The industry body has welcomed the decision.",
+      "whats_new": [
+       "The government has frozen the truck road user charge at its current level.",
+       "The 3 per cent rise is off for another six months.",
+       "The freeze is reported as worth $90 million to the industry.",
+       "The Australian Trucking Association has welcomed the decision."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "Diesel terminal gate prices are well above a year ago, which means fuel is a bigger cost pressure than the road user charge for most operators.",
+        "basis": "sources",
+        "ids": [
+         "news-707827639"
+        ]
+       },
+       {
+        "text": "The road user charge is paid by heavy vehicle operators through a charge on fuel used, and it is set by government as a contribution towards road spending.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators may not need to add a road user charge increase to quotes and rate reviews for now. They could still face a rise when the freeze ends, so contracts that run past that point may need a review clause.",
+       "carriers": "Carriers on fixed price contracts could keep margins steadier over the freeze period. Those with fuel pass through clauses are likely to feel diesel movements more than this decision.",
+       "drivers": "Owner drivers who carry their own fuel and charge costs may see less pressure on costs for the freeze period. The benefit is likely to be small next to diesel price movements.",
+       "customers": "Shippers may see fewer charge related rate increase requests in the near term. Fuel surcharges could still move with diesel prices."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "The freeze is worth $90 million to the industry and removes the 3 per cent rise from cost planning for another six months.",
+        "basis": "confirmed",
+        "ids": [
+         "news-707827639",
+         "news-5611209788"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Diesel at 229.3 cents a litre, up 36.8 per cent on a year ago, remains the larger cost pressure on operators.",
+        "basis": "confirmed",
+        "ids": [
+         "news-707827639"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "If the rise returns when the freeze ends, operators could face a catch up in costs that quotes did not allow for.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$90 million",
+         "what": "Reported value of the freeze to the industry",
+         "ids": [
+          "news-707827639"
+         ]
+        },
+        {
+         "value": "3 per cent",
+         "what": "Road user charge rise that is now off",
+         "ids": [
+          "news-5611209788"
+         ]
+        },
+        {
+         "value": "36.8 per cent",
+         "what": "Rise in diesel terminal gate price over 12 months",
+         "ids": [
+          "news-707827639"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "Until 2027",
+         "what": "Reported end point of the freeze, about six months from now",
+         "ids": [
+          "news-5611209788"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "Australian Trucking Association",
+        "Federal Government"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Australian Trucking Association welcomed the government's decision to freeze the truck road user charge at its current level.",
+        "ids": [
+         "news-8416358618"
+        ]
+       },
+       {
+        "text": "The freeze is reported as worth $90 million to the industry.",
+        "ids": [
+         "news-707827639"
+        ]
+       },
+       {
+        "text": "A 3 per cent truck road charge rise is frozen until 2027.",
+        "ids": [
+         "news-5611209788"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What exact date does the freeze end, and does the 3 per cent rise then apply in full or in stages?",
+       "Is the freeze backed by a formal determination or legislation, and who covers the revenue the rise would have raised?"
+      ],
+      "watch_next": [
+       "An official government or ministerial statement setting out the freeze terms and end date.",
+       "Any decision on what happens to the charge when the six months ends.",
+       "Diesel terminal gate price movements, which are the larger cost for operators."
+      ],
+      "perspective": {
+       "headline": "A useful pause, but fuel is still the real cost story",
+       "body": "The freeze is welcome, but it only delays a decision and does not remove it. A sensible operator would hold current charge assumptions in quotes and avoid promising rates beyond the freeze without a review clause. Diesel at these levels matters far more to margins, so fuel pass through terms deserve more attention than this charge. Fleet managers should watch for the official terms before changing any contract."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story is relevant to every heavy vehicle operator, but none of the sources is official and the exact end date and legal basis are not stated.",
+       "research_needed": [
+        "Obtain the official government or ministerial statement and confirm the freeze terms.",
+        "Confirm the exact end date and whether the 3 per cent rise applies afterwards.",
+        "Verify the $90 million figure and how it was calculated."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 2,
+       "copied": true
+      },
+      "at": "2026-12-06T10:49+00:00"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-new-richmond-bridge-to-strengthen-nsw-freight-corridor",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "New Richmond Bridge to strengthen NSW freight corridor",
+     "summary": "Construction has begun on a $658 million Richmond Bridge upgrade, promising improved freight connectivity and greater flood resilience across Sydney's north-west.",
+     "who": "Operators running through the Molonglo area",
+     "when": "January 2027",
+     "story": "The existing crossing carries around 31,000 vehicles daily but its single lane in each direction has long been a congestion bottleneck.\n\nThe new four-lane bridge will sit 10 metres higher, improving access during major floods and supporting freight movements along Bells Line of Road and the wider B59 corridor connecting the Hawkesbury with western Sydney and regional NSW.\n\nThe project also includes road widening, intersection upgrades and an elevated bypass south of Richmond. The existing bridge will be retained for pedestrians and cyclists.\n\nThe new crossing is expected to open in 2029.",
+     "impact": "For freight operators, the biggest win could be reliability. Flood-related closures can mean lengthy diversions, missed delivery windows and additional operating costs. A more resilient Hawkesbury crossing should strengthen an important regional freight connection, although construction disruption will need to be managed along the way.",
+     "topic": "Roads and infrastructure",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3246281549"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The Molonglo River Bridge is set to open to traffic in January 2027.",
+      "why_it_matters": "A new river crossing can change the best route for runs through the Molonglo area. Operators who plan early can avoid delays and adjust schedules before the opening. The detail on exact date, vehicle access and route connections is not yet available.",
+      "whats_new": [
+       "The Molonglo River Bridge is now reported as opening to traffic in January 2027."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The Department of Infrastructure is the named publisher of the opening announcement.",
+        "basis": "sources",
+        "ids": [
+         "news-3246281549"
+        ]
+       },
+       {
+        "text": "Heavy vehicle access on new bridges is normally set by the road manager and can include mass, height and route access conditions that operators need to check before using a new crossing.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators running through the Molonglo area may want to review their runs now and plan any route changes before the opening, as the story advises. Whether the bridge suits heavy vehicles is not yet known.",
+       "carriers": "Carriers could need to update route plans, delivery windows and driver instructions once the opening date and access rules are confirmed.",
+       "drivers": "Drivers on runs through the area may face changed traffic patterns around the opening. This is analysis and depends on details not yet published.",
+       "customers": "Customers with deliveries in the Molonglo area could see changed transit times, though this is not confirmed."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Operators running through the Molonglo area are advised to look at their runs now and plan route changes before the opening.",
+        "basis": "confirmed",
+        "ids": [
+         "news-3246281549"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "A new crossing could shorten or simplify some runs and change transit times and fuel use, depending on where the bridge connects and who can use it.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Access for higher mass or oversize vehicles could depend on road manager conditions that have not yet been published.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "January 2027",
+         "what": "Molonglo River Bridge opens to traffic",
+         "ids": [
+          "news-3246281549"
+         ]
+        }
+       ],
+       "locations": [
+        "Molonglo River",
+        "Molonglo area"
+       ],
+       "organisations": [
+        "Department of Infrastructure"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Molonglo River Bridge is set to open to traffic in January 2027.",
+        "ids": [
+         "news-3246281549"
+        ]
+       },
+       {
+        "text": "The advice for operators running through the Molonglo area is to look at their runs now and plan route changes before the opening.",
+        "ids": [
+         "news-3246281549"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What is the exact opening date in January 2027, and will the bridge open to all traffic including heavy vehicles from day one?",
+       "Are there mass, height or width limits on the bridge, and which approach roads connect to it for freight routes?"
+      ],
+      "watch_next": [
+       "An exact opening date and any traffic staging from the road authority.",
+       "Published heavy vehicle access conditions and any permit or route requirements.",
+       "Any changes to nearby detours, speed limits or road works around the opening."
+      ],
+      "perspective": {
+       "headline": "A new crossing is useful only if trucks can actually use it",
+       "body": "A bridge opening is good news only if it suits the vehicles you run. A sensible fleet manager would map current runs through the area and note where a new crossing might save time. Then they would wait for the access conditions before changing any schedule or driver instruction. Nothing in the announcement says the bridge helps freight, so do not build it into quotes yet."
+      },
+      "recommendation": {
+       "verdict": "monitor",
+       "reason": "The story is a short announcement with one outlet, no detail and no confirmed heavy vehicle access or exact date. It is real but too thin to lead with.",
+       "research_needed": [
+        "Confirm the exact opening date and whether the opening is staged.",
+        "Confirm heavy vehicle access conditions and freight route connections.",
+        "Get a statement from the road authority responsible for the bridge."
+       ],
+       "model_verdict": "monitor"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-06T10:49+00:00"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-stolen-b-double-and-altered-vins-nhvr-cracks-down",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Stolen B-double and altered VINs: NHVR cracks down on high-risk operator",
+     "summary": "The NHVR has issued a prohibition notice against a transport operator after uncovering a stolen B-double, altered vehicle identification numbers and suspected registration plate swapping during a depot investigation.",
+     "who": "Depot managers and fleet owners",
+     "when": "",
+     "story": "The operator, classified as a Highest Risk Operator in August 2026, had accumulated 41 defect notices in 12 months, including 19 major defects, alongside 20 recorded offences.\n\nInvestigators found four trailers with compliance plates removed and VINs ground off. Safety camera footage also reportedly showed registration plates being swapped between trailers.\n\nOne B-double trailer was suspected of being rebirthed. The NHVR subsequently confirmed it had been reported stolen in May 2025, with police assisting its return to the owner.\n\nFurther investigations are underway, with the regulator declining to identify the operator while the matter remains ongoing.",
+     "impact": "Vehicle compliance starts with knowing exactly what is operating on the road. Altered identification details undermine the ability to verify a vehicle's history, manage defects and maintain public safety. For an industry built on compliance and accountability, these findings are a serious reminder that the basics cannot be overlooked.",
+     "topic": "Rules and regulation",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-1415929194"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-superload-movements-surge-as-nhvr-issues-road-safety-warning",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Superload movements surge as NHVR issues road safety warning",
+     "summary": "Victoria is seeing a sharp increase in escorted superload movements, with the NHVR urging motorists to stay alert as oversized freight takes to the roads ahead of Christmas.",
+     "who": "Oversize operators and escort drivers",
+     "when": "",
+     "story": "A total of 39 escorted over-size over-mass (OSOM) movements took place across Victoria in November, more than double the 18 recorded across November and December last year.\n\nSome of these loads are anything but ordinary, weighing up to 700 tonnes, stretching 120 metres long and measuring 5.8 metres wide.\n\nThe NHVR is reminding motorists to slow down, give these movements plenty of room and follow escort vehicle instructions. Drivers should reduce speed to 40 km/h when passing vehicles displaying flashing lights.\n\nWith some movements requiring multiple lanes, temporary road closures and traffic management, patience will be essential.",
+     "impact": "Moving freight of this scale takes serious planning, coordination and cooperation. These loads don't simply fit into everyday traffic \u2013 they require everyone sharing the road to play their part. For motorists, a little patience can make a big difference. For the operators and escort crews moving these loads, safety is the priority from start to finish.",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-1669577542"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-hino-ballarat-and-geelong-dealerships-combine-into-one-operation",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Hino Ballarat and Geelong dealerships combine into one operation",
+     "summary": "Two Victorian Hino dealerships are joining forces under new ownership, creating a combined operation aimed at streamlining truck sales, servicing and delivery.",
+     "who": "Hino fleets in western Victoria",
+     "when": "",
+     "story": "Chris Alizzi and Ian Deacon have taken ownership of the Ballarat and Geelong dealerships, bringing them together under the new VicWest Hino brand.\n\nLed by Mick Zielinski, the operation will see the Ballarat dealership relocate to Learmonth Road, with truck bodybuilders also operating from the site.\n\nThe move aims to bring chassis sales, body-building and delivery closer together, potentially reducing lead times for customers.",
+     "impact": "For operators, less time waiting for a completed truck means more opportunity to get assets on the road. Bringing dealerships and bodybuilders together could be a smart move for regional customers.",
+     "topic": "General",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-9833106356"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
    "slug": "2026-12-06-liebherr-electric-dump-truck-starts-work",
    "first_day": "2026-12-06",
    "updated_day": "2026-12-06",
