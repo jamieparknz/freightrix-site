@@ -2,26 +2,186 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
-   "slug": "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers",
-   "first_day": "2026-12-07",
-   "updated_day": "2026-12-07",
+   "slug": "2026-12-08-work-starts-on-190-million-upgrade-of-key-sydney",
+   "first_day": "2026-12-08",
+   "updated_day": "2026-12-08",
    "versions": [
     {
-     "day": "2026-12-07",
-     "headline": "Bass Strait freight disruption risk as Strait Link workers prepare for industrial action vote",
-     "summary": "Freight services connecting Tasmania and mainland Australia could face disruption, with Strait Link Shipping employees set to vote on protected industrial action following a long-running enterprise bargaining dispute.",
-     "who": "",
-     "when": "",
-     "story": "The Fair Work Commission has rejected Strait Link's objection that the union moved too soon, clearing the way for a ballot sought by the CFMEU's Maritime Union of Australia division.\n\nBargaining has been underway since May 2022, with pay increases, leave entitlements, home port arrangements and allowances among the outstanding issues.\n\nThe ballot closes on 15 December 2026, with a compulsory conciliation conference also forming part of the Commission's process.\n\nAny industrial action could have implications for Bass Strait freight movements, shipping schedules and businesses relying on the route to move goods between Tasmania and the mainland.",
-     "impact": "Four years of bargaining highlights just how drawn-out this dispute has become. While no industrial action has been approved, the prospect of disruption is one freight operators and customers will be watching closely. Even the possibility of interruption is a reminder of how exposed supply chains can be when critical transport services face industrial action.",
-     "topic": "",
+     "day": "2026-12-08",
+     "headline": "$190 million Horsley Drive upgrade targets Western Sydney freight bottleneck",
+     "summary": "Work is underway on a $190 million upgrade to The Horsley Drive, targeting congestion along a key freight corridor connecting Western Sydney's industrial precincts with the M7 Motorway.",
+     "who": "Carriers running into and around Sydney",
+     "when": "Now",
+     "story": "The project will upgrade a 650-metre section between the M7 and Wallgrove Road at Horsley Park, adding traffic lanes and improving major intersections.\n\nUsed by approximately 180,000 road users daily, the corridor provides an important connection to the Western Sydney Employment Area and Wetherill Park-Smithfield industrial precinct.\n\nThe works include additional through and turning lanes, intersection improvements and new traffic islands to improve traffic flow and safety.\n\nThe project complements recent M7 widening and the new M7/M12 interchange, strengthening freight access to Western Sydney International Airport.\n\nConstruction is expected to take two years.",
+     "impact": "Western Sydney continues to expand as a major freight and logistics hub. Improving connections between industrial precincts and major motorway networks is essential to keeping freight moving. For operators, the real benefit will be reduced bottlenecks, more predictable journey times and improved access to one of Australia's fastest-growing logistics regions.",
+     "topic": "Roads and infrastructure",
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Industry report"
+      "Big Rigs"
      ],
      "ids": [
-      "editor-01852e33"
+      "news-7891184083"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "Work has started on a $190 million upgrade of a key Sydney freight route.",
+      "why_it_matters": "Sydney is a major freight hub, and works on a key freight route can slow linehaul and local delivery runs. The only detail available is the headline and a short summary, so the route, timing and traffic impact are not yet known. Operators running into and around Sydney should watch for works notices.",
+      "whats_new": [
+       "Work has started on a $190 million upgrade of a key Sydney freight route."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The story is carried by one outlet and the source is not an official one.",
+        "basis": "sources",
+        "ids": [
+         "news-7891184083"
+        ]
+       },
+       {
+        "text": "Road upgrades in Australia are usually delivered by state road agencies, and works often bring lane closures, speed limit changes and night work that affect freight schedules.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Fleet and depot managers may need to check works notices before dispatch on Sydney runs and allow extra time in schedules.",
+       "carriers": "Carriers running into and around Sydney could face slower transit and tighter delivery windows while works run. Those with tight windows may need to tell receivers early.",
+       "drivers": "Drivers on Sydney runs may meet lane changes or delays near the works. The affected section is not yet known.",
+       "customers": "Receivers and shippers could see some late or shifted deliveries if windows are tight, so early notice from carriers may help.",
+       "supply_chain": "Any delays could flow through to depot and warehouse scheduling around Sydney, though the scale cannot be judged without route detail."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Works on the road are expected while the upgrade runs, so schedules on Sydney runs may need extra time.",
+        "basis": "confirmed",
+        "ids": [
+         "news-7891184083"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Longer transit times could add cost for carriers on affected runs, depending on where the works sit and how long they last.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "safety",
+        "text": "Changed traffic conditions near works can raise risk for heavy vehicles, so drivers may need briefings once the work zones are known.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$190 million",
+         "what": "Value of the upgrade of a key Sydney freight route",
+         "ids": [
+          "news-7891184083"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Sydney"
+       ],
+       "organisations": []
+      },
+      "confirmed_facts": [
+       {
+        "text": "Work has started on a $190 million upgrade of a key Sydney freight route.",
+        "ids": [
+         "news-7891184083"
+        ]
+       },
+       {
+        "text": "Expect works on the road while the upgrade runs.",
+        "ids": [
+         "news-7891184083"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Which road and which sections are affected, and what lane closures, speed limits or night works will apply to heavy vehicles?",
+       "Who is funding and delivering the work, and when is it due to finish?"
+      ],
+      "watch_next": [
+       "Official works notices and traffic management updates from the road agency for Sydney freight corridors.",
+       "Any detail on staging, closures or restrictions that affect heavy vehicle access."
+      ],
+      "perspective": {
+       "headline": "Sydney works notice: plan now, details to follow",
+       "body": "This is a real project but we know very little about it. Until the route and staging are clear, it is hard to say how much it will hurt transit times. A sensible operator would check works notices for the Sydney runs they use and add buffer where windows are tight. It is also worth giving key receivers a heads up early rather than after a late delivery."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on one outlet with no official source, and it does not name the route, the timing or the heavy vehicle impact.",
+       "research_needed": [
+        "Confirm the route, sections and delivery agency with an official source.",
+        "Get the project timeline, staging and any closures or restrictions affecting heavy vehicles.",
+        "Confirm the funding split and the completion date."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-07T08:07+00:00"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-08-regulator-warns-over-trucks-stacking-at-rail-crossings",
+   "first_day": "2026-12-08",
+   "updated_day": "2026-12-08",
+   "versions": [
+    {
+     "day": "2026-12-08",
+     "headline": "Regulator sounds alarm over truck stacking at rail crossings",
+     "summary": "The National Heavy Vehicle Regulator (NHVR) and Queensland Rail are warning heavy vehicle drivers about the dangers of becoming trapped across railway crossings, following 44 heavy vehicle-related incidents in the 12 months to October 2026.",
+     "who": "Drivers and fleet managers",
+     "when": "",
+     "story": "Almost 90% of the incidents occurred at regional and rural crossings, highlighting the risks facing drivers operating outside metropolitan areas.\n\nTruck stacking occurs when a heavy vehicle stops or queues across a level crossing, often because traffic is backed up beyond the tracks or an intersection. Scheduling pressures can also contribute to drivers taking unnecessary risks.\n\nNHVR Chief Operations Officer Paul Salvati warned drivers never to enter a crossing unless there is sufficient room for the entire vehicle and trailer to clear the tracks.\n\nThe warning follows a serious collision between a heavy vehicle and a train at Bonemill Road, Runcorn, in August 2025.\n\nQueensland Rail also stressed that any vehicle immobilised on railway tracks must be reported immediately. Drivers can contact the emergency number displayed at the crossing or call Triple Zero (000). Queensland Rail's 24-hour emergency number is 1800 079 303.",
+     "impact": "This is a reminder that level crossing safety requires more than simply watching for trains. Drivers need to account for the full length of their combination, downstream traffic and available clearance before entering. For operators, this risk should be part of driver training and pre-trip planning. Delivery schedules are never worth the consequences of a truck becoming stranded on railway tracks.",
+     "topic": "Rules and regulation",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-7995357227"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-08-grants-offered-to-move-more-freight-from-road-to",
+   "first_day": "2026-12-08",
+   "updated_day": "2026-12-08",
+   "versions": [
+    {
+     "day": "2026-12-08",
+     "headline": "$26 million in grants to shift more freight from road to rail and sea",
+     "summary": "The Federal Government has opened the second round of its $52 million Transport Resilience and Capacity Kickstart (TRACK) program, with more than $26 million in incentives now available to support additional freight movements by rail and coastal shipping.",
+     "who": "Road carriers and shippers",
+     "when": "",
+     "story": "Round 2 expands the program beyond rail to include maritime freight, with applications open to eligible Australian-flagged coastal shipping operators, port operators or tenants, and rolling stock operators.\n\nMinister for Infrastructure Catherine King said the grants were designed to encourage businesses to move more freight from road to rail or sea.\n\n\u201cWith more goods moving across the country, making greater use of rail and coastal shipping will help manage growth, and reduce costs for consumers,\u201d Minister King said.\n\n\u201cThese grants will give businesses the incentive they need to make the pivot, from road to rail or sea.\u201d\n\nThe Government says the $52 million program will reduce diesel consumption while improving productivity and supply chain resilience. Applications for Round 2 close at 5pm AEDT on Wednesday 23 December 2026.\n\nFor more information on the program, visit the Transport Resilience and Capacity Kickstart program.",
+     "impact": "The expansion to coastal shipping broadens the options for moving freight more efficiently across Australia. However, shifting freight from road requires more than an incentive payment. Reliable services, available capacity, competitive transit times and effective connections between ports, rail terminals and road networks will all influence whether operators and freight owners make the switch. For the road freight sector, the longer-term question is whether these investments complement road transport through better intermodal connections, or shift freight volumes away from established road networks.",
+     "topic": "General",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Department of Infrastructure"
+     ],
+     "ids": [
+      "news-6857683461"
      ],
      "edited": true
     }
@@ -30,7 +190,7 @@
   {
    "slug": "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million",
    "first_day": "2026-12-07",
-   "updated_day": "2026-12-07",
+   "updated_day": "2026-12-08",
    "versions": [
     {
      "day": "2026-12-07",
@@ -195,6 +355,205 @@
       },
       "at": "2026-12-06T10:49+00:00"
      }
+    },
+    {
+     "day": "2026-12-08",
+     "headline": "Trucking industry welcomes RUC freeze but calls for fuel tax certainty",
+     "summary": "The Federal Government has confirmed it will freeze the heavy vehicle road user charge at 32.4 cents per litre, shelving the scheduled 3% increase from 1 January 2027 and providing an estimated $90 million in relief to the transport industry.",
+     "who": "All heavy vehicle operators",
+     "when": "",
+     "story": "Announced on Sunday 6 December, the decision means there will be no scheduled increase to the charge for the 2026\u201327 financial year.\n\nThe Australian Trucking Association welcomed the announcement, with Chair Mark Parry saying high fuel prices continue to place significant pressure on trucking businesses, many of which have limited ability to pass additional costs on to customers.\n\nThe Livestock, Bulk and Rural Carriers Association also welcomed the freeze but called on the Government to provide certainty around fuel tax credits, warning that any reduction could put further pressure on rural carriers and the farmers they serve.",
+     "impact": "The freeze provides welcome short-term relief, but it does not address the broader uncertainty surrounding fuel costs and tax settings. For rural operators covering long distances, fuel tax credits remain a critical part of the commercial equation. The industry needs certainty across the entire fuel tax framework, not just the road user charge.",
+     "topic": "Rules and regulation",
+     "outlets": 5,
+     "verified": true,
+     "sources": [
+      "Owner Driver"
+     ],
+     "ids": [
+      "news-9418343717"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "Industry groups have welcomed the government's decision to defer the heavy vehicle road user charge increase, a freeze FREIGHTIX has already reported.",
+      "why_it_matters": "The road user charge is a direct, per kilometre cost for every heavy vehicle operator. Avoiding an increase keeps one cost line steady while other costs, especially diesel, remain high. The new element is the industry reaction, not the decision itself.",
+      "whats_new": [
+       "Industry groups have welcomed the decision, which is a reaction rather than a new policy step.",
+       "Some coverage describes the increase as deferred rather than cancelled, which raises a question about how long the freeze lasts."
+      ],
+      "already_reported": [
+       "The Federal Government shelved the proposed 3 per cent increase to the heavy vehicle road user charge.",
+       "The increase was due to take effect on 1 January 2027 and is now off the table until at least July 2027.",
+       "The freeze was estimated to save the industry $90 million."
+      ],
+      "context": [
+       {
+        "text": "FREIGHTIX reported on 7 December 2026 that the 3 per cent increase was frozen, with an estimated $90 million saving across the transport industry.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       },
+       {
+        "text": "The road user charge is set by government and paid by heavy vehicle operators as part of what they contribute toward road costs. Changes to it are normally agreed through a formal government process rather than set by carriers.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "The latest coverage is a single report on industry reaction and adds no detail on the policy itself.",
+        "basis": "sources",
+        "ids": [
+         "news-9418343717"
+        ]
+       }
+      ],
+      "implications": {
+       "operators": "There is no new charge to build into pricing for now. Operators should keep the current charge in their cost models and not assume it stays frozen beyond the period already reported.",
+       "carriers": "Carriers can leave the current charge in rates and contracts without adding an increase. Fuel is the cost that could still require a levy review.",
+       "drivers": "Owner drivers keep the current charge in their cost base, so there is no new per kilometre cost to recover. Diesel remains the cost most likely to squeeze margins.",
+       "customers": "Shippers are unlikely to see a charge related rate rise from this item. Fuel levy movements could still affect what they pay.",
+       "supply_chain": "There is no direct change to network costs from this decision. Any later reversal of the freeze could flow into linehaul pricing."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "Carriers keep the current charge in their cost base and have no new charge to build into rates or contracts.",
+        "basis": "confirmed",
+        "ids": [
+         "news-9418343717"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "The freeze is reported as running until at least July 2027, so the increase could return to the agenda after that date.",
+        "basis": "confirmed",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Fuel levies could become the main pricing pressure, since diesel is still moving and the road user charge is not.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "3 per cent",
+         "what": "Size of the proposed heavy vehicle road user charge increase that has been shelved",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        },
+        {
+         "value": "$90 million",
+         "what": "Estimated saving to the transport industry from the freeze",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "1 January 2027",
+         "what": "Original start date of the proposed increase, now not proceeding",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        },
+        {
+         "date": "July 2027",
+         "what": "Date until at least which the freeze is reported to apply",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "Federal Government",
+        "Industry groups"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The government will not go ahead with an increase to the heavy vehicle road user charge, and carriers keep the current charge in their cost base.",
+        "ids": [
+         "news-9418343717"
+        ]
+       },
+       {
+        "text": "Industry groups have welcomed the decision.",
+        "ids": [
+         "news-9418343717"
+        ]
+       },
+       {
+        "text": "The Federal Government shelved a proposed 3 per cent increase until at least July 2027, saving the industry an estimated $90 million.",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Is the increase cancelled or only deferred, and what happens to the charge after July 2027?",
+       "Which industry groups welcomed the decision, and has the government confirmed it in an official statement or budget paper?"
+      ],
+      "watch_next": [
+       "An official government or departmental statement confirming the freeze and its end date.",
+       "Any decision on how the charge will be reviewed after July 2027.",
+       "Fuel levy movements as diesel prices continue to change."
+      ],
+      "perspective": {
+       "headline": "The freeze is old news, diesel is the cost to watch",
+       "body": "This story repeats a decision we have already reported and adds only industry applause. A sensible operator should not treat the freeze as permanent. Keep the current charge in your cost model and avoid giving customers a rate promise that assumes it stays frozen forever. The real exposure this month is fuel, so check that your levy mechanism tracks diesel properly and reviews often enough. Relief on the charge does not fix a levy that lags the pump."
+      },
+      "recommendation": {
+       "verdict": "reject",
+       "reason": "The decision was already published on 7 December 2026 and the new item adds only industry reaction from one unofficial source. A separate diesel and fuel levy piece may be worth considering instead.",
+       "research_needed": [
+        "Official confirmation of the freeze and whether it is a deferral or a cancellation",
+        "Whether any detail has emerged beyond what is already reported",
+        "Diesel terminal gate price trend for a possible separate fuel levy story"
+       ],
+       "model_verdict": "reject"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-07T08:08+00:00"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Bass Strait freight disruption risk as Strait Link workers prepare for industrial action vote",
+     "summary": "Freight services connecting Tasmania and mainland Australia could face disruption, with Strait Link Shipping employees set to vote on protected industrial action following a long-running enterprise bargaining dispute.",
+     "who": "",
+     "when": "",
+     "story": "The Fair Work Commission has rejected Strait Link's objection that the union moved too soon, clearing the way for a ballot sought by the CFMEU's Maritime Union of Australia division.\n\nBargaining has been underway since May 2022, with pay increases, leave entitlements, home port arrangements and allowances among the outstanding issues.\n\nThe ballot closes on 15 December 2026, with a compulsory conciliation conference also forming part of the Commission's process.\n\nAny industrial action could have implications for Bass Strait freight movements, shipping schedules and businesses relying on the route to move goods between Tasmania and the mainland.",
+     "impact": "Four years of bargaining highlights just how drawn-out this dispute has become. While no industrial action has been approved, the prospect of disruption is one freight operators and customers will be watching closely. Even the possibility of interruption is a reminder of how exposed supply chains can be when critical transport services face industrial action.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-01852e33"
+     ],
+     "edited": true
     }
    ]
   },
