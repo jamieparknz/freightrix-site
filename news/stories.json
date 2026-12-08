@@ -2,6 +2,519 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-09-acfs-md-rejects-collapse-claims-as-company-continues-operating",
+   "first_day": "2026-12-09",
+   "updated_day": "2026-12-09",
+   "versions": [
+    {
+     "day": "2026-12-09",
+     "headline": "ACFS MD rejects collapse claims as company continues operating under administration",
+     "summary": "ACFS Port Logistics Australia Managing Director Terry Tzaneros has rejected suggestions the business is facing collapse, confirming its port operations remain active while administrators and receivers work through its financial restructuring.",
+     "who": "",
+     "when": "",
+     "story": "In a statement issued on 8 December, Tzaneros said ACFS facilities across Australia continued to operate and service customers during what he described as one of the busiest periods of the year.\n\nHe also disputed reporting about the company's financial position, expressing confidence that the final assessment of liabilities would be significantly lower than previously reported.\n\nTzaneros said Salea Advisory had supported the continuation of operations during administration and that the business had undertaken restructuring, including removing redundant or underperforming warehouse operations.\n\nHe also rejected suggestions of maintenance issues or operational delays, saying vehicle servicing had continued in line with manufacturer requirements and relevant NHVR standards.\n\nOne company vehicle experienced a mechanical fault in November, which Tzaneros described as an isolated incident.\n\nThe managing director said further details about the company's future and recapitalisation would be communicated once available, with administrators and receivers expected to provide an update.",
+     "impact": "ACFS remains a significant player in Australia's container logistics sector, making the outcome of its administration important to customers, employees, subcontractors and the wider freight industry. While management has reaffirmed that operations continue, the company's longer-term position remains unresolved. The next update from the administrators and receivers will be critical in establishing the financial position, ownership structure and future direction of the business.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-ba1eb8ca"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-09-tasmanian-freight-assistance-extended-to-2028",
+   "first_day": "2026-12-09",
+   "updated_day": "2026-12-09",
+   "versions": [
+    {
+     "day": "2026-12-09",
+     "headline": "Tasmanian freight assistance extended to 2028",
+     "summary": "The Federal Government has extended the 25% increase in Tasmanian Freight Equalisation Scheme (TFES) assistance rates until 30 June 2028, providing continued support for eligible businesses moving freight across Bass Strait.",
+     "who": "Tasmanian shippers and carriers",
+     "when": "To 2028",
+     "story": "The increased rates, introduced in July 2025, were originally due to expire in June 2027. The extension provides another year of higher assistance while the Government considers recommendations from an independent review of the scheme.\n\nInfrastructure Minister Catherine King said the scheme had played an important role in helping Tasmanian businesses compete with mainland operators.\n\n\u201cWe\u2019re proud to continue supporting Tasmanian businesses to get their products onto the shelves of mainland stores and service providers,\u201d Ms King said.\n\nAgriculture Minister Julie Collins said the extension would give farmers and producers greater certainty to plan and invest.\n\n\u201cThis is good news for Tasmanian farmers and producers, providing them with greater certainty to plan, invest and grow their businesses,\u201d Ms Collins said.\n\nHowever, Senator Tammy Tyrrell said the extension alone would not deliver the broader changes needed.\n\n\u201cPutting more money into TFES isn\u2019t, by itself, the reform Tasmania needs,\u201d Senator Tyrrell said, calling for a scheme that is cheaper, quicker and simpler to use.",
+     "impact": "The extension provides welcome certainty for Tasmanian businesses and the freight networks supporting them. For carriers operating across Bass Strait, the assistance is relevant to customers' freight costs and the competitiveness of Tasmanian supply chains. However, the longer-term question remains whether the scheme adequately reflects the actual cost of moving freight across Bass Strait. The independent review will be important in determining whether further changes are needed.",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "MHD Supply Chain"
+     ],
+     "ids": [
+      "news-6273245806"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "Tasmanian freight assistance has been extended to 2028, according to a single trade report.",
+      "why_it_matters": "Freight assistance for Tasmania affects the cost of moving goods across Bass Strait, which shapes carrier margins and shipper pricing. An extension to 2028 would give operators a longer horizon for planning contracts and rates. The detail of what is covered, and who is eligible, is not yet known.",
+      "whats_new": [
+       "The extension of Tasmanian freight assistance to 2028 is reported, with no earlier FREIGHTIX coverage to compare against."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "Tasmanian freight assistance is a government support arrangement aimed at easing the extra cost of moving freight to and from the island across Bass Strait.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "Tasmania depends on sea freight for most interstate trade, so Bass Strait shipping costs flow through to carriers, shippers and consumers.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "The only source is a trade publication report, which is not an official source.",
+        "basis": "sources",
+        "ids": [
+         "news-6273245806"
+        ]
+       }
+      ],
+      "implications": {
+       "operators": "Operators with Tasmanian work may find their cost base stays more stable to 2028 if the assistance applies to their freight. This depends on scheme rules that are not yet reported.",
+       "carriers": "Carriers could use the extension when pricing multi year Tasmanian contracts, once eligibility and rates are confirmed.",
+       "customers": "Tasmanian shippers could see less pressure on freight rates if the assistance continues on current terms. This is not confirmed.",
+       "supply_chain": "Continuity of support could help keep Bass Strait freight flows predictable for supply chain participants, though the scope of the extension is unknown."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "Carriers and shippers with Tasmanian freight may need to check how the extension applies to their costs.",
+        "basis": "confirmed",
+        "ids": [
+         "news-6273245806"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "A longer assistance period could make it easier to set rates and contract terms for Tasmanian freight to 2028.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Any change to eligibility, funding level or claim process could alter who benefits, so operators may need to review their claims arrangements.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "2028",
+         "what": "Year to which Tasmanian freight assistance is reported to be extended",
+         "ids": [
+          "news-6273245806"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "2028",
+         "what": "Reported end of the extended Tasmanian freight assistance",
+         "ids": [
+          "news-6273245806"
+         ]
+        }
+       ],
+       "locations": [
+        "Tasmania",
+        "Bass Strait"
+       ],
+       "organisations": [
+        "MHD Supply Chain"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Tasmanian freight assistance has been reported as extended to 2028.",
+        "ids": [
+         "news-6273245806"
+        ]
+       },
+       {
+        "text": "The report says Tasmanian shippers and carriers are the groups affected, and that carriers with Tasmanian freight should check how the extension applies to their costs.",
+        "ids": [
+         "news-6273245806"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Which scheme or schemes are extended, and does the funding level or eligibility change from current settings?",
+       "Who pays and who can claim, and from what date does the extension apply to freight moved?"
+      ],
+      "watch_next": [
+       "An official announcement or program guidelines from the government agency that runs the assistance.",
+       "Any changes to claim processes, rates or eligible freight types.",
+       "Reaction from Tasmanian carriers and shippers on how the extension affects rates."
+      ],
+      "perspective": {
+       "headline": "Good news for Tasmanian freight, but read the fine print",
+       "body": "An extension is welcome, but a headline alone does not tell a fleet manager what they will actually receive. The value sits in the rules, such as who can claim and at what rate. Operators with Tasmanian work should not lock in new pricing on the strength of one trade report. A sensible step is to ask your shippers and your own finance team how current claims are handled, then wait for official guidance before changing contracts."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on one outlet that is not an official source, and the report gives no detail on scope, eligibility or funding. It matters to Tasmanian freight, but the key facts need checking before publication.",
+       "research_needed": [
+        "Official announcement or guidelines confirming the extension and its end date",
+        "Which scheme is extended and whether rates or eligibility change",
+        "Who administers it and how carriers or shippers claim"
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-08T08:14+00:00"
+     },
+     "source_links": [
+      {
+       "name": "MHD Supply Chain",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2NXT3AxRzhoUFpJN3pZSEhlWXhHV0x6elRWdmhqdzBJb0xXdEhJR0VCc3JTTXhfZzc1OTFUYXRTSDNMM0ZXN2JLSnpfWmwyX1FlR21rbXVUeTdJd3NSdjBaNVBfSkJ5dUN6cWh3X1RwTmNGVkNMTm9yMjIyRUVCd3d4VVk1MmY1bzZwWGpSejM?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-09-grain-access-notices-amended-as-nhvas-gives-way-to",
+   "first_day": "2026-12-09",
+   "updated_day": "2026-12-09",
+   "versions": [
+    {
+     "day": "2026-12-09",
+     "headline": "Grain access notices amended as NHVAS gives way to HVA",
+     "summary": "The NHVR has amended some grain access notices after the move from the National Heavy Vehicle Accreditation Scheme (NHVAS) to the new Heavy Vehicle Accreditation (HVA) scheme. It hits anyone running grain at higher mass limits, with the biggest changes in Queensland and South Australia.",
+     "who": "All heavy vehicle operators and owner drivers",
+     "when": "1 January 2027 increase will not go ahead",
+     "story": "The NHVR says the amended notices recognise accreditation during the changeover and keep grain access running. Some notices now recognise both NHVAS and HVA. Operators with NHVAS accreditation should check the transition arrangements to see whether it is still recognised and whether they need to act.\n\nBefore using a grain notice, operators must check whether accreditation is a condition for the mass concession they want.\n\nNew South Wales and Victoria have no substantive change. In Queensland, the Class 3 Heavy Vehicle (Grain Harvest Management Scheme) Mass Exemption Notice 2026 (No.1) now states mass limits directly instead of as a percentage uplift. It lists approved vehicles with their masses, and total mass is still subject to the notice conditions. The NHVR says entitlements and access are unchanged, and mass management accreditation is not required for the increased masses in that notice.\n\nSouth Australia's Class 3 Grain Transport Mass Exemption Notice 2026 (No.3) also states limits directly. The daily cap on trips at increased mass is gone. Trips are now unlimited across the harvest period, October to January, subject to change.\n\nIn South Australia, operators need Alternative Compliance Accreditation for mass (ACA Mass) or Mass Management accreditation. That applies where a tandem axle group with dual tyres exceeds 17.0 tonnes, or a tri axle group with dual tyres exceeds 21.0 tonnes. Certified road friendly suspension is also required for the Higher Mass Limits.\n\nNot every South Australian road manager takes part in the scheme. The NHVR website lists those that do not, and the forthcoming Online Operator's Guide will carry the same list. Operators must confirm approved access before travelling.\n\nThe NHVR says to check before each journey: the notice and mass limits, current accreditation, vehicle eligibility, mass, axle and axle spacing rules, and the approved route with any road manager conditions. Accreditation alone does not open a route. The notice conditions must be met as well.",
+     "impact": "Brief drivers on the axle group limits that trigger accreditation.",
+     "topic": "People",
+     "outlets": 3,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-2170728432"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "The Government has confirmed there will be no scheduled rise in the heavy vehicle road user charge for the 2026 to 27 financial year, so the increase planned for 1 January 2027 will not go ahead.",
+      "why_it_matters": "The charge is a direct and unavoidable cost for every heavy vehicle operator, so a freeze removes one planned increase from 2027 budgets and rate reviews. Operators are still dealing with high fuel and other running costs. The freeze helps but does not change the wider cost picture.",
+      "whats_new": [
+       "The announcement is now attributed to Transport Minister Catherine King, with the timing given as ahead of this Friday's Mid Year Economic and Fiscal Outlook update. This is not yet checked against an official release.",
+       "Heavy Vehicle Industry Australia is reported as welcoming the decision.",
+       "The story adds a wholesale diesel price update showing prices easing over the past month. This is not yet checked against an official source and it is not about the charge itself.",
+       "Apart from those additions, the substance of the story is old news."
+      ],
+      "already_reported": [
+       "The scheduled 3 per cent increase from 1 January 2027 has been shelved and the charge is frozen for the 2026 to 27 financial year.",
+       "The freeze is worth an estimated $90 million to the transport industry.",
+       "The charge stays at 32.4 cents per litre.",
+       "The announcement was made on Sunday 6 December.",
+       "The Australian Trucking Association and the Livestock, Bulk and Rural Carriers Association welcomed the freeze, and the rural carriers group asked for certainty on fuel tax credits."
+      ],
+      "context": [
+       {
+        "text": "The heavy vehicle road user charge is built into the fuel tax credit system, so a change to the charge changes the net fuel cost operators carry. This is why rural carriers link the freeze to fuel tax credit settings.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "Rural carriers have already warned that any cut to fuel tax credits would add pressure on carriers and the farmers they serve.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators can leave the planned January rise out of 2027 costings. It is unclear what happens after the freeze ends, so longer contracts should not assume the charge stays flat.",
+       "carriers": "Carriers have one less cost to pass on in rate reviews. Rural carriers may still face pressure from fuel tax credit settings, which remain unresolved.",
+       "drivers": "Owner drivers could see a small benefit because they carry the charge directly with limited ability to recover cost increases.",
+       "customers": "Shippers could see less upward pressure on freight rates from this item. It is unlikely to produce rate cuts on its own.",
+       "supply_chain": "The freeze is likely to ease cost pressure slightly across freight rates, but fuel and other costs remain the larger factors."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "The freeze is estimated to save the transport industry $90 million.",
+        "basis": "confirmed",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Operators with fixed price contracts could keep margins steadier through the 2026 to 27 financial year than they would have with an increase.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "The scheduled increase will not apply for the 2026 to 27 financial year.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "Fuel tax credit settings are the next area of cost uncertainty, according to rural carriers.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$90 million",
+         "what": "Estimated saving across the transport industry",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        },
+        {
+         "value": "3 per cent",
+         "what": "Shelved increase to the charge",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        },
+        {
+         "value": "32.4 cents per litre",
+         "what": "Charge level that stays frozen",
+         "ids": []
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "1 January 2027",
+         "what": "Date the scheduled increase would have applied and now will not",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        },
+        {
+         "date": "July 2027",
+         "what": "Earliest point the freeze is reported to run until",
+         "ids": [
+          "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "Federal Government",
+        "Heavy Vehicle Industry Australia",
+        "Australian Trucking Association",
+        "Livestock, Bulk and Rural Carriers Association"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Federal Government has shelved the 3 per cent increase to the heavy vehicle road user charge that was due on 1 January 2027.",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       },
+       {
+        "text": "The freeze is estimated to deliver $90 million in savings across the transport industry.",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What happens to the charge from July 2027, and will the deferred increase be applied later or folded into a larger rise?",
+       "Will the Mid Year Economic and Fiscal Outlook update change fuel tax credit settings, and if so from when and for which operators?"
+      ],
+      "watch_next": [
+       "The Mid Year Economic and Fiscal Outlook update for any change to fuel tax credits or the charge.",
+       "Any official ministerial release or Treasury paper that sets out how long the freeze lasts.",
+       "Further industry calls for fuel tax certainty from rural and bulk carriers."
+      ],
+      "perspective": {
+       "headline": "A useful freeze, but the fuel tax question is the bigger risk",
+       "body": "This is welcome but it only delays a decision. A sensible operator will take the January rise out of budgets and will not assume the charge stays flat past the freeze. The bigger exposure for many fleets, especially rural ones, is any change to fuel tax credits. Fleet managers could review how much of their fuel cost depends on those credits before the outlook update lands."
+      },
+      "recommendation": {
+       "verdict": "reject",
+       "reason": "The decision was already published on 7 and 8 December and the extra detail in this version is minor and not yet backed by an official source. A short update is only worthwhile if the outlook update changes fuel tax credits or the length of the freeze.",
+       "research_needed": [
+        "Obtain the official ministerial release to confirm the announcement details and the length of the freeze.",
+        "Check the Mid Year Economic and Fiscal Outlook update for fuel tax credit changes.",
+        "Verify the reported wholesale diesel figures against an official source before using them."
+       ],
+       "model_verdict": "reject"
+      },
+      "checked": {
+       "removed": 3,
+       "copied": false
+      },
+      "at": "2026-12-08T08:13+00:00"
+     },
+     "auto_photo": {
+      "url": "https://hvia.asn.au/wp-content/uploads/2026/12/LARS_HUEBNER_FOTOGRAF_0210.jpg",
+      "credit": "Heavy Vehicle Industry Australia",
+      "alt": "Photo from Heavy Vehicle Industry Australia's release: Solarh2e Charges Ahead With First Charging Hub",
+      "caption": "",
+      "page": "https://hvia.asn.au/solarh2e-charges-ahead-with-first-charging-hub/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy Vehicle Industry Australia",
+       "url": "https://hvia.asn.au/solarh2e-charges-ahead-with-first-charging-hub/",
+       "kind": "original"
+      },
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/08/heavy-vehicle-accreditation-hva-and-grain-access-notice-updates",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-09-medlog-develops-wumbulgal-intermodal-terminal-in-the-riverina",
+   "first_day": "2026-12-09",
+   "updated_day": "2026-12-09",
+   "versions": [
+    {
+     "day": "2026-12-09",
+     "headline": "MEDLOG develops Wumbulgal intermodal terminal in the Riverina",
+     "summary": "Construction is underway on MEDLOG's new Wumbulgal Intermodal Terminal in New South Wales, a development designed to improve regional freight connections with the Port of Melbourne and international markets.",
+     "who": "Regional NSW shippers and carriers",
+     "when": "",
+     "story": "Located in the Riverina, the terminal will provide an inland hub for consolidating regional freight closer to its origin, bringing container handling, storage and road-to-rail transfers together at one site.\n\nPlans include two 750-metre rail sidings, with the facility joining MEDLOG's existing rail corridor connecting Griffith, Leeton, Marrar, Bomen and Ettamogah with Melbourne.\n\nThe company says the development will provide agricultural producers, exporters and regional industries with more integrated rail and road logistics options.\n\nConstruction is progressing following development approvals and site establishment. Operations will commence following testing, regulatory approvals and customer onboarding.",
+     "impact": "The Riverina is a significant agricultural and regional freight market, making improved access to intermodal infrastructure commercially relevant for local businesses. The terminal could provide an alternative to long-haul road transport for suitable containerised freight, while creating opportunities for road operators to participate in first- and last-mile movements. The key will be attracting sufficient freight volumes to support regular rail services and making the economics competitive for regional customers.",
+     "topic": "Roads and infrastructure",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-3086833614"
+     ],
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Port_of_Melbourne_%289376548986%29_%283%29.jpg/1920px-Port_of_Melbourne_%289376548986%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chris Phutully from Australia",
+      "alt": "As part of Open House Melbourne 2013, the Port of Melbourne were offering tours every 45 minutes around the port for free. There was a lot of interest, just turn up and wait patiently in line. If you ",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Port_of_Melbourne_(9376548986)_(3).jpg",
+      "kind": "file",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "what": "Port of Melbourne (9376548986) (3)",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/medlog-develops-new-riverina-terminal/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-09-australian-truck-and-van-sales-fall-9-5-as",
+   "first_day": "2026-12-09",
+   "updated_day": "2026-12-09",
+   "versions": [
+    {
+     "day": "2026-12-09",
+     "headline": "Australian truck and van sales fall 9.5% as market downturn continues",
+     "summary": "Australia's commercial vehicle market continued to lose momentum in November, with new truck and van deliveries falling 9.5% compared with the same month in 2025, as every segment recorded a decline.",
+     "who": "Truck buyers, dealers and fleet owners",
+     "when": "",
+     "story": "A total of 3,448 new commercial vehicles were registered during November, down 362 units year-on-year. The year-to-date market is now 13.3% behind the same period last year.\n\nMedium-duty trucks have been hit hardest, with sales down 28.6% year-to-date. Light-duty registrations have fallen 15.2%, heavy-duty 8.6% and vans 7.5%.\n\nHeavy-duty sales provided some relative resilience over the year, although November registrations fell to 1,105 units, down 11.1% on the previous year.\n\nIsuzu remained Australia's dominant commercial vehicle brand, recording 847 November sales and holding 24.6% of the overall market. Hino followed with 300 units, ahead of Fuso with 276.\n\nKenworth led the heavy-duty segment with 212 registrations, narrowly ahead of Volvo on 210. Isuzu continued to dominate medium and light-duty sales, while LDV outsold Mercedes-Benz in the van segment for November.",
+     "impact": "",
+     "topic": "Fuel and costs",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-7738189090"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/new-truck-sales-continue-to-slide/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-hino-ballarat-and-geelong-dealerships-combine-into-one-operation",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-09",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Hino Ballarat and Geelong dealerships combine into one operation",
+     "summary": "Two Victorian Hino dealerships are joining forces under new ownership, creating a combined operation aimed at streamlining truck sales, servicing and delivery.",
+     "who": "Hino fleets in western Victoria",
+     "when": "",
+     "story": "Chris Alizzi and Ian Deacon have taken ownership of the Ballarat and Geelong dealerships, bringing them together under the new VicWest Hino brand.\n\nLed by Mick Zielinski, the operation will see the Ballarat dealership relocate to Learmonth Road, with truck bodybuilders also operating from the site.\n\nThe move aims to bring chassis sales, body-building and delivery closer together, potentially reducing lead times for customers.",
+     "impact": "For operators, less time waiting for a completed truck means more opportunity to get assets on the road. Bringing dealerships and bodybuilders together could be a smart move for regional customers.",
+     "topic": "General",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-9833106356"
+     ],
+     "edited": true
+    },
+    {
+     "day": "2026-12-09",
+     "headline": "Hino expands Takata airbag recall to 1,460 trucks after manufacturing date correction",
+     "summary": "Hino Motor Sales Australia has amended the manufacturing dates for a voluntary Takata airbag recall, with 1,460 Hino 300 Series trucks built between November 2016 and June 2017 now identified as affected.",
+     "who": "",
+     "when": "",
+     "story": "The revised dates differ from the original notification issued on 27 November, which incorrectly listed the affected manufacturing period as November 2017 to June 2018.\n\nThe recall relates to a specific front passenger airbag inflator that may deteriorate following repeated temperature changes in high-humidity environments.\n\nIf the inflator ruptures during deployment, metal fragments could be projected into the vehicle cabin, potentially causing serious injury or death.\n\nHino said it had not identified degradation in the inflator propellant in the parts it had collected but was proceeding with the recall as a precautionary measure.\n\nThe company will contact affected owners by mail, while operators can check their vehicle's recall status at hino.com.au/recall or contact the Hino Care Centre on 1300 014 466.",
+     "impact": "",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-6148733860"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
    "slug": "2026-12-08-work-starts-on-190-million-upgrade-of-key-sydney",
    "first_day": "2026-12-08",
    "updated_day": "2026-12-08",
@@ -741,32 +1254,6 @@
      ],
      "ids": [
       "news-1669577542"
-     ],
-     "edited": true
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-07-hino-ballarat-and-geelong-dealerships-combine-into-one-operation",
-   "first_day": "2026-12-07",
-   "updated_day": "2026-12-07",
-   "versions": [
-    {
-     "day": "2026-12-07",
-     "headline": "Hino Ballarat and Geelong dealerships combine into one operation",
-     "summary": "Two Victorian Hino dealerships are joining forces under new ownership, creating a combined operation aimed at streamlining truck sales, servicing and delivery.",
-     "who": "Hino fleets in western Victoria",
-     "when": "",
-     "story": "Chris Alizzi and Ian Deacon have taken ownership of the Ballarat and Geelong dealerships, bringing them together under the new VicWest Hino brand.\n\nLed by Mick Zielinski, the operation will see the Ballarat dealership relocate to Learmonth Road, with truck bodybuilders also operating from the site.\n\nThe move aims to bring chassis sales, body-building and delivery closer together, potentially reducing lead times for customers.",
-     "impact": "For operators, less time waiting for a completed truck means more opportunity to get assets on the road. Bringing dealerships and bodybuilders together could be a smart move for regional customers.",
-     "topic": "General",
-     "outlets": 2,
-     "verified": true,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": [
-      "news-9833106356"
      ],
      "edited": true
     }
