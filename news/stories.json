@@ -2,6 +2,414 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-10",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
+     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+     "who": "",
+     "when": "",
+     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
+     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-f9cdcdc1"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-10",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "Singleton Bypass open, old permits cover the New England Highway",
+     "summary": "The Singleton Bypass on the New England Highway is open. Operators with a Class 1, 2 or 3 permit for the old route through town can use it without a new permit.",
+     "who": "Operators with Class 1, 2 or 3 permits through Singleton, NSW",
+     "when": "Now",
+     "story": "The NHVR published two Singleton Bypass Authorisation Notices on the Federal Register of Legislation. One covers New South Wales Class 1 and 3 permits and the other covers Class 2. Both are titled 2026 (No.1).\n\nThey apply to permits for the former alignment through Maitland Road, George Street and Hilltop Road. The NHVR said the notices keep access going while renewed permits pick up the new route over time.\n\nOperators must still meet the conditions of their existing permit and the relevant bypass notice.",
+     "impact": "",
+     "topic": "Rules and regulation",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-402475832"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "The Singleton Bypass on the New England Highway has opened, and two new authorisation notices let holders of existing Class 1, 2 or 3 permits for the old route through town use it without a new or amended permit.",
+      "why_it_matters": "Permit loads can use the bypass straight away, so operators do not need to wait for permit changes. Drivers and schedulers still need to know the route has changed and that existing permit conditions and the notice conditions apply. Getting this wrong could put a permit load off its approved route.",
+      "whats_new": [
+       "The bypass is open and two Singleton Bypass Authorisation Notices 2026 (No.1) have been published on the Federal Register of Legislation.",
+       "One notice covers New South Wales Class 1 and 3 permits and the other covers Class 2.",
+       "Existing permit holders for the former alignment can use the bypass without a new or amended permit."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The notices apply to permits issued for the former New England Highway alignment through Singleton, which ran along Maitland Road, George Street and Hilltop Road.",
+        "basis": "sources",
+        "ids": [
+         "news-402475832"
+        ]
+       },
+       {
+        "text": "The notices give continuity of access while the new route is progressively reflected in permits as they are renewed.",
+        "basis": "sources",
+        "ids": [
+         "news-402475832"
+        ]
+       }
+      ],
+      "implications": {
+       "operators": "Operators with permit loads through Singleton could use the bypass now, but should check each permit and the matching notice before dispatch. Permits may need to be checked again at renewal to confirm the new route is listed.",
+       "carriers": "Carriers running oversize or overmass work on the New England Highway could update route plans and job sheets so the bypass is used where the notice allows.",
+       "drivers": "Drivers on permit loads need to be told the route has changed and that permit conditions still apply on the bypass.",
+       "customers": "Shippers booking permit loads through Singleton could see a different route and possibly different transit planning, although the sources do not say whether times change.",
+       "supply_chain": "Better freight movement along the New England Highway is stated as an aim of the bypass, though the sources give no measured effect yet."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "Existing permit holders do not need a new or amended permit to use the bypass, but must still comply with their existing permit conditions and the relevant notice.",
+        "basis": "confirmed",
+        "ids": [
+         "news-402475832"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "The new route is expected to improve freight movements along the New England Highway.",
+        "basis": "confirmed",
+        "ids": [
+         "news-402475832"
+        ]
+       },
+       {
+        "kind": "regulatory",
+        "text": "A load that follows the bypass but does not meet the notice or permit conditions could be in breach of its permit.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "operational",
+        "text": "Operators who plan the old route out of habit or from outdated job sheets could send permit loads through town when the bypass is available.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "2026 (No.1)",
+         "what": "Title number of both Singleton Bypass Authorisation Notices",
+         "ids": [
+          "news-402475832"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Singleton, NSW",
+        "New England Highway",
+        "Maitland Road",
+        "George Street",
+        "Hilltop Road"
+       ],
+       "organisations": [
+        "NHVR",
+        "Federal Register of Legislation"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The new Singleton Bypass has officially opened as a route around Singleton on the New England Highway.",
+        "ids": [
+         "news-402475832"
+        ]
+       },
+       {
+        "text": "Two Singleton Bypass Authorisation Notices have been published on the Federal Register of Legislation, one for New South Wales Class 1 and 3 and one for Class 2.",
+        "ids": [
+         "news-402475832"
+        ]
+       },
+       {
+        "text": "Holders of an existing Class 1, 2 or 3 permit for the former alignment through Singleton can access the bypass without a new or amended permit.",
+        "ids": [
+         "news-402475832"
+        ]
+       },
+       {
+        "text": "Operators must still comply with the requirements and conditions of their existing permits and the relevant notice.",
+        "ids": [
+         "news-402475832"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What specific conditions in the notices apply on the bypass, and do they differ between the Class 1 and 3 notice and the Class 2 notice?",
+       "Do the notices have an end date, or do they stay in force until all affected permits have been renewed?"
+      ],
+      "watch_next": [
+       "Any NHVR update on how renewed permits will list the bypass.",
+       "Whether other permit classes or states need similar notices for the bypass.",
+       "Operator feedback on whether the bypass changes transit times for permit loads."
+      ],
+      "perspective": {
+       "headline": "Check the notice, then update the route on every permit job",
+       "body": "This is a practical fix more than a big change. The risk is not the bypass itself but a gap between what dispatch knows and what drivers do. A sensible operator would read both notices, compare them with each permit on file and update route plans and job sheets. It is also worth marking which permits come up for renewal so the new route ends up on the permit itself. Until then, treat the notice as an addition to the permit and not a replacement for it."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on a single NHVR post and the actual notice text has not been checked, so the conditions are unknown. It is relevant to permit operators now, so it is worth confirming and publishing quickly.",
+       "research_needed": [
+        "Read both notices on the Federal Register of Legislation and confirm their conditions and any end date.",
+        "Confirm with the NHVR whether other permit classes or vehicle types are covered.",
+        "Check the date the bypass opened to traffic."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": true
+      },
+      "at": "2026-12-09T08:06+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg/1920px-New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kerry Raymond",
+      "alt": "New England Highway, looking north from Emu Creek State School, East Greenmount, 2022",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:New_England_Highway,_looking_south_from_Emu_Creek_State_School,_East_Greenmount,_2022.jpg",
+      "kind": "file",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "what": "New England Highway, looking south from Emu Creek State School, East Greenmount, 2022",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/09/singleton-bypass-authorisation-notices",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-nhvr-urges-operators-to-prepare-for-storms-floods-and",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-10",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "NHVR urges operators to prepare for storms, floods and bushfires",
+     "summary": "The National Heavy Vehicle Regulator (NHVR) is urging transport operators to prepare for severe summer weather, warning that storms, flooding and bushfires can quickly disrupt freight routes and leave drivers facing unexpected road closures and access restrictions.",
+     "who": "All heavy vehicle operators and drivers",
+     "when": "This summer",
+     "story": "NHVR Director of Service Delivery Zack Kennie said operators should review their routes, permits and contingency plans before conditions deteriorate.\n\n\u201cStorms, flooding, bushfires and other severe weather events can quickly disrupt roads and freight routes, making planning before a journey critical to keeping drivers safe and freight moving,\u201d Mr Kennie said.\n\nThe regulator is advising operators to check that permits remain current, identify suitable alternative routes and monitor road conditions before dispatching vehicles.\n\nImportantly, the NHVR warned against assuming a detour suitable for general traffic will accommodate a heavy vehicle. Alternative roads may have restrictions relating to vehicle dimensions, mass or approved access.\n\nOperators are also being encouraged to check tyres, brakes and lighting, ensure loads are properly restrained and equip vehicles with emergency supplies, including drinking water, a torch, reflective vest and first-aid equipment.\n\nThe NHVR has specifically warned drivers against using back roads or informal tracks to bypass road closures.",
+     "impact": "Severe weather can quickly turn a routine freight movement into a major operational disruption. For transport businesses, contingency planning needs to happen before a vehicle leaves the depot, not after a road is closed. Operators should ensure dispatch teams and drivers know who to contact, where approved alternative routes are available and when a journey needs to be postponed. Ultimately, keeping freight moving cannot come at the expense of driver safety or compliance with heavy vehicle access requirements.",
+     "topic": "Rules and regulation",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-2139143579"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The NHVR is urging heavy vehicle operators and drivers to prepare early for storms, floods, fires and other severe conditions this summer.",
+      "why_it_matters": "Severe weather can cut off routes and strand drivers and loads. The regulator is asking operators to plan before an event rather than react during one. That makes reroute plans and contact lists a practical readiness task for every fleet.",
+      "whats_new": [
+       "The NHVR, through its Director Service Delivery, has issued a public call for operators and drivers to prepare early for the summer severe weather season."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The NHVR names storms, floods, fires and other severe conditions as the risks operators should prepare for.",
+        "basis": "sources",
+        "ids": [
+         "news-2139143579"
+        ]
+       },
+       {
+        "text": "The NHVR is the national regulator for heavy vehicles, so its seasonal warnings are aimed at operators and drivers across state borders.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "FREIGHTIX has no earlier reporting on this subject, so there is no earlier NHVR weather advice in our own record to compare against.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators could review reroute options for key runs and confirm who to call if a route is cut off. This is analysis, as the source only urges early preparation.",
+       "carriers": "Carriers may want to check that dispatch and depot teams share the same contingency plan and contact details before severe weather arrives.",
+       "drivers": "Drivers could be briefed on what to do if a road closes ahead of them, and who to contact.",
+       "customers": "Customers and shippers may face delays if routes are cut off, so they could ask carriers about contingency plans for time critical freight.",
+       "supply_chain": "Disruption on one cut route could flow through to depots and delivery windows downstream, particularly on runs with few alternatives."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Operators that have not planned reroutes or contacts could lose time and have drivers stranded if a run is cut off.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "safety",
+        "text": "Early preparation is intended to help prevent operators and drivers from being caught out by severe conditions.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2139143579"
+        ]
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "This summer",
+         "what": "Period for which the NHVR wants operators prepared for severe weather.",
+         "ids": [
+          "news-2139143579"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "National Heavy Vehicle Regulator (NHVR)",
+        "PowerTorque"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The NHVR is calling on the heavy vehicle industry to prepare ahead of time for storms, floods, fires and other severe conditions.",
+        "ids": [
+         "news-2139143579"
+        ]
+       },
+       {
+        "text": "NHVR Director Service Delivery Zack Kennie said preparing early could help prevent operators and drivers from being caught out.",
+        "ids": [
+         "news-2139143579"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Does the NHVR offer specific tools, such as route or closure information or permit contacts, to help operators during an event?",
+       "Are there any changes to access or permit arrangements during declared emergencies, and who should operators contact to confirm them?"
+      ],
+      "watch_next": [
+       "Any NHVR follow up with specific tools, checklists or contacts for severe weather.",
+       "Road closure and flood warnings from state road authorities on major freight corridors.",
+       "Whether any operator or industry body issues its own preparation guidance."
+      ],
+      "perspective": {
+       "headline": "Plan the detour before the road closes",
+       "body": "This is a sensible reminder rather than a change in rules. The value is in the doing. A fleet manager could sit down with schedulers and pick the runs with the fewest alternative routes. Then write down the reroute and the phone numbers for each. Drivers who know the plan before a closure will lose less time and take fewer risks."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on a single non official source and the available text is cut short, so the NHVR's actual advice is not yet clear. It is a seasonal reminder with no new rule, so it should not lead.",
+       "research_needed": [
+        "Obtain the full NHVR statement and the specific preparation steps it lists.",
+        "Confirm whether the NHVR has published tools, contacts or emergency access arrangements for operators."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-09T08:06+00:00"
+     },
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/heavy-vehicle-industry-urged-to-prepare-for-severe-weather-season/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-5-2-million-for-13-heavy-vehicle-safety-projects",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-10",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "$5.2 million for 13 heavy vehicle safety projects, including bridge strike trial",
+     "summary": "The Federal Government is investing $5.2 million in 13 heavy vehicle safety projects, including an artificial intelligence trial designed to prevent oversize and overmass (OSOM) trucks from striking low-clearance bridges.",
+     "who": "Operators, drivers and oversize haulers",
+     "when": "",
+     "story": "The funding is being delivered through Round 11 of the Heavy Vehicle Safety Initiative (HVSI), administered by the National Heavy Vehicle Regulator (NHVR).\n\nThe Queensland Transport and Logistics Council (QTLC) will use its funding to trial AI-powered bridge height detection and vehicle dimension monitoring. The technology is designed to warn drivers and operators when approaching height-restricted structures, including rail bridges.\n\nQTLC Chair Neil Findlay said bridge strikes remained one of the freight industry's most disruptive and preventable incidents.\n\n\u201cBridge strikes are one of the most disruptive, costly and preventable incidents facing Australia's freight network,\u201d Mr Findlay said.\n\nThe trial will test technology already being used in the UK, with the potential to improve network access, productivity and supply chain efficiency.\n\nOther Round 11 projects include a smartphone-based fatigue detection app, safer heavy vehicle route planning, regional railway crossing alerts, electric vehicle recovery training and improved livestock transport safety education.\n\nThe funding also supports simulator training for international drivers and research into heavy vehicle safety and Performance Based Standards (PBS) combinations.\n\nSince 2016, the Federal Government has invested nearly $50 million through the initiative, supporting more than 195 industry-led projects.",
+     "impact": "The latest funding round highlights how technology is increasingly being used to address some of the freight industry's most persistent safety risks. Bridge strikes are a particularly costly example, creating infrastructure damage, network closures, traffic disruption and significant consequences for operators. The QTLC trial is worth watching because preventing a strike before a vehicle reaches a restricted structure could deliver benefits well beyond the individual operator. The challenge will be translating a successful trial into technology that is widely adopted across the heavy vehicle industry.",
+     "topic": "Safety and enforcement",
+     "outlets": 5,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-8517221573"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bridge_bidding_sequence.jpg/1920px-Bridge_bidding_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "KoeppiK",
+      "alt": "This picture shows an auction of contract bridge with bidding boxes. The player at the bottom (north) is dealer and starts with \"Pass\". The auction continues clockwise. The next player (at the left si",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridge_bidding_sequence.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Bridge bidding sequence",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/09/more-funding-for-innovative-heavy-vehicle-safety-projects",
+       "kind": "original"
+      },
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHZJSTNRdUxUYVBEM0xPZHdjbmg4NjhkZ25udmxjM2NXV1ZJYU1EWXhJLTZORWZpcmd0M0N5U2pWSUE0SDEwR25UTU1zYjY3WU9wbk5uVjFHa0Z1a2R1QlBoUEdzZ1FhejRLQUtoRE52YjhxSGJGVVR1QmlKRS1aRU1oR0R4LS1zc2ZMcjVmVk5KWWFKeFZnSWxn?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-09-acfs-md-rejects-collapse-claims-as-company-continues-operating",
    "first_day": "2026-12-09",
    "updated_day": "2026-12-09",
