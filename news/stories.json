@@ -2,9 +2,223 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-11-natroad-tells-inquiry-road-freight-needs-help-to-adopt",
+   "first_day": "2026-12-11",
+   "updated_day": "2026-12-11",
+   "versions": [
+    {
+     "day": "2026-12-11",
+     "headline": "NatRoad warns rising costs threaten road freight business viability",
+     "summary": "NatRoad has told a House of Representatives economics committee that rising operating costs, tight margins and fragmented regulation are undermining the viability of Australian road freight businesses, arguing that technology adoption must be supported by broader productivity reform.",
+     "who": "Road freight operators",
+     "when": "",
+     "story": "In its submission to the committee\u2019s inquiry into using technology to improve productivity, NatRoad said road freight carries around 80% of Australia's non-bulk domestic freight task.\n\nThe association highlighted business survival as a key concern, stating that only 46% of road transport businesses established in 2021\u201322 were still trading by June 2025.\n\nNatRoad identified a growing list of costs facing operators, including road user charges, tolls, permit fees, Chain of Responsibility compliance, payroll tax, payday superannuation and differences in licensing requirements between states.\n\nIt argued these costs are generally imposed independently, without sufficient consideration of their combined impact on operators or the freight rates needed to recover them. Fuel price volatility during 2026 and ongoing driver shortages have added further pressure.\n\nNatRoad believes technology can improve productivity through better vehicle utilisation, fewer empty and part-loaded movements, reduced waiting times and downtime, and automated administration. However, it says operators need support to adopt these systems.\n\nIts recommendations include a long-term strategic transport framework, a national road freight technology roadmap, consistent national data standards, industry benchmarking, faster regulatory approvals and free access to new data sources for real-time load and trip management. It also wants annual Build Back Better funding to deliver road infrastructure suitable for High Productivity Vehicles.",
+     "impact": "NatRoad's submission raises an important distinction between technology availability and the ability of operators to invest in it. Digital platforms can help carriers improve utilisation, reduce administration and make better commercial decisions. But those benefits require capital, reliable data and systems that work across customers, jurisdictions and supply-chain partners. For an industry dominated by small and medium-sized businesses, the cost of adopting technology can be difficult to justify when margins are already under pressure. The broader issue is whether productivity improvements can be achieved while operators continue to navigate fragmented regulation, rising compliance costs and inconsistent access requirements. The challenge for government is not simply encouraging more",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "NatRoad"
+     ],
+     "ids": [
+      "news-1993818270"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "NatRoad has told a House of Representatives economics committee inquiry that road freight needs support to adopt new technology, and has asked for a national strategy, data framework, benchmarking and faster regulatory approvals.",
+      "why_it_matters": "NatRoad links rising costs, tight margins and a high rate of business failure to the case for technology support. The inquiry is a federal forum where the industry's cost and compliance concerns can reach policy makers. Any recommendation on data standards or approvals could change daily paperwork for operators in every state and territory.",
+      "whats_new": [
+       "NatRoad has made a submission to the House of Representatives economics committee inquiry into using technology to lift productivity.",
+       "The submission asks for a long term strategic transport framework, a road transport productivity technology roadmap and a national road freight data framework with the same standards in every state and territory.",
+       "It also asks for a national benchmarking framework, faster regulatory approvals, free access to new data sources for real time load and trip management, and annual Build Back Better funding to a standard that suits High Productivity Vehicles."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "NatRoad says road carries 80% of all non bulk domestic freight, which it uses to argue that road freight cost and reliability set the cost and reliability of supply chains across every sector.",
+        "basis": "sources",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "NatRoad says only 46% of road transport businesses started in 2021/22 were still trading by June 2025.",
+        "basis": "sources",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "NatRoad lists road user charges, tolls, permit fees, Chain of Responsibility compliance, payroll tax, payday superannuation and state by state licensing differences, and says each is imposed on its own with no check of the combined effect on freight rates, viability or national competitiveness.",
+        "basis": "sources",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "Chain of Responsibility law spreads legal duties for road safety and compliance beyond the driver to others in the supply chain, such as consignors, schedulers and loaders.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "Heavy vehicle rules are largely set by states and territories, and permit and licensing practice can differ between jurisdictions, which is the inconsistency NatRoad is pointing to.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators could see little change soon, because this is a submission to an inquiry and not a decision. If the committee backs faster approvals and common data standards, permit and compliance paperwork could get simpler over time. Operators may want to review which of their own systems could cut empty running and waiting time.",
+       "carriers": "Carriers could benefit if technology support or funding follows, but the submission sets no amounts or eligibility. Smaller carriers may be most exposed to adoption costs without support.",
+       "drivers": "NatRoad calls driver shortages a productivity problem. Technology that cuts waiting time and downtime could ease some pressure on drivers' time, but the submission does not say how.",
+       "customers": "Shippers could face continued upward pressure on freight rates if the cost pile up NatRoad describes continues. Better load use could offset some of that, but no evidence is given.",
+       "supply_chain": "A national data framework with the same standards in every state could make load and trip data easier to share across the chain, though no design or timing is offered."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "NatRoad says rising costs and tight margins are threatening the viability of road freight businesses, and cites the 46% survival figure for businesses started in 2021/22.",
+        "basis": "confirmed",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "NatRoad says new technology can lift vehicle use, cut empty and part loaded running, cut waiting time and downtime, and automate administration, on condition that carriers get support to adopt it.",
+        "basis": "confirmed",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "kind": "regulatory",
+        "text": "If the committee adopts the call for the same data standards and faster approvals in every state and territory, operators could face fewer state by state differences in permits and licensing. This depends on the committee and on state and territory governments.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "Without support, the cost of adopting technology could fall hardest on small operators already working on thin margins.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "80%",
+         "what": "Share of non bulk domestic freight NatRoad says is carried by road",
+         "ids": [
+          "news-1993818270"
+         ]
+        },
+        {
+         "value": "46%",
+         "what": "Share of road transport businesses started in 2021/22 still trading by June 2025, per NatRoad",
+         "ids": [
+          "news-1993818270"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Australia",
+        "All states and territories"
+       ],
+       "organisations": [
+        "NatRoad",
+        "House of Representatives Standing Committee on Economics"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "NatRoad has made a submission to the House of Representatives Standing Committee on Economics inquiry into the use of technology to assist in improving productivity.",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "NatRoad says road freight carries 80% of all non bulk domestic freight.",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "NatRoad says just 46% of road transport businesses started in 2021/22 were still in business by June 2025.",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "NatRoad says road user charges, tolls, permit fees, Chain of Responsibility compliance, payroll tax, payday superannuation and state by state licensing and regulatory variations are imposed independently, without assessment of their cumulative impact.",
+        "ids": [
+         "news-1993818270"
+        ]
+       },
+       {
+        "text": "NatRoad says 2026 has demonstrated the impacts of fuel price volatility and uncertainty, and that labour shortages, particularly for drivers, are a productivity problem.",
+        "ids": [
+         "news-1993818270"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What would the national data framework and the free data access cost, who would pay for it, and which state and territory agencies would have to agree to the same standards?",
+       "What would annual Build Back Better funding look like in dollars and eligibility, and would it reach small operators or only those running High Productivity Vehicles?"
+      ],
+      "watch_next": [
+       "Whether the committee holds public hearings or publishes other submissions on the inquiry, including from state road agencies and shippers.",
+       "Whether the committee's report backs the data framework, benchmarking and faster approvals, and how the government responds.",
+       "Any move by the National Heavy Vehicle Regulator or state agencies on permit approval times and data standards."
+      ],
+      "perspective": {
+       "headline": "A cost case dressed as a technology case",
+       "body": "This submission uses technology as the way into a wider argument about the cost pile up on carriers. That is a smart framing for a productivity inquiry. The asks are broad and carry no price tag, so the real test is whether the committee turns them into specific recommendations. A sensible fleet manager would not wait for that. Check where empty running and waiting time are costing you most, and keep the data that would back a funding claim if a scheme does appear. Faster permit approvals are the ask most likely to change day to day work, so watch that one closely."
+      },
+      "recommendation": {
+       "verdict": "monitor",
+       "reason": "This is an industry body submission to a parliamentary inquiry, from a single outlet and with no official source. It sets out asks and not decisions, so it is worth tracking but not leading with.",
+       "research_needed": [
+        "Confirm the submission and its asks on the committee's inquiry page, and check the closing date for submissions and hearing dates.",
+        "Check the source for the 80% and 46% figures that NatRoad cites.",
+        "Find out whether other industry bodies or state agencies have lodged submissions on data standards or permit approvals."
+       ],
+       "model_verdict": "monitor"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-10T08:10+00:00"
+     },
+     "auto_photo": {
+      "url": "https://www.natroad.com.au/wp-content/uploads/2026/12/KW-T909-BAARTZ-LL-TOW-VOSS-CLEAN-2022-2.jpg",
+      "credit": "NatRoad",
+      "alt": "Inquiry into the use of technology to assist in improving productivity",
+      "caption": "",
+      "page": "https://www.natroad.com.au/inquiry-into-the-use-of-technology-to-assist-in-improving-productivity/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "NatRoad",
+       "url": "https://www.natroad.com.au/inquiry-into-the-use-of-technology-to-assist-in-improving-productivity/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
    "first_day": "2026-12-10",
-   "updated_day": "2026-12-10",
+   "updated_day": "2026-12-11",
    "versions": [
     {
      "day": "2026-12-10",
@@ -24,6 +238,286 @@
       "editor-f9cdcdc1"
      ],
      "edited": true
+    },
+    {
+     "day": "2026-12-11",
+     "headline": "Woolworths cyber outage creates wider pressure across grocery supply chain",
+     "summary": "Woolworths\u2019 cyberattack continues to disrupt online retail operations, with the flow-on effects now extending to suppliers, competing retailers and grocery distribution planning as the outage enters its third day.",
+     "who": "Carriers delivering to Woolworths distribution centres and stores",
+     "when": "",
+     "story": "Woolworths\u2019 website and app remained offline on Thursday, with no confirmed timeframe for restoring online shopping. The shutdown has left customers unable to place online orders, while existing orders have been subject to refunds.\n\nThe impact is also being felt beyond Woolworths. Coles has experienced a surge in online demand, introducing a virtual waiting room on its website. The retailer has also reportedly asked suppliers not to send additional goods to its distribution centres while it manages the increased demand.\n\nMeanwhile, Woolworths has written to suppliers reassuring them that payments for goods will continue, an important issue for businesses managing cash flow during the disruption.\n\nThe outage has also affected shared systems supporting other retail operations, including Big W, Dan Murphy\u2019s and BWS.",
+     "impact": "The latest developments highlight how disruption at a major retailer can quickly create pressure across the wider grocery supply chain. The shift in customer demand towards Coles creates a different set of logistics pressures, potentially requiring suppliers and transport providers to adjust delivery schedules, volumes and capacity across competing retail networks. For suppliers, uncertainty around delivery instructions and order volumes can complicate production planning, inventory management and transport bookings. For carriers, changes in freight demand can affect vehicle utilisation, scheduling and the availability of work. The financial implications also extend beyond the retailer itself. Suppliers still need to manage production, wages, inventory and transport costs, even when nor",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-2957665054"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "A cyber attack on Woolworths' warehouse management systems is continuing to affect truck deliveries, with some distribution centres and stores on manual processes and the Transport Workers' Union warning of ongoing consequences for drivers and operators.",
+      "why_it_matters": "Woolworths runs a very large national distribution network, so a warehouse systems outage quickly becomes a loading, waiting and scheduling problem for the carriers that serve it. The union warning suggests the effects may not end when systems come back. The timing, going into the busy Christmas period, adds pressure.",
+      "whats_new": [
+       "The union has warned the incident could have ongoing consequences for truck drivers and transport operators, which points to effects lasting beyond the first days of disruption.",
+       "The latest account says some distribution centres and stores have switched to manual processes, and raises concern about delays across the whole distribution network."
+      ],
+      "already_reported": [
+       "Warehouse management systems were affected and distribution centres in Victoria and NSW had reverted to manual order processing.",
+       "Suppliers were asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+       "The union said Woolworths operates 26 distribution centres nationally, handling about 4,000 loads each day to more than 1,500 stores.",
+       "The union was in talks with Woolworths and carriers including Toll, Linfox and Ron Finemore Transport, and asked that affected transport workers be offered alternative work and not be financially disadvantaged.",
+       "Online shopping was suspended for Woolworths supermarkets, BIG W and Milkrun while stores stayed open."
+      ],
+      "context": [
+       {
+        "text": "Our earlier story reported that the union said drivers were still reporting for work and that no stand downs had been reported at the time of its update.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+        ]
+       },
+       {
+        "text": "Our earlier story reported that the Cyber Security Minister said stores remained open and supply lines remained operational, while online services were disrupted.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+        ]
+       },
+       {
+        "text": "Contracts between carriers and large retailers usually decide who bears the cost of waiting time, cancelled bookings and rescheduled slots, and owner drivers and small subcontractors often have the least room to absorb those costs.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators delivering to Woolworths sites could face longer waits, changed slots and rescheduled runs, and may need to confirm arrangements with each receiver before dispatch.",
+       "carriers": "Carriers could carry costs from delayed loading, cancelled work and idle equipment unless their contracts say otherwise. Smaller subcontractors may be most exposed.",
+       "drivers": "Drivers may face longer waits at sites and changed delivery windows, which could affect work hours and earnings. The union has raised concern about consequences for drivers.",
+       "customers": "Suppliers and shippers sending freight to Woolworths may see delivery delays and rebooked slots while manual processes continue.",
+       "supply_chain": "Manual processing at distribution centres could slow the flow of freight to stores and may cause knock on delays for other freight sharing the same carriers and equipment."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Some distribution centres and stores have switched to manual processes, and delays are a concern across the distribution network.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "The union has warned the incident could have ongoing consequences for truck drivers and transport operators.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Carriers may absorb unpaid waiting time and lost revenue if scheduled work is delayed or cancelled and contracts do not cover it.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "operational",
+        "text": "Slot and paperwork arrangements could keep changing as sites move between manual and automated processes, making confirmation before dispatch important.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "26",
+         "what": "Woolworths distribution centres nationally, according to the union",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        },
+        {
+         "value": "about 4,000",
+         "what": "loads handled each day, according to the union",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        },
+        {
+         "value": "more than 1,500",
+         "what": "stores served",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "NSW",
+        "Victoria",
+        "Queensland"
+       ],
+       "organisations": [
+        "Woolworths",
+        "Transport Workers' Union",
+        "Toll",
+        "Linfox",
+        "Ron Finemore Transport",
+        "BIG W",
+        "Milkrun"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Woolworths' warehouse management systems have been affected, raising concerns about delays across its distribution network.",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "text": "The Transport Workers' Union has warned the cybersecurity incident could have ongoing consequences for truck drivers and transport operators.",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "text": "Some distribution centres and stores have been forced to adopt manual processes.",
+        "ids": [
+         "news-2957665054"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Who pays for waiting time, cancelled bookings and rescheduled runs, and will Woolworths set out a process for carriers to claim it?",
+       "Which distribution centres and routes are still on manual processes, and when will normal slot booking and paperwork resume?"
+      ],
+      "watch_next": [
+       "Any Woolworths update on system restoration and which sites are back to normal operation.",
+       "Further statements from the union on stand downs, lost work and pay for affected drivers.",
+       "Notices to carriers and suppliers about slot changes, delivery delays or paperwork requirements.",
+       "Whether the disruption spreads to other freight sharing the same carriers or equipment."
+      ],
+      "perspective": {
+       "headline": "Treat Woolworths runs as uncertain until each receiver confirms",
+       "body": "This looks like a story about who carries the cost, not only about the outage itself. A sensible operator would call each receiver before dispatch, record every delay and keep a log of waiting time. Owner drivers and small subcontractors should check their contract terms now, before the claim conversation starts. Fleet managers could also plan spare capacity in case rebooked slots bunch up after systems return."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The latest account adds little beyond what we have reported, and it rests on a single unofficial source. The lasting effect on carriers is still unclear.",
+       "research_needed": [
+        "Get a Woolworths statement on current status and which distribution centres remain on manual processes.",
+        "Get the union's detail on what ongoing consequences it expects for drivers and operators.",
+        "Ask carriers whether waiting time and cancelled work are being compensated."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": true
+      },
+      "at": "2026-12-10T08:10+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Coolcaesar at English Wikipedia",
+      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Woolworths Limited Headquarters",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/woolworths-cyber-attack-disrupts-national-truck-delivery-operations/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-5-2-million-for-13-heavy-vehicle-safety-projects",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-11",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "$5.2 million for 13 heavy vehicle safety projects, including bridge strike trial",
+     "summary": "The Federal Government is investing $5.2 million in 13 heavy vehicle safety projects, including an artificial intelligence trial designed to prevent oversize and overmass (OSOM) trucks from striking low-clearance bridges.",
+     "who": "Operators, drivers and oversize haulers",
+     "when": "",
+     "story": "The funding is being delivered through Round 11 of the Heavy Vehicle Safety Initiative (HVSI), administered by the National Heavy Vehicle Regulator (NHVR).\n\nThe Queensland Transport and Logistics Council (QTLC) will use its funding to trial AI-powered bridge height detection and vehicle dimension monitoring. The technology is designed to warn drivers and operators when approaching height-restricted structures, including rail bridges.\n\nQTLC Chair Neil Findlay said bridge strikes remained one of the freight industry's most disruptive and preventable incidents.\n\n\u201cBridge strikes are one of the most disruptive, costly and preventable incidents facing Australia's freight network,\u201d Mr Findlay said.\n\nThe trial will test technology already being used in the UK, with the potential to improve network access, productivity and supply chain efficiency.\n\nOther Round 11 projects include a smartphone-based fatigue detection app, safer heavy vehicle route planning, regional railway crossing alerts, electric vehicle recovery training and improved livestock transport safety education.\n\nThe funding also supports simulator training for international drivers and research into heavy vehicle safety and Performance Based Standards (PBS) combinations.\n\nSince 2016, the Federal Government has invested nearly $50 million through the initiative, supporting more than 195 industry-led projects.",
+     "impact": "The latest funding round highlights how technology is increasingly being used to address some of the freight industry's most persistent safety risks. Bridge strikes are a particularly costly example, creating infrastructure damage, network closures, traffic disruption and significant consequences for operators. The QTLC trial is worth watching because preventing a strike before a vehicle reaches a restricted structure could deliver benefits well beyond the individual operator. The challenge will be translating a successful trial into technology that is widely adopted across the heavy vehicle industry.",
+     "topic": "Safety and enforcement",
+     "outlets": 5,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-8517221573"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bridge_bidding_sequence.jpg/1920px-Bridge_bidding_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "KoeppiK",
+      "alt": "This picture shows an auction of contract bridge with bidding boxes. The player at the bottom (north) is dealer and starts with \"Pass\". The auction continues clockwise. The next player (at the left si",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridge_bidding_sequence.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Bridge bidding sequence",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/09/more-funding-for-innovative-heavy-vehicle-safety-projects",
+       "kind": "original"
+      },
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHZJSTNRdUxUYVBEM0xPZHdjbmg4NjhkZ25udmxjM2NXV1ZJYU1EWXhJLTZORWZpcmd0M0N5U2pWSUE0SDEwR25UTU1zYjY3WU9wbk5uVjFHa0Z1a2R1QlBoUEdzZ1FhejRLQUtoRE52YjhxSGJGVVR1QmlKRS1aRU1oR0R4LS1zc2ZMcjVmVk5KWWFKeFZnSWxn?oc=5",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-11",
+     "headline": "$5.2M for 13 heavy vehicle safety projects, including livestock PBS",
+     "summary": "Thirteen industry projects will share $5.2 million in Round 11 of the Heavy Vehicle Safety Initiative (HVSI), with funding targeting vehicle safety, driver wellbeing, fatigue management and technology across Australia's road freight industry.",
+     "who": "Livestock carriers, drivers and heavy vehicle operators",
+     "when": "",
+     "story": "Administered by the National Heavy Vehicle Regulator (NHVR), the initiative is funded by the Australian Government. Since 2016, almost $50 million has been allocated to more than 195 projects.\n\nOne of the successful recipients is Heavy Vehicle Industry Australia (HVIA) member Smedley's Engineers, which will investigate improved Performance Based Standards (PBS) requirements for livestock transport vehicles.\n\nMany livestock combinations operate with trailers up to 4.6 metres high. Their higher centre of gravity can make it difficult to meet existing rollover stability requirements, limiting participation in the PBS scheme.\n\nSmedley's project will analyse existing livestock vehicle configurations, model their performance and develop proposed PBS standards suited to livestock transport. It will also undertake industry awareness activities, with potential benefits including safer combinations, increased deck capacity and reduced pavement wear.\n\nOther funded initiatives include Monash University's After The Dust Settles project, which will develop resources supporting drivers, families and workplaces before, during and after serious crashes.\n\nFurther projects will explore AI-powered bridge strike prevention for oversize and overmass vehicles, smartphone-based fatigue detection, simulator training and national online Chain of Responsibility training for livestock transport.\n\nAssistant Minister for Regional Development, Senator Anthony Chisholm, said: \"For heavy vehicle drivers, the roads are their workplace, and all road users deserve a safe journey.\"",
+     "impact": "The funding round recognises that heavy vehicle safety requires more than driver behaviour and enforcement. Vehicle design, technology, training and the conditions in which operators work all play a role. The Smedley's project is particularly relevant to livestock transport, where vehicle configurations can make compliance with existing standards challenging. Developing standards that better reflect the operating characteristics of these combinations could create opportunities to improve safety while increasing productive capacity. Technology-led projects targeting bridge strikes and fatigue also demonstrate the potential for practical interventions to reduce risk before incidents occur. The next measure of success will be implementation. For operators, the value of these projects will",
+     "topic": "Safety and enforcement",
+     "outlets": 7,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-1652528448"
+     ],
+     "edited": true,
+     "sourced": true,
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/5-2m-funding-for-heavy-vehicle-safety-projects/",
+       "kind": "report"
+      }
+     ]
     }
    ]
   },
@@ -351,58 +845,6 @@
       {
        "name": "PowerTorque",
        "url": "https://primemovermag.com.au/heavy-vehicle-industry-urged-to-prepare-for-severe-weather-season/",
-       "kind": "report"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-10-5-2-million-for-13-heavy-vehicle-safety-projects",
-   "first_day": "2026-12-10",
-   "updated_day": "2026-12-10",
-   "versions": [
-    {
-     "day": "2026-12-10",
-     "headline": "$5.2 million for 13 heavy vehicle safety projects, including bridge strike trial",
-     "summary": "The Federal Government is investing $5.2 million in 13 heavy vehicle safety projects, including an artificial intelligence trial designed to prevent oversize and overmass (OSOM) trucks from striking low-clearance bridges.",
-     "who": "Operators, drivers and oversize haulers",
-     "when": "",
-     "story": "The funding is being delivered through Round 11 of the Heavy Vehicle Safety Initiative (HVSI), administered by the National Heavy Vehicle Regulator (NHVR).\n\nThe Queensland Transport and Logistics Council (QTLC) will use its funding to trial AI-powered bridge height detection and vehicle dimension monitoring. The technology is designed to warn drivers and operators when approaching height-restricted structures, including rail bridges.\n\nQTLC Chair Neil Findlay said bridge strikes remained one of the freight industry's most disruptive and preventable incidents.\n\n\u201cBridge strikes are one of the most disruptive, costly and preventable incidents facing Australia's freight network,\u201d Mr Findlay said.\n\nThe trial will test technology already being used in the UK, with the potential to improve network access, productivity and supply chain efficiency.\n\nOther Round 11 projects include a smartphone-based fatigue detection app, safer heavy vehicle route planning, regional railway crossing alerts, electric vehicle recovery training and improved livestock transport safety education.\n\nThe funding also supports simulator training for international drivers and research into heavy vehicle safety and Performance Based Standards (PBS) combinations.\n\nSince 2016, the Federal Government has invested nearly $50 million through the initiative, supporting more than 195 industry-led projects.",
-     "impact": "The latest funding round highlights how technology is increasingly being used to address some of the freight industry's most persistent safety risks. Bridge strikes are a particularly costly example, creating infrastructure damage, network closures, traffic disruption and significant consequences for operators. The QTLC trial is worth watching because preventing a strike before a vehicle reaches a restricted structure could deliver benefits well beyond the individual operator. The challenge will be translating a successful trial into technology that is widely adopted across the heavy vehicle industry.",
-     "topic": "Safety and enforcement",
-     "outlets": 5,
-     "verified": true,
-     "sources": [
-      "Heavy vehicle regulator (NHVR)"
-     ],
-     "ids": [
-      "news-8517221573"
-     ],
-     "edited": true,
-     "sourced": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bridge_bidding_sequence.jpg/1920px-Bridge_bidding_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "KoeppiK",
-      "alt": "This picture shows an auction of contract bridge with bidding boxes. The player at the bottom (north) is dealer and starts with \"Pass\". The auction continues clockwise. The next player (at the left si",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Bridge_bidding_sequence.jpg",
-      "kind": "file",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "what": "Bridge bidding sequence",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "Heavy vehicle regulator (NHVR)",
-       "url": "https://www.nhvr.gov.au/news/2026/12/09/more-funding-for-innovative-heavy-vehicle-safety-projects",
-       "kind": "original"
-      },
-      {
-       "name": "Big Rigs",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHZJSTNRdUxUYVBEM0xPZHdjbmg4NjhkZ25udmxjM2NXV1ZJYU1EWXhJLTZORWZpcmd0M0N5U2pWSUE0SDEwR25UTU1zYjY3WU9wbk5uVjFHa0Z1a2R1QlBoUEdzZ1FhejRLQUtoRE52YjhxSGJGVVR1QmlKRS1aRU1oR0R4LS1zc2ZMcjVmVk5KWWFKeFZnSWxn?oc=5",
        "kind": "report"
       }
      ]
