@@ -2,6 +2,638 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-14-parramatta-light-rail-stage-2-construction-starts-two-contractors",
+   "first_day": "2026-12-14",
+   "updated_day": "2026-12-14",
+   "versions": [
+    {
+     "day": "2026-12-14",
+     "headline": "Parramatta Light Rail Stage 2 construction advances as major contractors shortlisted",
+     "summary": "Construction is progressing on Parramatta Light Rail Stage 2, with major bridge works underway and two construction groups shortlisted to deliver the next stage of the project.",
+     "who": "Carriers and receivers around Melrose Park, Camellia and Wentworth Point",
+     "when": "Early 2027",
+     "story": "The NSW Government has provided an update on Stage 2, which will extend the existing Parramatta Light Rail network to Sydney Olympic Park via Melrose Park and Wentworth Point.\n\nThe 10-kilometre dual-track extension will include 14 new stops and a new bridge crossing over the Parramatta River between Melrose Park and Wentworth Point.\n\nParramatta River bridge takes shape\n\nOne of the project\u2019s major construction milestones is the new Parramatta River bridge.\n\nThirteen of the 54 deck segments have now been installed, with construction crews working from both riverbanks towards the middle of the crossing.\n\nTransport Minister John Graham said the bridge would be the first major crossing of the Parramatta River since the Ryde Bridge was completed nearly 40 years ago.\n\nWork progresses across the alignment\n\nConstruction activity is also advancing at several locations along the proposed route.\n\nAt Melrose Park, work has commenced to relocate a high-pressure fuel pipeline. Excavation is underway and new pipes have been delivered, with installation expected to begin in the coming weeks.\n\nAt Camellia, the car park at the Parramatta Light Rail Stabling and Maintenance Facility is being extended.\n\nMeanwhile, John Holland has cleared the site for the Footbridge Boulevard Stop. Utility relocations, drainage works and track slab construction are scheduled to follow in early 2027.\n\nTwo contractors shortlisted for Stage 2a\n\nThe NSW Government has also confirmed two parties have secured Early Contractor Involvement (ECI) contracts for Stage 2a, covering the section between Camellia and Wentworth Point.\n\nThe shortlisted parties are:\n\n* Access West: A joint venture between Gamuda Engineering and DT Infrastructure.\n\n* Acciona Construction Australia: The Australian construction business of Spanish infrastructure group Acciona.\n\nOne of the two parties is expected to be selected as the major delivery partner in 2027.\n\nThe ECI process allows shortlisted contractors to work with the project team on construction planning, engineering, delivery methods and project costs before the final delivery partner is appointed.\n\nSeparate regional roadworks completed\n\nThe Government\u2019s update also confirmed that the final stage of works on Wisemans Ferry Road has been completed.\n\nThe project was jointly funded by the Albanese and Minns Governments through the Disaster Recovery Funding Arrangements, supporting the restoration of road infrastructure affected by natural disasters.",
+     "impact": "Parramatta Light Rail Stage 2 is moving from early construction into more substantial civil infrastructure delivery. With bridge construction progressing and the Stage 2a delivery partner due to be selected in 2027, operators servicing Western Sydney should keep an eye on upcoming construction activity, traffic changes and potential subcontracting opportunities.",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Infrastructure Magazine"
+     ],
+     "ids": [
+      "news-7464081046"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "Construction has started on Parramatta Light Rail Stage 2, with two contractors holding Early Contractor Involvement contracts for Stage 2a and one to be picked as major delivery partner in 2027.",
+      "why_it_matters": "The line runs through industrial and logistics areas at Camellia, Melrose Park and Wentworth Point, where trucks share the road with construction traffic. Works such as a fuel pipeline relocation and a depot car park extension can change access and traffic patterns for carriers and receivers. The impact is local and gradual, not a network wide disruption.",
+      "whats_new": [
+       "Construction has started on Stage 2 and a progress update has been issued.",
+       "The bridge over the Parramatta River has 13 of 54 deck segments in place, with crews working from both banks.",
+       "Work has started to move a high pressure fuel pipeline at Melrose Park, with installation of new pipes due in the coming weeks.",
+       "Two parties are named for Stage 2a: Access West, a joint venture between Gamuda Engineering and DT Infrastructure, and Acciona Construction Australia.",
+       "Utilities, drainage and track slab work at the Footbridge Boulevard Stop site follows in early 2027."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The Civil Contractors Federation NSW has welcomed the start of enabling works construction for Stage 2, calling it an investment in Sydney's transport network.",
+        "basis": "sources",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "text": "Stage 2 will link the existing Parramatta Light Rail to Sydney Olympic Park via Melrose Park, as 10km of dual track with 14 new stops.",
+        "basis": "sources",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "text": "We have not previously covered this project. Our recent rail crossing story dealt with heavy vehicles stopping across level crossings, which is a separate issue, though it is a reminder that new light rail crossings will need careful driver planning once the line operates.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-08-regulator-warns-over-trucks-stacking-at-rail-crossings"
+        ]
+       },
+       {
+        "text": "Major light rail projects in Sydney usually bring road occupations, temporary lane changes and construction vehicle movements, and these are managed through traffic management plans agreed with the state transport agency.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Depots and fleets that service Melrose Park, Camellia and Wentworth Point could see changed access, queuing near work sites and more construction traffic. Dispatchers should check site access with customers before peak periods.",
+       "carriers": "Carriers delivering to the affected precincts may need to allow more time and review delivery windows as works build. Any change to access should be raised early with receivers.",
+       "drivers": "Drivers on these routes could meet new traffic switches, restricted lanes and construction vehicles. Local briefings from dispatch would help.",
+       "customers": "Receivers and shippers in the corridor may want to confirm gate access and booking windows with their carriers. Delivery times could shift as works progress.",
+       "supply_chain": "The fuel pipeline relocation at Melrose Park is a utility works item that could affect local road works. The effect on wider supply chains is not established."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Works near Melrose Park, Camellia and Wentworth Point are building, so site access for deliveries may be affected.",
+        "basis": "confirmed",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Utilities, drainage and track slab work at the Footbridge Boulevard Stop site follows in early 2027, which could add further construction activity around Camellia.",
+        "basis": "confirmed",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Bridge deck works and a pipeline relocation could bring temporary road changes in the corridor, though no specific closures are stated.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "The choice of a Stage 2a delivery partner in 2027 will shape the construction program and traffic management approach, which could affect delivery costs for local operators.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "10km",
+         "what": "Length of dual track for Stage 2",
+         "ids": [
+          "news-7464081046"
+         ]
+        },
+        {
+         "value": "14",
+         "what": "New stops on the line",
+         "ids": [
+          "news-7464081046"
+         ]
+        },
+        {
+         "value": "13 of 54",
+         "what": "Bridge deck segments in place over the Parramatta River",
+         "ids": [
+          "news-7464081046"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "Coming weeks",
+         "what": "Installation of new pipes for the high pressure fuel pipeline at Melrose Park",
+         "ids": [
+          "news-7464081046"
+         ]
+        },
+        {
+         "date": "Early 2027",
+         "what": "Utilities, drainage and track slab work at the Footbridge Boulevard Stop site",
+         "ids": [
+          "news-7464081046"
+         ]
+        },
+        {
+         "date": "2027",
+         "what": "One of two contractors picked as major delivery partner for Stage 2a",
+         "ids": [
+          "news-7464081046"
+         ]
+        }
+       ],
+       "locations": [
+        "Parramatta",
+        "Sydney Olympic Park",
+        "Melrose Park",
+        "Wentworth Point",
+        "Camellia",
+        "Parramatta River",
+        "Wisemans Ferry Road"
+       ],
+       "organisations": [
+        "NSW Minister for Transport",
+        "Civil Contractors Federation NSW",
+        "John Holland",
+        "Access West",
+        "Gamuda Engineering",
+        "DT Infrastructure",
+        "Acciona Construction Australia",
+        "Parramatta Light Rail Stabling and Maintenance Facility"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Construction has started on Parramatta Light Rail Stage 2, which will link the existing line to Sydney Olympic Park via Melrose Park.",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "text": "Access West and Acciona Construction Australia hold Early Contractor Involvement contracts for Stage 2a, and one will be picked as major delivery partner in 2027.",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "text": "Work has started to move a high pressure fuel pipeline at Melrose Park, and the car park at the stabling and maintenance facility at Camellia is being extended.",
+        "ids": [
+         "news-7464081046"
+        ]
+       },
+       {
+        "text": "The Civil Contractors Federation NSW has welcomed the start of enabling works construction.",
+        "ids": [
+         "news-7464081046"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Which roads around Melrose Park, Camellia and Wentworth Point will have lane closures, detours or restricted truck access, and from when?",
+       "Will the fuel pipeline relocation at Melrose Park require road occupations or affect fuel deliveries to local sites?"
+      ],
+      "watch_next": [
+       "Traffic management notices for Melrose Park, Camellia and Wentworth Point.",
+       "The pipeline installation at Melrose Park in the coming weeks.",
+       "The announcement of the Stage 2a delivery partner in 2027.",
+       "Utilities, drainage and track slab work starting at Camellia in early 2027."
+      ],
+      "perspective": {
+       "headline": "A local access issue to plan for, not a network shock",
+       "body": "This is a slow build story for fleets with regular drops in the Parramatta River corridor. The risk is less about one big closure and more about small access changes stacking up as works spread. A sensible operator would ask key receivers now about gate access and delivery windows, and brief drivers on any new traffic switches. The contractor choice in 2027 is worth watching, because the winner will set how work sites interact with trucks. Until closure details are published, this is planning, not panic."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story is relevant to local operators but rests on one unofficial record with a truncated detail, and nothing yet states specific road impacts or truck access changes. A reporter should confirm the official release and find the traffic management detail before publishing.",
+       "research_needed": [
+        "Obtain the Minister's release or the project office update to confirm the figures and contractor names.",
+        "Ask the project team for traffic management plans, closures and heavy vehicle access arrangements around Melrose Park and Camellia.",
+        "Confirm the timing and any road impact of the Melrose Park fuel pipeline relocation."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-13T08:10+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Parramatta_River_aerial_Rosehill.jpg/1920px-Parramatta_River_aerial_Rosehill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Beau Giles",
+      "alt": "Aerial photograph of the Parramatta River at Rosehill.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Parramatta_River_aerial_Rosehill.jpg",
+      "kind": "file",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "what": "Parramatta River aerial Rosehill",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "NSW ministerial releases",
+       "url": "https://www.nsw.gov.au/ministerial-releases/progress-on-parramatta-light-rail-stage-2",
+       "kind": "original"
+      },
+      {
+       "name": "Infrastructure Magazine",
+       "url": "https://infrastructuremagazine.com.au/contractors-welcome-parramatta-light-rail-stage-2-works/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-14-nsw-releases-20-year-transport-plan-for-the-central",
+   "first_day": "2026-12-14",
+   "updated_day": "2026-12-14",
+   "versions": [
+    {
+     "day": "2026-12-14",
+     "headline": "NSW unveils 20-year Central Coast transport plan, with freight rail and road upgrades in focus",
+     "summary": "The NSW Government has released a 20-year strategic transport plan for the Central Coast, outlining priorities for future infrastructure investment as the region prepares for significant population and economic growth.",
+     "who": "Central Coast carriers and shippers",
+     "when": "",
+     "story": "The final Central Coast Strategic Regional Integrated Transport Plan (SRITP), released on 11 December 2026, establishes a long-term roadmap covering roads, rail, public transport, walking and cycling infrastructure.\n\nThe plan identifies 43 short and medium-term initiatives, alongside longer-term priorities intended to improve connectivity, safety and network resilience across the region.\n\nFor the freight industry, one of the most significant priorities is upgrading the Main North Rail Line to improve passenger and freight access across the Central Coast.\n\nFreight connectivity and road infrastructure\n\nThe Government has identified the need for a more integrated transport network capable of supporting the movement of people and goods as the region expands.\n\nKey priorities include:\n\n* Main North Rail Line: Further planning for upgrades to improve passenger and freight access through the Central Coast.\n\n* Multimodal corridor upgrades: Planning a program of improvements across key transport corridors.\n\n* Pacific Highway: Continued upgrades, including the Wyong Town Centre project.\n\n* Central Coast Highway: Improvements to key sections of the highway and surrounding intersections.\n\n* Gosford Bypass: Planning for a future bypass to improve regional connectivity.\n\n* Avoca Drive: Upgrades through Kincumber to improve local transport connections.\n\nThese priorities are particularly relevant to operators moving freight between Greater Sydney, Newcastle and regional NSW, where the Central Coast forms an important link in the broader transport network.\n\nPopulation growth driving investment\n\nThe plan comes as the Central Coast prepares for substantial population growth.\n\nAlmost 60,000 additional residents are expected by 2041, while more than 9,400 new homes are expected to be delivered by 2029 under the NSW Government\u2019s housing targets.\n\nThat growth will place additional pressure on existing roads, intersections and transport corridors, particularly around Gosford, Wyong, Tuggerah and Warnervale.\n\nFor freight operators, increased residential and commercial development will also create changing delivery patterns, greater demand for local distribution and potential congestion around expanding employment and residential precincts.\n\nInvestment already underway\n\nThe Government says more than $180 million is being invested in major road upgrades across the region.\n\nProjects include:\n\n* Pacific Highway Upgrade through Wyong Town Centre.\n\n* Central Coast Highway and Tumbi Road intersection upgrade.\n\n* Avoca Drive Upgrade through Kincumber.\n\n* Planning for the future Gosford Bypass.\n\nThe plan also includes improvements to bus services, with 187 additional weekly services introduced across the Central Coast.\n\nWhat happens next?\n\nImportantly, the 20-year plan is a strategic framework to guide future planning, prioritisation and investment. Inclusion in the plan does not mean every initiative has secured funding or a construction timetable.\n\nProjects will need to progress through further investigation, planning, prioritisation and funding decisions.\n\nThe plan provides an indication of where the NSW Government intends to focus its attention as the region\u2019s transport requirements evolve.",
+     "impact": "The Central Coast is preparing for significant growth, and transport infrastructure will be critical to supporting that expansion. For freight operators, the key issue is whether future investment translates into improved road capacity, more reliable freight corridors and better connections between Sydney, Newcastle and regional NSW.",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Transport for NSW"
+     ],
+     "ids": [
+      "news-708964538"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The NSW Government has released a 20 year transport plan for the Central Coast, described as a roadmap used to inform future investment across the region's transport network.",
+      "why_it_matters": "The Central Coast sits on a key route between Sydney and the Hunter, so where the State directs transport investment can shape road access for freight over time. The only detail available so far is a general description of the plan. No projects, funding or timing have been confirmed.",
+      "whats_new": [
+       "The NSW Government has released a 20 year transport plan for the Central Coast.",
+       "The plan is described as a roadmap used to inform future investment across the region's transport network."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The plan was announced under a headline that pairs transport with beaches and bushland, which suggests it balances transport with environmental and lifestyle priorities.",
+        "basis": "sources",
+        "ids": [
+         "news-708964538"
+        ]
+       },
+       {
+        "text": "Regional transport plans in NSW are strategic documents. They guide future investment decisions but do not by themselves commit funding to specific projects.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators with Central Coast depots or regular runs through the region could find that the plan signals where road upgrades or access changes may be prioritised. The detail is not yet known.",
+       "carriers": "Carriers servicing the region may want to read the full plan for any freight corridor, heavy vehicle access or intermodal priorities before they plan fleet or depot decisions.",
+       "drivers": "Drivers on Central Coast routes may eventually see changes to road conditions or access, but nothing in the available information confirms any specific project or timing.",
+       "customers": "Shippers and receivers on the Central Coast could use the plan to judge where infrastructure improvements might affect delivery reliability over the long term.",
+       "supply_chain": "Freight links between Sydney, the Central Coast and the Hunter could be affected over time if the plan prioritises freight related projects. This is not yet confirmed."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "The plan is described as informing future investment across the Central Coast transport network.",
+        "basis": "confirmed",
+        "ids": [
+         "news-708964538"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Depot location and route planning decisions in the region may be influenced over the long term if the plan names freight priorities.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "The plan could influence future heavy vehicle access or road network decisions in the region, depending on its content.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "20 year",
+         "what": "Time horizon of the transport plan",
+         "ids": [
+          "news-708964538"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Central Coast, NSW"
+       ],
+       "organisations": [
+        "NSW Government",
+        "Transport for NSW"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The NSW Government has unveiled a 20 year transport plan for the Central Coast.",
+        "ids": [
+         "news-708964538"
+        ]
+       },
+       {
+        "text": "The plan is described as a roadmap used to inform future investment across the Central Coast transport network.",
+        "ids": [
+         "news-708964538"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Does the plan name any freight corridors, heavy vehicle routes or intermodal projects, and which ones?",
+       "Is any funding attached to the plan, and when would any listed projects start?"
+      ],
+      "watch_next": [
+       "The full plan document and any freight specific sections.",
+       "Any funding commitments or project announcements that follow from the plan.",
+       "Consultation or feedback opportunities for carriers and shippers."
+      ],
+      "perspective": {
+       "headline": "A roadmap is not a commitment, so read it for freight signals",
+       "body": "This is a strategic document, and strategic documents tend to be broad. The useful question for a fleet manager is whether freight is named at all. If the plan covers freight corridors or heavy vehicle access, that is a signal worth tracking. If it does not, that is also telling. A sensible operator with Central Coast exposure would read the full plan, note any freight references and avoid changing depot or fleet plans until funded projects appear."
+      },
+      "recommendation": {
+       "verdict": "monitor",
+       "reason": "The story is real but early, and the only available information is a general description of a long term plan. No freight specific projects, funding or dates are confirmed.",
+       "research_needed": [
+        "Obtain the full plan and identify any freight, heavy vehicle or corridor content.",
+        "Confirm whether any funding or project timelines are attached.",
+        "Seek comment from Transport for NSW or industry bodies on freight implications."
+       ],
+       "model_verdict": "monitor"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-13T08:10+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Central_Coast.jpg/1920px-Central_Coast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "EdwardOU",
+      "alt": "The azure sky makes people feel incredibly relaxed.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Central_Coast.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "what": "Central Coast",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Transport for NSW",
+       "url": "https://www.transport.nsw.gov.au/news-and-events/media-releases/beaches-bushland-and-transport-to-match-government-unveils-20-year",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-14-accc-closes-diesel-supply-probe-but-keeps-watching-the",
+   "first_day": "2026-12-14",
+   "updated_day": "2026-12-14",
+   "versions": [
+    {
+     "day": "2026-12-14",
+     "headline": "ACCC closes diesel supply investigation but fuel market remains under scrutiny",
+     "summary": "The Australian Competition and Consumer Commission (ACCC) has closed its investigation into alleged anti-competitive behaviour by Australia\u2019s four major fuel suppliers, following widespread diesel supply disruptions earlier this year.",
+     "who": "Fleet owners and owner drivers buying diesel",
+     "when": "",
+     "story": "The investigation, launched in March 2026, examined the conduct of Ampol, BP Australia, Mobil Oil Australia and Viva Energy after independent fuel wholesalers and distributors reported difficulties securing diesel supplies, particularly across regional and rural Australia.\n\nThe investigation followed significant disruption to international fuel markets after conflict erupted in the Middle East in late February, triggering a substantial short-term increase in demand for diesel in Australia.\n\nAccording to the ACCC, the increased demand prompted fuel suppliers to introduce measures to manage potential supply shortages. These measures resulted in supply disruptions, changes to fuel allocations and difficulties accessing diesel for some customers.\n\nBusinesses without ongoing supply contracts and operators servicing regional and rural areas were particularly affected.\n\nHowever, following its investigation, the ACCC said the information gathered did not indicate that the four fuel suppliers had engaged in anti-competitive conduct. The investigation has therefore been closed.\n\nSupply conditions have improved, but monitoring continues\n\nThe ACCC says diesel demand has since returned to normal levels, with most independent wholesalers and distributors now able to access fuel in the same way they did before the disruption.\n\nIndustry feedback gathered by the regulator in November also indicated that fuel availability had improved, with supplies continuing to arrive in Australia as expected. Fuel outages at retail sites have also eased considerably from the widespread disruptions experienced earlier in the year.\n\nDespite closing the investigation, the ACCC has made clear that its oversight of the fuel market will continue.\n\nThe regulator increased its fuel market reporting from quarterly to weekly in March 2026 in response to international supply concerns. Weekly reporting will continue through to Christmas, resume in early January and run until the end of March 2027.\n\nActing ACCC Chair Mick Keogh said the regulator would continue examining fuel pricing and market conduct, warning that it would investigate and take action where there was evidence of anti-competitive behaviour or retailers making false or misleading statements about price movements.\n\nFuel surcharge claims also examined\n\nThe ACCC has separately investigated claims made by a number of businesses operating in regional and remote areas that introduced significant fuel surcharges or levies during the disruption.\n\nIn April, the regulator issued substantiation notices requiring those businesses to provide evidence supporting their representations about the reasons for imposing the additional charges.\n\nFollowing its assessment, the ACCC said it had not identified conduct requiring further action and had finalised those matters.\n\nThe regulator has reiterated that businesses remain responsible for ensuring fuel-related price claims and surcharges are accurate, not misleading and supported by evidence.\n\nDiesel prices ease, but remain significantly higher year-on-year\n\nThe latest national average diesel terminal gate price (TGP), as at 11 December, was 225.8 cents per litre.\n\nThis represents:\n\n* A decrease of 1.8 cents per litre on the previous reported price.\n\n* A decrease of 3.5 cents per litre over seven days.\n\n* A decrease of 27.1 cents per litre over 30 days.\n\n* An increase of 36.6 per cent compared with the same period last year.\n\nWhile the recent downward movement provides some relief, diesel remains substantially more expensive than it was 12 months ago.",
+     "impact": "For transport operators, the closure of the investigation provides some clarity around the supply disruptions experienced earlier in the year. However, the broader issues of fuel security, wholesale pricing and regional availability remain important considerations. The ACCC\u2019s findings highlight how quickly supply disruptions and changes to allocation arrangements can affect independent wholesalers, regional fuel distributors and transport businesses without established supply agreements. The latest reduction in terminal gate prices also provides an important reference point for operators reviewing fuel levies and customer pricing arrangements.",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Daily Cargo News"
+     ],
+     "ids": [
+      "news-3146427839"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The ACCC has closed its diesel supply probe but says it will keep the fuel market under watch, while the national average diesel terminal gate price eased to 225.8 cents a litre as at 11 December.",
+      "why_it_matters": "Diesel is one of the biggest running costs for every fleet and owner driver. A closed probe with continued watching means no new action on supply is signalled, so operators stay exposed to price movements. The price is well below a month ago but still far above a year ago.",
+      "whats_new": [
+       "The ACCC has closed its diesel supply probe, and the regulator says it will keep watching the fuel market.",
+       "The latest national average terminal gate price is 225.8 cents a litre as at 11 December, down 1.8 cents on the previous price."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The terminal gate price is a wholesale price. It is not the pump price, so what a fleet pays depends on how its supply deal tracks the benchmark.",
+        "basis": "sources",
+        "ids": [
+         "news-3146427839"
+        ]
+       },
+       {
+        "text": "The ACCC is the national competition and consumer regulator and monitors fuel markets. Closing a probe does not remove its ability to look at the market again.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "FREIGHTIX has no earlier published reporting on this subject in the material provided, so there is no prior thread to build on.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Fleet managers should check whether their fuel contracts and surcharge formulas follow the terminal gate price, and how quickly they pass on falls as well as rises.",
+       "carriers": "Carriers that use fuel levies tied to a benchmark may see levies ease after the 30 day fall. Customers may ask for those reductions to be passed on.",
+       "drivers": "Owner drivers buying diesel at the pump may see some relief, but a wholesale fall does not always flow straight through to the pump price.",
+       "customers": "Shippers could expect fuel surcharge discussions to resume, given diesel is still much higher than a year ago."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "Terminal gate price is wholesale, not the pump price, so operators need to check how their supply deal tracks it.",
+        "basis": "confirmed",
+        "ids": [
+         "news-3146427839"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "With diesel still well above year ago levels, fuel surcharge reviews between carriers and customers are likely to continue.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Closing the probe while keeping the market under watch could mean the regulator sees no current basis for action, but it may revisit if prices spike again.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "225.8 cents a litre",
+         "what": "National average diesel terminal gate price as at 11 December",
+         "ids": [
+          "news-3146427839"
+         ]
+        },
+        {
+         "value": "down 1.8 cents",
+         "what": "Change on the previous price",
+         "ids": [
+          "news-3146427839"
+         ]
+        },
+        {
+         "value": "down 3.5 cents",
+         "what": "Change over 7 days",
+         "ids": [
+          "news-3146427839"
+         ]
+        },
+        {
+         "value": "down 27.1 cents",
+         "what": "Change over 30 days",
+         "ids": [
+          "news-3146427839"
+         ]
+        },
+        {
+         "value": "36.6 per cent higher",
+         "what": "Price compared with 12 months ago",
+         "ids": [
+          "news-3146427839"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Australia (national average)"
+       ],
+       "organisations": [
+        "ACCC"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The ACCC has closed its diesel supply probe and will keep the fuel market under watch.",
+        "ids": [
+         "news-3146427839"
+        ]
+       },
+       {
+        "text": "The national average terminal gate price was 225.8 cents a litre as at 11 December, down 1.8 cents on the previous price.",
+        "ids": [
+         "news-3146427839"
+        ]
+       },
+       {
+        "text": "The price is down 3.5 cents over 7 days and down 27.1 cents over 30 days.",
+        "ids": [
+         "news-3146427839"
+        ]
+       },
+       {
+        "text": "The price is still 36.6 per cent higher than 12 months ago.",
+        "ids": [
+         "news-3146427839"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What did the probe examine, and what did the ACCC find about diesel supply that led it to close the matter?",
+       "What triggers would lead the ACCC to reopen action, and what will it publish on its ongoing monitoring?"
+      ],
+      "watch_next": [
+       "Any ACCC statement or report setting out the probe outcome and its monitoring plans.",
+       "Weekly terminal gate price movements and whether pump prices follow the wholesale fall.",
+       "Fuel surcharge changes announced by carriers."
+      ],
+      "perspective": {
+       "headline": "A closed probe is not a price guarantee for fleets",
+       "body": "Closing the probe does not change what you pay at the bowser. The sensible move is to read your fuel supply agreement and your customer surcharge terms now. Make sure falls in the wholesale price reach you and are passed on fairly where your contracts require it. Do not assume the regulator will chase prices for you. Treat the recent fall as welcome but not as proof that costs have settled."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The probe closure rests on one outlet with no official source, and the story gives no detail on the probe or its findings. The price figures are useful but need a regulator or primary price source to confirm.",
+       "research_needed": [
+        "Find the ACCC statement confirming the closure and its reasons.",
+        "Confirm the terminal gate figures against the original price source.",
+        "Establish what monitoring the ACCC will do and whether it will report publicly."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-13T08:11+00:00"
+     },
+     "source_links": [
+      {
+       "name": "Daily Cargo News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUc5UHVGdFNMOGJSUldSdFVNZFlUcXY1SmhXcjFqRHhQT2UxU0VTVEhKZEdQLUc0TXdMRllobFcxYktESS1ZSXdWNFRUMHBUUVJCNTFfVUpWc2NKeThEMVdlcGo2MWdYVTlPdVlYcnViNEVfRS1TWk9xQi1EN2U5cXhYamdjb0FvY1pQdnM0MWlNVUtWMklIejg5Z3fSAawBQVVfeXFMUF9fMXVtTVdGSXJwS3hjN2VEa2lVOVdlaDhFOFJsdTdSRlAyVy1Xa3BfTW1MX19aekJuUGRiWndxdTJrV0ptSnN5dGptRzdlWTlwZmRkNnExbDZPUVlHc1NzZGpCclU2OFlTTnQ2SG1qYkRiLTFrZHQ3RWRiX2ZYSklLWW12Y0h4RUFmWk5XYTBiUDBmWWdtLU1YOTNfcG43YWtNQkNsYk1VaVBJaw?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-14-qta-urges-rethink-on-investment-cuts-to-key-freight",
+   "first_day": "2026-12-14",
+   "updated_day": "2026-12-14",
+   "versions": [
+    {
+     "day": "2026-12-14",
+     "headline": "QTA calls for rethink as federal funding cuts threaten key Queensland freight routes",
+     "summary": "The Queensland Trucking Association (QTA) has called on the Australian and Queensland governments to reconsider the withdrawal of federal funding for two major freight access projects serving the ports of Mackay and Gladstone.",
+     "who": "Queensland carriers and shippers",
+     "when": "",
+     "story": "The funding withdrawals were announced by Federal Infrastructure Minister Catherine King as part of the Albanese Government\u2019s Mid-Year Economic and Fiscal Outlook (MYEFO), which outlined a broader restructuring of Australia\u2019s infrastructure investment program.\n\nFor Queensland\u2019s freight industry, the decision raises concerns about the future capacity of two important regional export gateways and the road connections used by heavy vehicles to access them.\n\nQTA CEO Gary Mahon said the funding cuts risked constraining regional freight growth, limiting productivity and undermining business confidence.\n\n\u201cWith businesses under pressure and the economy needing a lift in productivity, now is exactly the wrong time to cut funding for the Mackay and Gladstone port access projects,\u201d Mahon said.\n\nMackay: $350 million port access project loses federal backing\n\nThe proposed $350 million Mackay Port Access Road project had secured a $280 million federal funding commitment.\n\nThe project was designed to deliver a new 9.5-kilometre connection between the Bruce Highway and Mackay-Slade Point Road, providing a more direct freight route to the Port of Mackay.\n\nThe planned connection would improve heavy vehicle access, reduce pressure on existing urban roads and support the movement of freight associated with the region\u2019s mining, agricultural and industrial sectors.\n\nThe port has also invested heavily in new container depot facilities, increasing the importance of efficient road connections for freight moving through the region.\n\nQTA argues that without the planned road connection, opportunities to improve heavy vehicle access and increase freight capacity could be constrained.\n\nGladstone: $125 million project also affected\n\nThe proposed $125 million Gladstone Port Access project has also lost its $100 million federal funding commitment.\n\nThe project was intended to improve heavy vehicle access to the port by providing better crossing options for the Calliope River.\n\nGladstone is a major Queensland export gateway, supporting industries including resources, manufacturing, agriculture and energy.\n\nQTA says improved port access is essential to ensuring freight operators can move goods efficiently between regional production centres and export terminals.\n\nThe association is concerned that without the planned improvements, existing access constraints could limit the ability of regional industries to increase freight volumes.\n\nQTA questions long-term freight planning\n\nMahon said the withdrawal of funding could affect investment decisions made by transport operators, particularly those considering new trucks and high-productivity vehicle combinations.\n\nHe said operators needed confidence that the road network would accommodate the vehicles and freight volumes they were investing in.\n\n\u201cAn operator buying a truck and trailers today is making a decision that will shape their business for years. They need to know what combinations they\u2019ll be able to run, what loads they can carry and whether they can get all the way to the port.\u201d\n\nQTA has called on both levels of government to explain how the funding decisions were assessed, consult with freight operators and port authorities, and provide a clear timetable for improving heavy vehicle access to both ports.\n\nThe association also welcomed ongoing investment in Bruce Highway safety upgrades, but said improvements to the main highway needed to be supported by suitable connections through to regional ports.\n\nWhy has the funding been withdrawn?\n\nThe federal government says the changes form part of a broader review of its approximately $120 billion infrastructure investment pipeline.\n\nMinister Catherine King said some projects had been deprioritised by state governments and that funding decisions were being adjusted to better reflect project readiness, delivery timeframes and state infrastructure priorities.\n\nIn Queensland, the federal government specifically attributed the withdrawal of funding for the Mackay and Gladstone projects to the Queensland Government no longer considering them priorities.\n\nQueensland Transport and Main Roads Minister Brent Mickelberg criticised the broader funding changes, arguing they threatened important road and transport projects across the state.\n\nThe dispute highlights the challenges of coordinating major infrastructure investment between federal and state governments, particularly where projects rely on shared funding arrangements.",
+     "impact": "Cutting funding for critical freight connections raises serious questions about Australia\u2019s commitment to productivity. Major highways are only part of the equation; efficient access to ports and industrial hubs is equally important. Operators cannot be expected to invest in greater fleet capacity and productivity when the infrastructure needed to support them remains uncertain.",
+     "topic": "Business",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-4703438463"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDBYY1FGZ3FZOVhMSFBuWkFvVUpIaTZHYUFNRjJPWkdNUTFNNEFTMlNfOHBIT1psWjRJT2FhN3QtQkx0OXBEdGdfbEZSN1lsWWFDZTYyY3I4VjZlM0JEOEdmWFo1WVVJTUNwb1RKWHJXWEd2cDlUODVBU0NZU2ExU290RVpZVldQVFdKb0VJX1l2Rnp3WDhOUw?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-11-natroad-tells-inquiry-road-freight-needs-help-to-adopt",
    "first_day": "2026-12-11",
    "updated_day": "2026-12-11",
