@@ -2,6 +2,667 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-15-hvia-wants-employer-views-on-automotive-manufacturing-training",
+   "first_day": "2026-12-15",
+   "updated_day": "2026-12-15",
+   "versions": [
+    {
+     "day": "2026-12-15",
+     "headline": "HVIA calls on employers to shape future heavy vehicle manufacturing training",
+     "summary": "Heavy Vehicle Industry Australia (HVIA) is urging employers to participate in a national review of the Automotive Manufacturing training package, as the industry looks to address skills shortages and ensure training keeps pace with changing technology.",
+     "who": "Employers who take on apprentices in manufacturing related trades",
+     "when": "",
+     "story": "The review, being conducted by the Australian Mining and Automotive Skills Alliance, will examine whether existing qualifications and training products reflect current employer requirements, including emerging skills associated with electric vehicles and new manufacturing technologies.\n\nHVIA's Learning and Development Committee has raised concerns about low uptake of existing training, as well as gaps and overlapping requirements across vehicle body building, chassis manufacturing, manufacturing and servicing.\n\nThe association wants feedback from all employers involved in manufacturing-related apprenticeships, including businesses that do not currently use nationally recognised training.\n\nA 10\u201315 minute survey will examine workforce requirements, skills gaps, existing training and barriers preventing employers from taking on apprentices.",
+     "impact": "Australia's heavy vehicle manufacturing industry needs a workforce equipped for the vehicles and technologies of tomorrow, not just the requirements of today. As electric trucks, alternative powertrains and increasingly sophisticated vehicle systems become more prevalent, training needs to evolve alongside the industry. However, low apprenticeship uptake and overlapping training requirements suggest the existing system may not be delivering what employers actually need. Training must be practical, relevant and aligned with the work being performed across manufacturing, body building, servicing and maintenance. Employers should take the opportunity to contribute. If industry does not clearly communicate its skills requirements, there is a risk that future training will continue to fall",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Heavy Vehicle Industry Australia"
+     ],
+     "ids": [
+      "news-5497214350"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://hvia.asn.au/wp-content/uploads/2020/10/Evan-Jones-Apprenticeship-screenshot.jpg",
+      "credit": "Heavy Vehicle Industry Australia",
+      "alt": "Photo from Heavy Vehicle Industry Australia's release: Have Your Say On Auto Manufacturing Training",
+      "caption": "",
+      "page": "https://hvia.asn.au/have-your-say-on-auto-manufacturing-training/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy Vehicle Industry Australia",
+       "url": "https://hvia.asn.au/have-your-say-on-auto-manufacturing-training/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-15",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
+     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+     "who": "",
+     "when": "",
+     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
+     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-f9cdcdc1"
+     ],
+     "edited": true
+    },
+    {
+     "day": "2026-12-11",
+     "headline": "Woolworths cyber outage creates wider pressure across grocery supply chain",
+     "summary": "Woolworths\u2019 cyberattack continues to disrupt online retail operations, with the flow-on effects now extending to suppliers, competing retailers and grocery distribution planning as the outage enters its third day.",
+     "who": "Carriers delivering to Woolworths distribution centres and stores",
+     "when": "",
+     "story": "Woolworths\u2019 website and app remained offline on Thursday, with no confirmed timeframe for restoring online shopping. The shutdown has left customers unable to place online orders, while existing orders have been subject to refunds.\n\nThe impact is also being felt beyond Woolworths. Coles has experienced a surge in online demand, introducing a virtual waiting room on its website. The retailer has also reportedly asked suppliers not to send additional goods to its distribution centres while it manages the increased demand.\n\nMeanwhile, Woolworths has written to suppliers reassuring them that payments for goods will continue, an important issue for businesses managing cash flow during the disruption.\n\nThe outage has also affected shared systems supporting other retail operations, including Big W, Dan Murphy\u2019s and BWS.",
+     "impact": "The latest developments highlight how disruption at a major retailer can quickly create pressure across the wider grocery supply chain. The shift in customer demand towards Coles creates a different set of logistics pressures, potentially requiring suppliers and transport providers to adjust delivery schedules, volumes and capacity across competing retail networks. For suppliers, uncertainty around delivery instructions and order volumes can complicate production planning, inventory management and transport bookings. For carriers, changes in freight demand can affect vehicle utilisation, scheduling and the availability of work. The financial implications also extend beyond the retailer itself. Suppliers still need to manage production, wages, inventory and transport costs, even when nor",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-2957665054"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "A cyber attack on Woolworths' warehouse management systems is continuing to affect truck deliveries, with some distribution centres and stores on manual processes and the Transport Workers' Union warning of ongoing consequences for drivers and operators.",
+      "why_it_matters": "Woolworths runs a very large national distribution network, so a warehouse systems outage quickly becomes a loading, waiting and scheduling problem for the carriers that serve it. The union warning suggests the effects may not end when systems come back. The timing, going into the busy Christmas period, adds pressure.",
+      "whats_new": [
+       "The union has warned the incident could have ongoing consequences for truck drivers and transport operators, which points to effects lasting beyond the first days of disruption.",
+       "The latest account says some distribution centres and stores have switched to manual processes, and raises concern about delays across the whole distribution network."
+      ],
+      "already_reported": [
+       "Warehouse management systems were affected and distribution centres in Victoria and NSW had reverted to manual order processing.",
+       "Suppliers were asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+       "The union said Woolworths operates 26 distribution centres nationally, handling about 4,000 loads each day to more than 1,500 stores.",
+       "The union was in talks with Woolworths and carriers including Toll, Linfox and Ron Finemore Transport, and asked that affected transport workers be offered alternative work and not be financially disadvantaged.",
+       "Online shopping was suspended for Woolworths supermarkets, BIG W and Milkrun while stores stayed open."
+      ],
+      "context": [
+       {
+        "text": "Our earlier story reported that the union said drivers were still reporting for work and that no stand downs had been reported at the time of its update.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+        ]
+       },
+       {
+        "text": "Our earlier story reported that the Cyber Security Minister said stores remained open and supply lines remained operational, while online services were disrupted.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+        ]
+       },
+       {
+        "text": "Contracts between carriers and large retailers usually decide who bears the cost of waiting time, cancelled bookings and rescheduled slots, and owner drivers and small subcontractors often have the least room to absorb those costs.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators delivering to Woolworths sites could face longer waits, changed slots and rescheduled runs, and may need to confirm arrangements with each receiver before dispatch.",
+       "carriers": "Carriers could carry costs from delayed loading, cancelled work and idle equipment unless their contracts say otherwise. Smaller subcontractors may be most exposed.",
+       "drivers": "Drivers may face longer waits at sites and changed delivery windows, which could affect work hours and earnings. The union has raised concern about consequences for drivers.",
+       "customers": "Suppliers and shippers sending freight to Woolworths may see delivery delays and rebooked slots while manual processes continue.",
+       "supply_chain": "Manual processing at distribution centres could slow the flow of freight to stores and may cause knock on delays for other freight sharing the same carriers and equipment."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Some distribution centres and stores have switched to manual processes, and delays are a concern across the distribution network.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "The union has warned the incident could have ongoing consequences for truck drivers and transport operators.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Carriers may absorb unpaid waiting time and lost revenue if scheduled work is delayed or cancelled and contracts do not cover it.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "operational",
+        "text": "Slot and paperwork arrangements could keep changing as sites move between manual and automated processes, making confirmation before dispatch important.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "26",
+         "what": "Woolworths distribution centres nationally, according to the union",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        },
+        {
+         "value": "about 4,000",
+         "what": "loads handled each day, according to the union",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        },
+        {
+         "value": "more than 1,500",
+         "what": "stores served",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "NSW",
+        "Victoria",
+        "Queensland"
+       ],
+       "organisations": [
+        "Woolworths",
+        "Transport Workers' Union",
+        "Toll",
+        "Linfox",
+        "Ron Finemore Transport",
+        "BIG W",
+        "Milkrun"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Woolworths' warehouse management systems have been affected, raising concerns about delays across its distribution network.",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "text": "The Transport Workers' Union has warned the cybersecurity incident could have ongoing consequences for truck drivers and transport operators.",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "text": "Some distribution centres and stores have been forced to adopt manual processes.",
+        "ids": [
+         "news-2957665054"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Who pays for waiting time, cancelled bookings and rescheduled runs, and will Woolworths set out a process for carriers to claim it?",
+       "Which distribution centres and routes are still on manual processes, and when will normal slot booking and paperwork resume?"
+      ],
+      "watch_next": [
+       "Any Woolworths update on system restoration and which sites are back to normal operation.",
+       "Further statements from the union on stand downs, lost work and pay for affected drivers.",
+       "Notices to carriers and suppliers about slot changes, delivery delays or paperwork requirements.",
+       "Whether the disruption spreads to other freight sharing the same carriers or equipment."
+      ],
+      "perspective": {
+       "headline": "Treat Woolworths runs as uncertain until each receiver confirms",
+       "body": "This looks like a story about who carries the cost, not only about the outage itself. A sensible operator would call each receiver before dispatch, record every delay and keep a log of waiting time. Owner drivers and small subcontractors should check their contract terms now, before the claim conversation starts. Fleet managers could also plan spare capacity in case rebooked slots bunch up after systems return."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The latest account adds little beyond what we have reported, and it rests on a single unofficial source. The lasting effect on carriers is still unclear.",
+       "research_needed": [
+        "Get a Woolworths statement on current status and which distribution centres remain on manual processes.",
+        "Get the union's detail on what ongoing consequences it expects for drivers and operators.",
+        "Ask carriers whether waiting time and cancelled work are being compensated."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": true
+      },
+      "at": "2026-12-10T08:10+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Coolcaesar at English Wikipedia",
+      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Woolworths Limited Headquarters",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/woolworths-cyber-attack-disrupts-national-truck-delivery-operations/",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-15",
+     "headline": "Woolworths counts $180m sales hit as freight disruption threatens Christmas supply",
+     "summary": "Woolworths has revealed an estimated $180 million reduction in group sales following cyberattacks that disrupted its distribution systems, store operations and online services.",
+     "who": "Carriers and linehaul operators serving Woolworths",
+     "when": "",
+     "story": "The sales impact covers the period from 8\u201313 December, with approximately $140 million attributed to its Australian Food business. The company has warned that further sales and earnings impacts are likely while systems remain offline.\n\nThe disruption has forced Woolworths to rethink how it moves stock through its national distribution network, with some of its highly automated facilities struggling to operate without normal IT systems.\n\nAccording to reporting by The Sydney Morning Herald, the supermarket giant has turned to additional long-haul trucking to move food between states and relieve pressure on affected distribution centres.\n\nSemi-trailers have reportedly been moving stock from Victoria and Western Australia into South Australia, and from NSW into Queensland.\n\nRather than relying entirely on its traditional distribution model, Woolworths is also arranging for some suppliers to deliver products directly to individual supermarkets.\n\nChicken supplier Baiada and food manufacturer Bega Group are among the businesses reportedly supporting these arrangements.\n\nThe retailer has doubled its daily store deliveries to approximately 2,400 since the disruption began, while staff have reverted to manual stock counts and ordering processes to keep products moving.\n\nAll distribution centres remain open, but availability challenges are particularly pronounced across South East Queensland, Adelaide and metropolitan Melbourne. Sydney and Melbourne are also experiencing shortages of some fresh produce and milk.\n\nWoolworths has not provided a confirmed timeframe for the full restoration of its systems and online shopping services, warning that difficult trading conditions could continue towards Christmas.\n\nThe disruption is also affecting suppliers, with some businesses reporting delayed collections, reduced orders and difficulty getting products into the supermarket network.",
+     "impact": "",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-4406142339"
+     ],
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Coolcaesar at English Wikipedia",
+      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Woolworths Limited Headquarters",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2ZMbEw0ZXhtMU5waGEtZXlTckVna0JyUUVvLW1oR1VLb0FWVkU4YW90Vldrcl85YUVsV3lIdzRaRzdZZVpTN3p1MlViM1Rzb2d4UnZYTzczR3dqbG1vaHRvcG9aQXFMYWxZeHdGeVZSR1VjOXRwdzhTWk50TDJPajZjX0NxMFM4UHdhZDRKWXNRaV8wNy1TZzZUZW1ZMVRJ?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-new-richmond-bridge-to-strengthen-nsw-freight-corridor",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-15",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "New Richmond Bridge to strengthen NSW freight corridor",
+     "summary": "Construction has begun on a $658 million Richmond Bridge upgrade, promising improved freight connectivity and greater flood resilience across Sydney's north-west.",
+     "who": "Operators running through the Molonglo area",
+     "when": "January 2027",
+     "story": "The existing crossing carries around 31,000 vehicles daily but its single lane in each direction has long been a congestion bottleneck.\n\nThe new four-lane bridge will sit 10 metres higher, improving access during major floods and supporting freight movements along Bells Line of Road and the wider B59 corridor connecting the Hawkesbury with western Sydney and regional NSW.\n\nThe project also includes road widening, intersection upgrades and an elevated bypass south of Richmond. The existing bridge will be retained for pedestrians and cyclists.\n\nThe new crossing is expected to open in 2029.",
+     "impact": "For freight operators, the biggest win could be reliability. Flood-related closures can mean lengthy diversions, missed delivery windows and additional operating costs. A more resilient Hawkesbury crossing should strengthen an important regional freight connection, although construction disruption will need to be managed along the way.",
+     "topic": "Roads and infrastructure",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3246281549"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The Molonglo River Bridge is set to open to traffic in January 2027.",
+      "why_it_matters": "A new river crossing can change the best route for runs through the Molonglo area. Operators who plan early can avoid delays and adjust schedules before the opening. The detail on exact date, vehicle access and route connections is not yet available.",
+      "whats_new": [
+       "The Molonglo River Bridge is now reported as opening to traffic in January 2027."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The Department of Infrastructure is the named publisher of the opening announcement.",
+        "basis": "sources",
+        "ids": [
+         "news-3246281549"
+        ]
+       },
+       {
+        "text": "Heavy vehicle access on new bridges is normally set by the road manager and can include mass, height and route access conditions that operators need to check before using a new crossing.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators running through the Molonglo area may want to review their runs now and plan any route changes before the opening, as the story advises. Whether the bridge suits heavy vehicles is not yet known.",
+       "carriers": "Carriers could need to update route plans, delivery windows and driver instructions once the opening date and access rules are confirmed.",
+       "drivers": "Drivers on runs through the area may face changed traffic patterns around the opening. This is analysis and depends on details not yet published.",
+       "customers": "Customers with deliveries in the Molonglo area could see changed transit times, though this is not confirmed."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Operators running through the Molonglo area are advised to look at their runs now and plan route changes before the opening.",
+        "basis": "confirmed",
+        "ids": [
+         "news-3246281549"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "A new crossing could shorten or simplify some runs and change transit times and fuel use, depending on where the bridge connects and who can use it.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Access for higher mass or oversize vehicles could depend on road manager conditions that have not yet been published.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "January 2027",
+         "what": "Molonglo River Bridge opens to traffic",
+         "ids": [
+          "news-3246281549"
+         ]
+        }
+       ],
+       "locations": [
+        "Molonglo River",
+        "Molonglo area"
+       ],
+       "organisations": [
+        "Department of Infrastructure"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Molonglo River Bridge is set to open to traffic in January 2027.",
+        "ids": [
+         "news-3246281549"
+        ]
+       },
+       {
+        "text": "The advice for operators running through the Molonglo area is to look at their runs now and plan route changes before the opening.",
+        "ids": [
+         "news-3246281549"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What is the exact opening date in January 2027, and will the bridge open to all traffic including heavy vehicles from day one?",
+       "Are there mass, height or width limits on the bridge, and which approach roads connect to it for freight routes?"
+      ],
+      "watch_next": [
+       "An exact opening date and any traffic staging from the road authority.",
+       "Published heavy vehicle access conditions and any permit or route requirements.",
+       "Any changes to nearby detours, speed limits or road works around the opening."
+      ],
+      "perspective": {
+       "headline": "A new crossing is useful only if trucks can actually use it",
+       "body": "A bridge opening is good news only if it suits the vehicles you run. A sensible fleet manager would map current runs through the area and note where a new crossing might save time. Then they would wait for the access conditions before changing any schedule or driver instruction. Nothing in the announcement says the bridge helps freight, so do not build it into quotes yet."
+      },
+      "recommendation": {
+       "verdict": "monitor",
+       "reason": "The story is a short announcement with one outlet, no detail and no confirmed heavy vehicle access or exact date. It is real but too thin to lead with.",
+       "research_needed": [
+        "Confirm the exact opening date and whether the opening is staged.",
+        "Confirm heavy vehicle access conditions and freight route connections.",
+        "Get a statement from the road authority responsible for the bridge."
+       ],
+       "model_verdict": "monitor"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-06T10:49+00:00"
+     }
+    },
+    {
+     "day": "2026-12-15",
+     "headline": "Abercrombie Bridge restricted to 23 tonnes, forcing heavy vehicle detours",
+     "summary": "Transport for NSW has introduced a 23-tonne load limit on Abercrombie Bridge along Abercrombie Road, approximately 67 kilometres north of Crookwell, forcing heavier vehicles to use alternative routes.",
+     "who": "Heavy vehicle operators using Abercrombie Road north of Crookwell",
+     "when": "",
+     "story": "The restriction has been introduced as a safety precaution while the condition of the bridge is managed.\n\nTransport for NSW says the reduced load limit is necessary to protect all road users, with heavy vehicle operators advised to plan for detours and potential additional travel times.\n\nFurther disruption is expected, with upcoming bridge maintenance works likely to cause delays of up to 90 minutes.\n\nThe restriction is particularly relevant to freight operators servicing regional communities and agricultural businesses across the surrounding NSW region.",
+     "impact": "A 23-tonne bridge restriction can have a disproportionate impact on regional freight operators, particularly those relying on heavy vehicle combinations to move agricultural, construction and general freight. Detours mean additional kilometres, fuel consumption, driver hours and potential delivery delays. For operators working to tight schedules and narrow margins, these disruptions quickly become a commercial issue. While bridge restrictions are necessary when safety is at risk, they also highlight the importance of maintaining regional infrastructure before deterioration forces significant operational restrictions.",
+     "topic": "Safety and enforcement",
+     "outlets": 3,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-6316247565"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "Transport for NSW has put a 23 tonne load limit on Abercrombie Bridge on Abercrombie Road, about 67 kilometres north of Crookwell, and heavy vehicles are being detoured.",
+      "why_it_matters": "Any loaded combination over 23 tonnes can no longer use this crossing and needs another route. Detours add distance, time and cost on regional runs. Upcoming maintenance works are also reported to bring delays of up to 90 minutes, which could upset delivery windows.",
+      "whats_new": [
+       "A 23 tonne load limit now applies to Abercrombie Bridge on Abercrombie Road, about 67 kilometres north of Crookwell.",
+       "Heavy vehicles are being detoured around the bridge.",
+       "Upcoming bridge maintenance works are reported to bring delays of up to 90 minutes."
+      ],
+      "already_reported": [
+       "Our earlier story on the Richmond Bridge upgrade covers a different NSW crossing and does not deal with Abercrombie Bridge. Nothing on this bridge has been published before."
+      ],
+      "context": [
+       {
+        "text": "Transport for NSW says the reduced limit is for the safety of all road users.",
+        "basis": "sources",
+        "ids": [
+         "news-3766200099"
+        ]
+       },
+       {
+        "text": "Our earlier coverage of the Richmond Bridge upgrade shows bridge condition and capacity are a recurring factor in NSW freight route reliability, though that project is a separate, planned upgrade on a different corridor.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-07-new-richmond-bridge-to-strengthen-nsw-freight-corridor"
+        ]
+       },
+       {
+        "text": "Road authorities commonly apply a reduced load limit to an ageing or damaged bridge as an interim safety measure while inspection or repair work is arranged.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators may need to check loaded weights before dispatch on any run through Abercrombie Road north of Crookwell. Loads over 23 tonnes need another route, and detour distance could raise running costs and change schedules.",
+       "carriers": "Carriers may need to review route plans and quotes for jobs that use this road, particularly where loaded weights are likely to exceed the limit.",
+       "drivers": "Drivers could face longer trips on unfamiliar detours and delays during the maintenance works. They should confirm the route with dispatch before leaving.",
+       "customers": "Customers with deliveries in the area could see later arrival times or higher freight charges if carriers are forced onto longer routes.",
+       "supply_chain": "Local pickups and deliveries that rely on this road may be affected, but the sources do not say which businesses or commodities use it."
+      },
+      "consequences": [
+       {
+        "kind": "safety",
+        "text": "The reduced limit is imposed for the safety of all road users.",
+        "basis": "confirmed",
+        "ids": [
+         "news-3766200099"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Heavy vehicles are being detoured.",
+        "basis": "confirmed",
+        "ids": [
+         "news-6316247565"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Upcoming maintenance works are reported to bring delays of up to 90 minutes.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4126962089"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Longer detours could add fuel and driver time costs, which matter while diesel remains well above levels of a year ago.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Operators sending loads over the limit across the bridge could risk enforcement action, though the sources do not state any penalty.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "23 tonnes",
+         "what": "Load limit on Abercrombie Bridge",
+         "ids": [
+          "news-3766200099"
+         ]
+        },
+        {
+         "value": "67 kilometres",
+         "what": "Distance of the bridge north of Crookwell",
+         "ids": [
+          "news-3766200099"
+         ]
+        },
+        {
+         "value": "90 minutes",
+         "what": "Maximum reported delay during upcoming maintenance works",
+         "ids": [
+          "news-4126962089"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Abercrombie Bridge",
+        "Abercrombie Road",
+        "Crookwell",
+        "New South Wales"
+       ],
+       "organisations": [
+        "Transport for NSW"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "A 23 tonne load limit will be implemented on Abercrombie Bridge on Abercrombie Road about 67 kilometres north of Crookwell.",
+        "ids": [
+         "news-3766200099"
+        ]
+       },
+       {
+        "text": "Transport for NSW says the reduced limit is for the safety of all road users.",
+        "ids": [
+         "news-3766200099"
+        ]
+       },
+       {
+        "text": "Heavy vehicles are being detoured.",
+        "ids": [
+         "news-6316247565"
+        ]
+       },
+       {
+        "text": "Upcoming bridge maintenance works are expected to bring delays of up to 90 minutes.",
+        "ids": [
+         "news-4126962089"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What is the official detour route, and does it suit higher mass and over dimension combinations?",
+       "When does the limit start, when do the maintenance works begin and how long will they run, and is the limit lifted once repairs are done?"
+      ],
+      "watch_next": [
+       "Transport for NSW notices giving the detour route, works dates and any traffic control arrangements.",
+       "Whether the limit is raised, extended or changed after inspection or repair.",
+       "Any similar limits on nearby bridges that could narrow the available detours."
+      ],
+      "perspective": {
+       "headline": "A small bridge limit that can quietly break a regional run",
+       "body": "Load limits on regional bridges rarely make headlines, but they can wreck a quote or a schedule if dispatch does not hear about them. A sensible operator would check which regular jobs use Abercrombie Road and compare loaded weights against the limit now. They should also price the detour into any ongoing contracts instead of absorbing it. This looks like a local issue, but it is a reminder to keep route checks current for regional NSW work."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The limit is confirmed by Transport for NSW and is relevant to operators on this road, but the sources give no start date, detour route or works timing. Those details need checking before it runs as a firm alert.",
+       "research_needed": [
+        "Official Transport for NSW notice with the start date of the limit and the detour route",
+        "Dates and duration of the maintenance works and the traffic arrangements",
+        "Whether the limit applies to all heavy vehicles or only some classes, and what the penalty is for breaching it"
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-14T08:11+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Aerial_view_of_Crookwell%2C_New_South_Wales.jpg/1920px-Aerial_view_of_Crookwell%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bidgee",
+      "alt": "Aerial view of Crookwell, New South Wales .",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Crookwell,_New_South_Wales.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0 au",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "what": "Aerial view of Crookwell, New South Wales",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Transport for NSW",
+       "url": "https://www.transport.nsw.gov.au/news-and-events/media-releases/reduced-load-limit-on-abercrombie-bridge-for-safety-of-all-road",
+       "kind": "original"
+      },
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWZZek52dU4tTXpBVk82bXNrYmxFVUZuMzVXOVYtWm8xQmwyNXdqdC1abEFlbFNKOFRra2phdGltMERCQWNvV3F6aDR5a1plR0E0b3dWVTk2YzdlbXM4VmR6bDNSUjJFZUFBdGtGM0t2bkZFb3NPZl9OQ2NhaEE5QzdneXJ2dld0cnRPbUc5czMxdFVfdmZyMEJzb1YyMlZGblZ1TkpjVQ?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-14-parramatta-light-rail-stage-2-construction-starts-two-contractors",
    "first_day": "2026-12-14",
    "updated_day": "2026-12-14",
@@ -842,233 +1503,6 @@
        "name": "NatRoad",
        "url": "https://www.natroad.com.au/inquiry-into-the-use-of-technology-to-assist-in-improving-productivity/",
        "kind": "original"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
-   "first_day": "2026-12-10",
-   "updated_day": "2026-12-11",
-   "versions": [
-    {
-     "day": "2026-12-10",
-     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
-     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
-     "who": "",
-     "when": "",
-     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
-     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
-     "topic": "",
-     "outlets": 1,
-     "verified": true,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": [
-      "editor-f9cdcdc1"
-     ],
-     "edited": true
-    },
-    {
-     "day": "2026-12-11",
-     "headline": "Woolworths cyber outage creates wider pressure across grocery supply chain",
-     "summary": "Woolworths\u2019 cyberattack continues to disrupt online retail operations, with the flow-on effects now extending to suppliers, competing retailers and grocery distribution planning as the outage enters its third day.",
-     "who": "Carriers delivering to Woolworths distribution centres and stores",
-     "when": "",
-     "story": "Woolworths\u2019 website and app remained offline on Thursday, with no confirmed timeframe for restoring online shopping. The shutdown has left customers unable to place online orders, while existing orders have been subject to refunds.\n\nThe impact is also being felt beyond Woolworths. Coles has experienced a surge in online demand, introducing a virtual waiting room on its website. The retailer has also reportedly asked suppliers not to send additional goods to its distribution centres while it manages the increased demand.\n\nMeanwhile, Woolworths has written to suppliers reassuring them that payments for goods will continue, an important issue for businesses managing cash flow during the disruption.\n\nThe outage has also affected shared systems supporting other retail operations, including Big W, Dan Murphy\u2019s and BWS.",
-     "impact": "The latest developments highlight how disruption at a major retailer can quickly create pressure across the wider grocery supply chain. The shift in customer demand towards Coles creates a different set of logistics pressures, potentially requiring suppliers and transport providers to adjust delivery schedules, volumes and capacity across competing retail networks. For suppliers, uncertainty around delivery instructions and order volumes can complicate production planning, inventory management and transport bookings. For carriers, changes in freight demand can affect vehicle utilisation, scheduling and the availability of work. The financial implications also extend beyond the retailer itself. Suppliers still need to manage production, wages, inventory and transport costs, even when nor",
-     "topic": "Business",
-     "outlets": 2,
-     "verified": true,
-     "sources": [
-      "PowerTorque"
-     ],
-     "ids": [
-      "news-2957665054"
-     ],
-     "edited": true,
-     "analysis": {
-      "development": "A cyber attack on Woolworths' warehouse management systems is continuing to affect truck deliveries, with some distribution centres and stores on manual processes and the Transport Workers' Union warning of ongoing consequences for drivers and operators.",
-      "why_it_matters": "Woolworths runs a very large national distribution network, so a warehouse systems outage quickly becomes a loading, waiting and scheduling problem for the carriers that serve it. The union warning suggests the effects may not end when systems come back. The timing, going into the busy Christmas period, adds pressure.",
-      "whats_new": [
-       "The union has warned the incident could have ongoing consequences for truck drivers and transport operators, which points to effects lasting beyond the first days of disruption.",
-       "The latest account says some distribution centres and stores have switched to manual processes, and raises concern about delays across the whole distribution network."
-      ],
-      "already_reported": [
-       "Warehouse management systems were affected and distribution centres in Victoria and NSW had reverted to manual order processing.",
-       "Suppliers were asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
-       "The union said Woolworths operates 26 distribution centres nationally, handling about 4,000 loads each day to more than 1,500 stores.",
-       "The union was in talks with Woolworths and carriers including Toll, Linfox and Ron Finemore Transport, and asked that affected transport workers be offered alternative work and not be financially disadvantaged.",
-       "Online shopping was suspended for Woolworths supermarkets, BIG W and Milkrun while stores stayed open."
-      ],
-      "context": [
-       {
-        "text": "Our earlier story reported that the union said drivers were still reporting for work and that no stand downs had been reported at the time of its update.",
-        "basis": "previous_reporting",
-        "ids": [
-         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-        ]
-       },
-       {
-        "text": "Our earlier story reported that the Cyber Security Minister said stores remained open and supply lines remained operational, while online services were disrupted.",
-        "basis": "previous_reporting",
-        "ids": [
-         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-        ]
-       },
-       {
-        "text": "Contracts between carriers and large retailers usually decide who bears the cost of waiting time, cancelled bookings and rescheduled slots, and owner drivers and small subcontractors often have the least room to absorb those costs.",
-        "basis": "background",
-        "ids": []
-       }
-      ],
-      "implications": {
-       "operators": "Operators delivering to Woolworths sites could face longer waits, changed slots and rescheduled runs, and may need to confirm arrangements with each receiver before dispatch.",
-       "carriers": "Carriers could carry costs from delayed loading, cancelled work and idle equipment unless their contracts say otherwise. Smaller subcontractors may be most exposed.",
-       "drivers": "Drivers may face longer waits at sites and changed delivery windows, which could affect work hours and earnings. The union has raised concern about consequences for drivers.",
-       "customers": "Suppliers and shippers sending freight to Woolworths may see delivery delays and rebooked slots while manual processes continue.",
-       "supply_chain": "Manual processing at distribution centres could slow the flow of freight to stores and may cause knock on delays for other freight sharing the same carriers and equipment."
-      },
-      "consequences": [
-       {
-        "kind": "operational",
-        "text": "Some distribution centres and stores have switched to manual processes, and delays are a concern across the distribution network.",
-        "basis": "confirmed",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "The union has warned the incident could have ongoing consequences for truck drivers and transport operators.",
-        "basis": "confirmed",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "Carriers may absorb unpaid waiting time and lost revenue if scheduled work is delayed or cancelled and contracts do not cover it.",
-        "basis": "analysis",
-        "ids": []
-       },
-       {
-        "kind": "operational",
-        "text": "Slot and paperwork arrangements could keep changing as sites move between manual and automated processes, making confirmation before dispatch important.",
-        "basis": "analysis",
-        "ids": []
-       }
-      ],
-      "key_details": {
-       "figures": [
-        {
-         "value": "26",
-         "what": "Woolworths distribution centres nationally, according to the union",
-         "ids": [
-          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-         ]
-        },
-        {
-         "value": "about 4,000",
-         "what": "loads handled each day, according to the union",
-         "ids": [
-          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-         ]
-        },
-        {
-         "value": "more than 1,500",
-         "what": "stores served",
-         "ids": [
-          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-         ]
-        }
-       ],
-       "deadlines": [],
-       "locations": [
-        "NSW",
-        "Victoria",
-        "Queensland"
-       ],
-       "organisations": [
-        "Woolworths",
-        "Transport Workers' Union",
-        "Toll",
-        "Linfox",
-        "Ron Finemore Transport",
-        "BIG W",
-        "Milkrun"
-       ]
-      },
-      "confirmed_facts": [
-       {
-        "text": "Woolworths' warehouse management systems have been affected, raising concerns about delays across its distribution network.",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "text": "The Transport Workers' Union has warned the cybersecurity incident could have ongoing consequences for truck drivers and transport operators.",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "text": "Some distribution centres and stores have been forced to adopt manual processes.",
-        "ids": [
-         "news-2957665054"
-        ]
-       }
-      ],
-      "open_questions": [
-       "Who pays for waiting time, cancelled bookings and rescheduled runs, and will Woolworths set out a process for carriers to claim it?",
-       "Which distribution centres and routes are still on manual processes, and when will normal slot booking and paperwork resume?"
-      ],
-      "watch_next": [
-       "Any Woolworths update on system restoration and which sites are back to normal operation.",
-       "Further statements from the union on stand downs, lost work and pay for affected drivers.",
-       "Notices to carriers and suppliers about slot changes, delivery delays or paperwork requirements.",
-       "Whether the disruption spreads to other freight sharing the same carriers or equipment."
-      ],
-      "perspective": {
-       "headline": "Treat Woolworths runs as uncertain until each receiver confirms",
-       "body": "This looks like a story about who carries the cost, not only about the outage itself. A sensible operator would call each receiver before dispatch, record every delay and keep a log of waiting time. Owner drivers and small subcontractors should check their contract terms now, before the claim conversation starts. Fleet managers could also plan spare capacity in case rebooked slots bunch up after systems return."
-      },
-      "recommendation": {
-       "verdict": "research",
-       "reason": "The latest account adds little beyond what we have reported, and it rests on a single unofficial source. The lasting effect on carriers is still unclear.",
-       "research_needed": [
-        "Get a Woolworths statement on current status and which distribution centres remain on manual processes.",
-        "Get the union's detail on what ongoing consequences it expects for drivers and operators.",
-        "Ask carriers whether waiting time and cancelled work are being compensated."
-       ],
-       "model_verdict": "research"
-      },
-      "checked": {
-       "removed": 1,
-       "copied": true
-      },
-      "at": "2026-12-10T08:10+00:00"
-     },
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Coolcaesar at English Wikipedia",
-      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
-      "kind": "file",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "what": "Woolworths Limited Headquarters",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "PowerTorque",
-       "url": "https://primemovermag.com.au/woolworths-cyber-attack-disrupts-national-truck-delivery-operations/",
-       "kind": "report"
       }
      ]
     }
@@ -2549,143 +2983,6 @@
       "editor-01852e33"
      ],
      "edited": true
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-07-new-richmond-bridge-to-strengthen-nsw-freight-corridor",
-   "first_day": "2026-12-07",
-   "updated_day": "2026-12-07",
-   "versions": [
-    {
-     "day": "2026-12-07",
-     "headline": "New Richmond Bridge to strengthen NSW freight corridor",
-     "summary": "Construction has begun on a $658 million Richmond Bridge upgrade, promising improved freight connectivity and greater flood resilience across Sydney's north-west.",
-     "who": "Operators running through the Molonglo area",
-     "when": "January 2027",
-     "story": "The existing crossing carries around 31,000 vehicles daily but its single lane in each direction has long been a congestion bottleneck.\n\nThe new four-lane bridge will sit 10 metres higher, improving access during major floods and supporting freight movements along Bells Line of Road and the wider B59 corridor connecting the Hawkesbury with western Sydney and regional NSW.\n\nThe project also includes road widening, intersection upgrades and an elevated bypass south of Richmond. The existing bridge will be retained for pedestrians and cyclists.\n\nThe new crossing is expected to open in 2029.",
-     "impact": "For freight operators, the biggest win could be reliability. Flood-related closures can mean lengthy diversions, missed delivery windows and additional operating costs. A more resilient Hawkesbury crossing should strengthen an important regional freight connection, although construction disruption will need to be managed along the way.",
-     "topic": "Roads and infrastructure",
-     "outlets": 1,
-     "verified": true,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": [
-      "news-3246281549"
-     ],
-     "edited": true,
-     "analysis": {
-      "development": "The Molonglo River Bridge is set to open to traffic in January 2027.",
-      "why_it_matters": "A new river crossing can change the best route for runs through the Molonglo area. Operators who plan early can avoid delays and adjust schedules before the opening. The detail on exact date, vehicle access and route connections is not yet available.",
-      "whats_new": [
-       "The Molonglo River Bridge is now reported as opening to traffic in January 2027."
-      ],
-      "already_reported": [],
-      "context": [
-       {
-        "text": "The Department of Infrastructure is the named publisher of the opening announcement.",
-        "basis": "sources",
-        "ids": [
-         "news-3246281549"
-        ]
-       },
-       {
-        "text": "Heavy vehicle access on new bridges is normally set by the road manager and can include mass, height and route access conditions that operators need to check before using a new crossing.",
-        "basis": "background",
-        "ids": []
-       }
-      ],
-      "implications": {
-       "operators": "Operators running through the Molonglo area may want to review their runs now and plan any route changes before the opening, as the story advises. Whether the bridge suits heavy vehicles is not yet known.",
-       "carriers": "Carriers could need to update route plans, delivery windows and driver instructions once the opening date and access rules are confirmed.",
-       "drivers": "Drivers on runs through the area may face changed traffic patterns around the opening. This is analysis and depends on details not yet published.",
-       "customers": "Customers with deliveries in the Molonglo area could see changed transit times, though this is not confirmed."
-      },
-      "consequences": [
-       {
-        "kind": "operational",
-        "text": "Operators running through the Molonglo area are advised to look at their runs now and plan route changes before the opening.",
-        "basis": "confirmed",
-        "ids": [
-         "news-3246281549"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "A new crossing could shorten or simplify some runs and change transit times and fuel use, depending on where the bridge connects and who can use it.",
-        "basis": "analysis",
-        "ids": []
-       },
-       {
-        "kind": "regulatory",
-        "text": "Access for higher mass or oversize vehicles could depend on road manager conditions that have not yet been published.",
-        "basis": "analysis",
-        "ids": []
-       }
-      ],
-      "key_details": {
-       "figures": [],
-       "deadlines": [
-        {
-         "date": "January 2027",
-         "what": "Molonglo River Bridge opens to traffic",
-         "ids": [
-          "news-3246281549"
-         ]
-        }
-       ],
-       "locations": [
-        "Molonglo River",
-        "Molonglo area"
-       ],
-       "organisations": [
-        "Department of Infrastructure"
-       ]
-      },
-      "confirmed_facts": [
-       {
-        "text": "The Molonglo River Bridge is set to open to traffic in January 2027.",
-        "ids": [
-         "news-3246281549"
-        ]
-       },
-       {
-        "text": "The advice for operators running through the Molonglo area is to look at their runs now and plan route changes before the opening.",
-        "ids": [
-         "news-3246281549"
-        ]
-       }
-      ],
-      "open_questions": [
-       "What is the exact opening date in January 2027, and will the bridge open to all traffic including heavy vehicles from day one?",
-       "Are there mass, height or width limits on the bridge, and which approach roads connect to it for freight routes?"
-      ],
-      "watch_next": [
-       "An exact opening date and any traffic staging from the road authority.",
-       "Published heavy vehicle access conditions and any permit or route requirements.",
-       "Any changes to nearby detours, speed limits or road works around the opening."
-      ],
-      "perspective": {
-       "headline": "A new crossing is useful only if trucks can actually use it",
-       "body": "A bridge opening is good news only if it suits the vehicles you run. A sensible fleet manager would map current runs through the area and note where a new crossing might save time. Then they would wait for the access conditions before changing any schedule or driver instruction. Nothing in the announcement says the bridge helps freight, so do not build it into quotes yet."
-      },
-      "recommendation": {
-       "verdict": "monitor",
-       "reason": "The story is a short announcement with one outlet, no detail and no confirmed heavy vehicle access or exact date. It is real but too thin to lead with.",
-       "research_needed": [
-        "Confirm the exact opening date and whether the opening is staged.",
-        "Confirm heavy vehicle access conditions and freight route connections.",
-        "Get a statement from the road authority responsible for the bridge."
-       ],
-       "model_verdict": "monitor"
-      },
-      "checked": {
-       "removed": 0,
-       "copied": true
-      },
-      "at": "2026-12-06T10:49+00:00"
-     }
     }
    ]
   },
