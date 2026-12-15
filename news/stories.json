@@ -2,35 +2,35 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
-   "slug": "2026-12-15-hvia-wants-employer-views-on-automotive-manufacturing-training",
-   "first_day": "2026-12-15",
-   "updated_day": "2026-12-15",
+   "slug": "2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority",
+   "first_day": "2026-12-16",
+   "updated_day": "2026-12-16",
    "versions": [
     {
-     "day": "2026-12-15",
-     "headline": "HVIA calls on employers to shape future heavy vehicle manufacturing training",
-     "summary": "Heavy Vehicle Industry Australia (HVIA) is urging employers to participate in a national review of the Automotive Manufacturing training package, as the industry looks to address skills shortages and ensure training keeps pace with changing technology.",
-     "who": "Employers who take on apprentices in manufacturing related trades",
+     "day": "2026-12-16",
+     "headline": "LBRCA renews calls for regional diesel reserves and priority fuel access",
+     "summary": "The Livestock, Bulk and Rural Carriers Association (LBRCA) is calling on the Australian Government to establish regional diesel storage facilities and guarantee priority fuel access for essential rural freight operators, warning that regional supply disruptions can have significant consequences for agricultural supply chains and rural communities.",
+     "who": "Rural and regional carriers",
      "when": "",
-     "story": "The review, being conducted by the Australian Mining and Automotive Skills Alliance, will examine whether existing qualifications and training products reflect current employer requirements, including emerging skills associated with electric vehicles and new manufacturing technologies.\n\nHVIA's Learning and Development Committee has raised concerns about low uptake of existing training, as well as gaps and overlapping requirements across vehicle body building, chassis manufacturing, manufacturing and servicing.\n\nThe association wants feedback from all employers involved in manufacturing-related apprenticeships, including businesses that do not currently use nationally recognised training.\n\nA 10\u201315 minute survey will examine workforce requirements, skills gaps, existing training and barriers preventing employers from taking on apprentices.",
-     "impact": "Australia's heavy vehicle manufacturing industry needs a workforce equipped for the vehicles and technologies of tomorrow, not just the requirements of today. As electric trucks, alternative powertrains and increasingly sophisticated vehicle systems become more prevalent, training needs to evolve alongside the industry. However, low apprenticeship uptake and overlapping training requirements suggest the existing system may not be delivering what employers actually need. Training must be practical, relevant and aligned with the work being performed across manufacturing, body building, servicing and maintenance. Employers should take the opportunity to contribute. If industry does not clearly communicate its skills requirements, there is a risk that future training will continue to fall",
-     "topic": "Business",
-     "outlets": 2,
+     "story": "The association has renewed its push following a competition regulator investigation that confirmed the impact of March's diesel supply disruptions on customers in regional areas.\n\nThe proposal centres on improving fuel security outside major metropolitan centres, where transport operators can have fewer alternative fuel sources and longer distances between supply points. For livestock, bulk and rural carriers, a disruption to diesel availability can affect the movement of agricultural commodities, livestock, fertiliser and other essential goods.\n\nThe LBRCA wants government-funded regional diesel storage to provide a greater buffer against future supply interruptions. It is also seeking guaranteed priority access to fuel for essential rural freight, recognising the role road transport plays in maintaining agricultural production and regional supply chains.\n\nThe renewed diesel reserve campaign comes amid a broader push by the association to protect the industry's operating costs and taxation arrangements.\n\nOn 14 December, the LBRCA said fuel tax credits had survived the Federal Government's mid-year budget update, while calling for a longer-term guarantee in the May Budget.\n\nOn 7 December, it welcomed the decision to freeze the road user charge and urged the Treasurer to rule out changes to fuel tax credits.\n\nThe association has also been running its Don't Tax Our Truckies campaign since 26 November, highlighting the financial pressures facing freight operators.",
+     "impact": "Regional freight operators are particularly exposed to fuel supply disruptions. The LBRCA's proposal raises questions about how Australia protects essential freight supply chains during future fuel shortages, particularly in rural and remote communities.",
+     "topic": "Rules and regulation",
+     "outlets": 4,
      "verified": true,
      "sources": [
-      "Heavy Vehicle Industry Australia"
+      "Livestock and Rural Carriers Association"
      ],
      "ids": [
-      "news-5497214350"
+      "news-5642587019"
      ],
      "edited": true,
      "sourced": true,
      "auto_photo": {
-      "url": "https://hvia.asn.au/wp-content/uploads/2020/10/Evan-Jones-Apprenticeship-screenshot.jpg",
-      "credit": "Heavy Vehicle Industry Australia",
-      "alt": "Photo from Heavy Vehicle Industry Australia's release: Have Your Say On Auto Manufacturing Training",
+      "url": "https://www.lbrca.org.au/wp-content/uploads/2026/09/Minimalist-Newsletter-Email-Header-_20_.png",
+      "credit": "Livestock and Rural Carriers Association",
+      "alt": "Photo from Livestock and Rural Carriers Association's release: RURAL CARRIERS CALL FOR REGIONAL DIESEL RESERVES AFTER ACCC INVESTIGATION",
       "caption": "",
-      "page": "https://hvia.asn.au/have-your-say-on-auto-manufacturing-training/",
+      "page": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
       "kind": "release",
       "license": "",
       "license_url": "",
@@ -40,8 +40,60 @@
      },
      "source_links": [
       {
-       "name": "Heavy Vehicle Industry Australia",
-       "url": "https://hvia.asn.au/have-your-say-on-auto-manufacturing-training/",
+       "name": "Livestock and Rural Carriers Association",
+       "url": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
+       "kind": "original"
+      },
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/lbrca-calls-for-regional-diesel-reserves/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search",
+   "first_day": "2026-12-16",
+   "updated_day": "2026-12-16",
+   "versions": [
+    {
+     "day": "2026-12-16",
+     "headline": "Maitland westbound overpass moves to contractor search",
+     "summary": "Transport for NSW has opened expressions of interest for design and delivery partners on the westbound overpass at the Cessnock Road and New England Highway roundabout, Maitland. The Australian Government is providing $100 million to the NSW Government to fund it.",
+     "who": "Carriers using the New England Highway at Maitland",
+     "when": "",
+     "story": "The Department of Infrastructure released the news on 15 December through the Minister for Roads. Transport for NSW is running a Very Early Contractor Involvement process. It will select partners to develop a design option and a construction method, ahead of detailed design and construction.\n\nShortlisted partners will work with Transport to settle on a preferred solution. The project sits under the NSW Government's Project Swift initiative. That brings contractors in early and fast tracks business cases, design and property acquisition.\n\nAn eastbound overpass at the roundabout was finished in 2016. In 2019 traffic lights went in to ease westbound queues at peak times. The department says continued growth has left westbound traffic with congestion and slow travel at this intersection.\n\nTransport is running extra traffic counts and noise monitoring in December alongside the contractor process.\n\nFederal Minister for Infrastructure Catherine King said: \u201cComplementing the eastbound overpass, this project will deliver safer and more reliable travel for motorists and freight, while supporting housing growth across the Maitland and Cessnock region.\u201d\n\nTransport says it will keep the community informed as planning goes on.",
+     "impact": "",
+     "topic": "Roads and infrastructure",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Transport for NSW"
+     ],
+     "ids": [
+      "news-4602417205"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg/1920px-New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kerry Raymond",
+      "alt": "New England Highway, looking north from Emu Creek State School, East Greenmount, 2022",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:New_England_Highway,_looking_south_from_Emu_Creek_State_School,_East_Greenmount,_2022.jpg",
+      "kind": "file",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "what": "New England Highway, looking south from Emu Creek State School, East Greenmount, 2022",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Transport for NSW",
+       "url": "https://www.transport.nsw.gov.au/news-and-events/media-releases/westbound-overpass-of-new-england-highway-continuing-to-progress",
        "kind": "original"
       }
      ]
@@ -49,265 +101,138 @@
    ]
   },
   {
-   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
-   "first_day": "2026-12-10",
-   "updated_day": "2026-12-15",
+   "slug": "2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval",
+   "first_day": "2026-12-16",
+   "updated_day": "2026-12-16",
    "versions": [
     {
-     "day": "2026-12-10",
-     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
-     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
-     "who": "",
+     "day": "2026-12-16",
+     "headline": "Janus Electric secures conditional $26.1 million funding approval for battery swap network",
+     "summary": "Janus Electric has received conditional approval for up to $26.1 million in funding from the Australian Renewable Energy Agency (ARENA) to support the development of a commercial battery-swapping network for electric heavy vehicles.",
+     "who": "Linehaul fleets on the Melbourne to Newcastle corridor",
      "when": "",
-     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
-     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
-     "topic": "",
-     "outlets": 1,
-     "verified": true,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": [
-      "editor-f9cdcdc1"
-     ],
-     "edited": true
-    },
-    {
-     "day": "2026-12-11",
-     "headline": "Woolworths cyber outage creates wider pressure across grocery supply chain",
-     "summary": "Woolworths\u2019 cyberattack continues to disrupt online retail operations, with the flow-on effects now extending to suppliers, competing retailers and grocery distribution planning as the outage enters its third day.",
-     "who": "Carriers delivering to Woolworths distribution centres and stores",
-     "when": "",
-     "story": "Woolworths\u2019 website and app remained offline on Thursday, with no confirmed timeframe for restoring online shopping. The shutdown has left customers unable to place online orders, while existing orders have been subject to refunds.\n\nThe impact is also being felt beyond Woolworths. Coles has experienced a surge in online demand, introducing a virtual waiting room on its website. The retailer has also reportedly asked suppliers not to send additional goods to its distribution centres while it manages the increased demand.\n\nMeanwhile, Woolworths has written to suppliers reassuring them that payments for goods will continue, an important issue for businesses managing cash flow during the disruption.\n\nThe outage has also affected shared systems supporting other retail operations, including Big W, Dan Murphy\u2019s and BWS.",
-     "impact": "The latest developments highlight how disruption at a major retailer can quickly create pressure across the wider grocery supply chain. The shift in customer demand towards Coles creates a different set of logistics pressures, potentially requiring suppliers and transport providers to adjust delivery schedules, volumes and capacity across competing retail networks. For suppliers, uncertainty around delivery instructions and order volumes can complicate production planning, inventory management and transport bookings. For carriers, changes in freight demand can affect vehicle utilisation, scheduling and the availability of work. The financial implications also extend beyond the retailer itself. Suppliers still need to manage production, wages, inventory and transport costs, even when nor",
-     "topic": "Business",
-     "outlets": 2,
+     "story": "The proposed $60.4 million project would establish a network of battery-swapping facilities along the Melbourne\u2013Newcastle freight corridor, targeting one of the key challenges facing electric truck adoption: vehicle downtime associated with charging.\n\nThe technology is designed to allow compatible electric trucks to exchange depleted battery packs for fully charged units, rather than waiting for conventional charging. Reported swap times are as short as four minutes, potentially allowing operators to maintain schedules more comparable with conventional diesel vehicles.\n\nJanus Electric announced the conditional funding approval through an ASX announcement, with Big Rigs and other transport industry publications reporting the development.\n\nThe proposed network represents a further step towards commercialising battery-swapping technology in Australia's heavy vehicle sector. If delivered, it could provide an alternative to depot-based charging and help address range and turnaround-time concerns for operators undertaking longer-distance freight movements.\n\nHowever, the funding remains conditional, and construction commencement dates have not yet been announced. The project will depend on satisfying ARENA's funding requirements and progressing the necessary infrastructure development.",
+     "impact": "Battery swapping could change the economics of electric truck operations, particularly for high-utilisation fleets where vehicle downtime directly affects productivity. A commercial network connecting Melbourne and Newcastle would be an important test of whether the technology can operate at scale across Australia's freight network. The key questions for operators will be infrastructure availability, swap costs, vehicle compatibility and the commercial viability of transitioning fleets away from diesel.",
+     "topic": "Fuel and costs",
+     "outlets": 3,
      "verified": true,
      "sources": [
       "PowerTorque"
      ],
      "ids": [
-      "news-2957665054"
+      "news-1565771485"
      ],
      "edited": true,
-     "analysis": {
-      "development": "A cyber attack on Woolworths' warehouse management systems is continuing to affect truck deliveries, with some distribution centres and stores on manual processes and the Transport Workers' Union warning of ongoing consequences for drivers and operators.",
-      "why_it_matters": "Woolworths runs a very large national distribution network, so a warehouse systems outage quickly becomes a loading, waiting and scheduling problem for the carriers that serve it. The union warning suggests the effects may not end when systems come back. The timing, going into the busy Christmas period, adds pressure.",
-      "whats_new": [
-       "The union has warned the incident could have ongoing consequences for truck drivers and transport operators, which points to effects lasting beyond the first days of disruption.",
-       "The latest account says some distribution centres and stores have switched to manual processes, and raises concern about delays across the whole distribution network."
-      ],
-      "already_reported": [
-       "Warehouse management systems were affected and distribution centres in Victoria and NSW had reverted to manual order processing.",
-       "Suppliers were asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
-       "The union said Woolworths operates 26 distribution centres nationally, handling about 4,000 loads each day to more than 1,500 stores.",
-       "The union was in talks with Woolworths and carriers including Toll, Linfox and Ron Finemore Transport, and asked that affected transport workers be offered alternative work and not be financially disadvantaged.",
-       "Online shopping was suspended for Woolworths supermarkets, BIG W and Milkrun while stores stayed open."
-      ],
-      "context": [
-       {
-        "text": "Our earlier story reported that the union said drivers were still reporting for work and that no stand downs had been reported at the time of its update.",
-        "basis": "previous_reporting",
-        "ids": [
-         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-        ]
-       },
-       {
-        "text": "Our earlier story reported that the Cyber Security Minister said stores remained open and supply lines remained operational, while online services were disrupted.",
-        "basis": "previous_reporting",
-        "ids": [
-         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-        ]
-       },
-       {
-        "text": "Contracts between carriers and large retailers usually decide who bears the cost of waiting time, cancelled bookings and rescheduled slots, and owner drivers and small subcontractors often have the least room to absorb those costs.",
-        "basis": "background",
-        "ids": []
-       }
-      ],
-      "implications": {
-       "operators": "Operators delivering to Woolworths sites could face longer waits, changed slots and rescheduled runs, and may need to confirm arrangements with each receiver before dispatch.",
-       "carriers": "Carriers could carry costs from delayed loading, cancelled work and idle equipment unless their contracts say otherwise. Smaller subcontractors may be most exposed.",
-       "drivers": "Drivers may face longer waits at sites and changed delivery windows, which could affect work hours and earnings. The union has raised concern about consequences for drivers.",
-       "customers": "Suppliers and shippers sending freight to Woolworths may see delivery delays and rebooked slots while manual processes continue.",
-       "supply_chain": "Manual processing at distribution centres could slow the flow of freight to stores and may cause knock on delays for other freight sharing the same carriers and equipment."
-      },
-      "consequences": [
-       {
-        "kind": "operational",
-        "text": "Some distribution centres and stores have switched to manual processes, and delays are a concern across the distribution network.",
-        "basis": "confirmed",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "The union has warned the incident could have ongoing consequences for truck drivers and transport operators.",
-        "basis": "confirmed",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "Carriers may absorb unpaid waiting time and lost revenue if scheduled work is delayed or cancelled and contracts do not cover it.",
-        "basis": "analysis",
-        "ids": []
-       },
-       {
-        "kind": "operational",
-        "text": "Slot and paperwork arrangements could keep changing as sites move between manual and automated processes, making confirmation before dispatch important.",
-        "basis": "analysis",
-        "ids": []
-       }
-      ],
-      "key_details": {
-       "figures": [
-        {
-         "value": "26",
-         "what": "Woolworths distribution centres nationally, according to the union",
-         "ids": [
-          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-         ]
-        },
-        {
-         "value": "about 4,000",
-         "what": "loads handled each day, according to the union",
-         "ids": [
-          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-         ]
-        },
-        {
-         "value": "more than 1,500",
-         "what": "stores served",
-         "ids": [
-          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
-         ]
-        }
-       ],
-       "deadlines": [],
-       "locations": [
-        "NSW",
-        "Victoria",
-        "Queensland"
-       ],
-       "organisations": [
-        "Woolworths",
-        "Transport Workers' Union",
-        "Toll",
-        "Linfox",
-        "Ron Finemore Transport",
-        "BIG W",
-        "Milkrun"
-       ]
-      },
-      "confirmed_facts": [
-       {
-        "text": "Woolworths' warehouse management systems have been affected, raising concerns about delays across its distribution network.",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "text": "The Transport Workers' Union has warned the cybersecurity incident could have ongoing consequences for truck drivers and transport operators.",
-        "ids": [
-         "news-2957665054"
-        ]
-       },
-       {
-        "text": "Some distribution centres and stores have been forced to adopt manual processes.",
-        "ids": [
-         "news-2957665054"
-        ]
-       }
-      ],
-      "open_questions": [
-       "Who pays for waiting time, cancelled bookings and rescheduled runs, and will Woolworths set out a process for carriers to claim it?",
-       "Which distribution centres and routes are still on manual processes, and when will normal slot booking and paperwork resume?"
-      ],
-      "watch_next": [
-       "Any Woolworths update on system restoration and which sites are back to normal operation.",
-       "Further statements from the union on stand downs, lost work and pay for affected drivers.",
-       "Notices to carriers and suppliers about slot changes, delivery delays or paperwork requirements.",
-       "Whether the disruption spreads to other freight sharing the same carriers or equipment."
-      ],
-      "perspective": {
-       "headline": "Treat Woolworths runs as uncertain until each receiver confirms",
-       "body": "This looks like a story about who carries the cost, not only about the outage itself. A sensible operator would call each receiver before dispatch, record every delay and keep a log of waiting time. Owner drivers and small subcontractors should check their contract terms now, before the claim conversation starts. Fleet managers could also plan spare capacity in case rebooked slots bunch up after systems return."
-      },
-      "recommendation": {
-       "verdict": "research",
-       "reason": "The latest account adds little beyond what we have reported, and it rests on a single unofficial source. The lasting effect on carriers is still unclear.",
-       "research_needed": [
-        "Get a Woolworths statement on current status and which distribution centres remain on manual processes.",
-        "Get the union's detail on what ongoing consequences it expects for drivers and operators.",
-        "Ask carriers whether waiting time and cancelled work are being compensated."
-       ],
-       "model_verdict": "research"
-      },
-      "checked": {
-       "removed": 1,
-       "copied": true
-      },
-      "at": "2026-12-10T08:10+00:00"
-     },
+     "sourced": true,
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/janus-electric-secures-conditional-26-1m-arena-backing/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-5-2-million-for-13-heavy-vehicle-safety-projects",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-16",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "$5.2 million for 13 heavy vehicle safety projects, including bridge strike trial",
+     "summary": "The Federal Government is investing $5.2 million in 13 heavy vehicle safety projects, including an artificial intelligence trial designed to prevent oversize and overmass (OSOM) trucks from striking low-clearance bridges.",
+     "who": "Operators, drivers and oversize haulers",
+     "when": "",
+     "story": "The funding is being delivered through Round 11 of the Heavy Vehicle Safety Initiative (HVSI), administered by the National Heavy Vehicle Regulator (NHVR).\n\nThe Queensland Transport and Logistics Council (QTLC) will use its funding to trial AI-powered bridge height detection and vehicle dimension monitoring. The technology is designed to warn drivers and operators when approaching height-restricted structures, including rail bridges.\n\nQTLC Chair Neil Findlay said bridge strikes remained one of the freight industry's most disruptive and preventable incidents.\n\n\u201cBridge strikes are one of the most disruptive, costly and preventable incidents facing Australia's freight network,\u201d Mr Findlay said.\n\nThe trial will test technology already being used in the UK, with the potential to improve network access, productivity and supply chain efficiency.\n\nOther Round 11 projects include a smartphone-based fatigue detection app, safer heavy vehicle route planning, regional railway crossing alerts, electric vehicle recovery training and improved livestock transport safety education.\n\nThe funding also supports simulator training for international drivers and research into heavy vehicle safety and Performance Based Standards (PBS) combinations.\n\nSince 2016, the Federal Government has invested nearly $50 million through the initiative, supporting more than 195 industry-led projects.",
+     "impact": "The latest funding round highlights how technology is increasingly being used to address some of the freight industry's most persistent safety risks. Bridge strikes are a particularly costly example, creating infrastructure damage, network closures, traffic disruption and significant consequences for operators. The QTLC trial is worth watching because preventing a strike before a vehicle reaches a restricted structure could deliver benefits well beyond the individual operator. The challenge will be translating a successful trial into technology that is widely adopted across the heavy vehicle industry.",
+     "topic": "Safety and enforcement",
+     "outlets": 5,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-8517221573"
+     ],
+     "edited": true,
+     "sourced": true,
      "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Coolcaesar at English Wikipedia",
-      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bridge_bidding_sequence.jpg/1920px-Bridge_bidding_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "KoeppiK",
+      "alt": "This picture shows an auction of contract bridge with bidding boxes. The player at the bottom (north) is dealer and starts with \"Pass\". The auction continues clockwise. The next player (at the left si",
       "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridge_bidding_sequence.jpg",
       "kind": "file",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "what": "Woolworths Limited Headquarters",
+      "what": "Bridge bidding sequence",
       "source": "Wikimedia Commons",
       "auto": true
      },
      "source_links": [
       {
-       "name": "PowerTorque",
-       "url": "https://primemovermag.com.au/woolworths-cyber-attack-disrupts-national-truck-delivery-operations/",
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/09/more-funding-for-innovative-heavy-vehicle-safety-projects",
+       "kind": "original"
+      },
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHZJSTNRdUxUYVBEM0xPZHdjbmg4NjhkZ25udmxjM2NXV1ZJYU1EWXhJLTZORWZpcmd0M0N5U2pWSUE0SDEwR25UTU1zYjY3WU9wbk5uVjFHa0Z1a2R1QlBoUEdzZ1FhejRLQUtoRE52YjhxSGJGVVR1QmlKRS1aRU1oR0R4LS1zc2ZMcjVmVk5KWWFKeFZnSWxn?oc=5",
        "kind": "report"
       }
      ]
     },
     {
-     "day": "2026-12-15",
-     "headline": "Woolworths counts $180m sales hit as freight disruption threatens Christmas supply",
-     "summary": "Woolworths has revealed an estimated $180 million reduction in group sales following cyberattacks that disrupted its distribution systems, store operations and online services.",
-     "who": "Carriers and linehaul operators serving Woolworths",
+     "day": "2026-12-11",
+     "headline": "$5.2M for 13 heavy vehicle safety projects, including livestock PBS",
+     "summary": "Thirteen industry projects will share $5.2 million in Round 11 of the Heavy Vehicle Safety Initiative (HVSI), with funding targeting vehicle safety, driver wellbeing, fatigue management and technology across Australia's road freight industry.",
+     "who": "Livestock carriers, drivers and heavy vehicle operators",
      "when": "",
-     "story": "The sales impact covers the period from 8\u201313 December, with approximately $140 million attributed to its Australian Food business. The company has warned that further sales and earnings impacts are likely while systems remain offline.\n\nThe disruption has forced Woolworths to rethink how it moves stock through its national distribution network, with some of its highly automated facilities struggling to operate without normal IT systems.\n\nAccording to reporting by The Sydney Morning Herald, the supermarket giant has turned to additional long-haul trucking to move food between states and relieve pressure on affected distribution centres.\n\nSemi-trailers have reportedly been moving stock from Victoria and Western Australia into South Australia, and from NSW into Queensland.\n\nRather than relying entirely on its traditional distribution model, Woolworths is also arranging for some suppliers to deliver products directly to individual supermarkets.\n\nChicken supplier Baiada and food manufacturer Bega Group are among the businesses reportedly supporting these arrangements.\n\nThe retailer has doubled its daily store deliveries to approximately 2,400 since the disruption began, while staff have reverted to manual stock counts and ordering processes to keep products moving.\n\nAll distribution centres remain open, but availability challenges are particularly pronounced across South East Queensland, Adelaide and metropolitan Melbourne. Sydney and Melbourne are also experiencing shortages of some fresh produce and milk.\n\nWoolworths has not provided a confirmed timeframe for the full restoration of its systems and online shopping services, warning that difficult trading conditions could continue towards Christmas.\n\nThe disruption is also affecting suppliers, with some businesses reporting delayed collections, reduced orders and difficulty getting products into the supermarket network.",
-     "impact": "",
-     "topic": "Business",
-     "outlets": 2,
+     "story": "Administered by the National Heavy Vehicle Regulator (NHVR), the initiative is funded by the Australian Government. Since 2016, almost $50 million has been allocated to more than 195 projects.\n\nOne of the successful recipients is Heavy Vehicle Industry Australia (HVIA) member Smedley's Engineers, which will investigate improved Performance Based Standards (PBS) requirements for livestock transport vehicles.\n\nMany livestock combinations operate with trailers up to 4.6 metres high. Their higher centre of gravity can make it difficult to meet existing rollover stability requirements, limiting participation in the PBS scheme.\n\nSmedley's project will analyse existing livestock vehicle configurations, model their performance and develop proposed PBS standards suited to livestock transport. It will also undertake industry awareness activities, with potential benefits including safer combinations, increased deck capacity and reduced pavement wear.\n\nOther funded initiatives include Monash University's After The Dust Settles project, which will develop resources supporting drivers, families and workplaces before, during and after serious crashes.\n\nFurther projects will explore AI-powered bridge strike prevention for oversize and overmass vehicles, smartphone-based fatigue detection, simulator training and national online Chain of Responsibility training for livestock transport.\n\nAssistant Minister for Regional Development, Senator Anthony Chisholm, said: \"For heavy vehicle drivers, the roads are their workplace, and all road users deserve a safe journey.\"",
+     "impact": "The funding round recognises that heavy vehicle safety requires more than driver behaviour and enforcement. Vehicle design, technology, training and the conditions in which operators work all play a role. The Smedley's project is particularly relevant to livestock transport, where vehicle configurations can make compliance with existing standards challenging. Developing standards that better reflect the operating characteristics of these combinations could create opportunities to improve safety while increasing productive capacity. Technology-led projects targeting bridge strikes and fatigue also demonstrate the potential for practical interventions to reduce risk before incidents occur. The next measure of success will be implementation. For operators, the value of these projects will",
+     "topic": "Safety and enforcement",
+     "outlets": 7,
      "verified": true,
      "sources": [
-      "Big Rigs"
+      "PowerTorque"
      ],
      "ids": [
-      "news-4406142339"
+      "news-1652528448"
      ],
      "edited": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Coolcaesar at English Wikipedia",
-      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
-      "kind": "file",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "what": "Woolworths Limited Headquarters",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
+     "sourced": true,
      "source_links": [
       {
-       "name": "Big Rigs",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2ZMbEw0ZXhtMU5waGEtZXlTckVna0JyUUVvLW1oR1VLb0FWVkU4YW90Vldrcl85YUVsV3lIdzRaRzdZZVpTN3p1MlViM1Rzb2d4UnZYTzczR3dqbG1vaHRvcG9aQXFMYWxZeHdGeVZSR1VjOXRwdzhTWk50TDJPajZjX0NxMFM4UHdhZDRKWXNRaV8wNy1TZzZUZW1ZMVRJ?oc=5",
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/5-2m-funding-for-heavy-vehicle-safety-projects/",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-16",
+     "headline": "$5.2 million funds 13 heavy vehicle safety projects across Australia",
+     "summary": "The Australian Government will invest $5.2 million in 13 industry-led projects aimed at improving heavy vehicle safety, with initiatives targeting bridge strikes, driver fatigue, electric vehicle fires and livestock transport.",
+     "who": "Transport operators and industry bodies",
+     "when": "",
+     "story": "Announced on 9 December under Round 11 of the Heavy Vehicle Safety Initiative (HVSI), the funding will support practical safety improvements and new technologies across Australia's transport industry.\n\nOne of the projects attracting attention is a Queensland Transport & Logistics Council (QTLC) trial using artificial intelligence to help prevent oversize and overmass (OSOM) vehicles striking low-clearance bridges.\n\nThe project will test AI-powered bridge-height detection and vehicle dimension monitoring technology designed to warn operators about approaching height-restricted infrastructure. The technology has previously been used in the UK.\n\nOther successful projects include:\n\nEV FireSafe: Developing a tow truck safety program to address the risks associated with electric vehicle fires.\n\nMeat & Livestock Australia: Delivering livestock transport safety training.\n\nUtility Creative: Supporting DriveWell, a driver fatigue-related initiative.\n\nMonash University: Developing trauma-related resources to support drivers and their families.\n\nAdditional projects involve organisations including Smedley's Engineers, ARTSA-I, Motum Simulation, Queensland University of Technology, TrainingSim Tasmania and WSP Australia.\n\nThe Heavy Vehicle Safety Initiative is administered by the National Heavy Vehicle Regulator (NHVR) and brings together government and industry to develop practical solutions to heavy vehicle safety challenges.\n\nThe latest funding round takes the Federal Government's total investment in the initiative to nearly $50 million across more than 195 projects since 2016.",
+     "impact": "The projects address several persistent risks facing Australian freight operators. AI-assisted bridge detection could help prevent costly infrastructure strikes and improve route planning for oversize loads, while fatigue management, EV fire safety and livestock transport training target other significant operational challenges. The success of the investment will ultimately depend on how effectively these initiatives are implemented and adopted across the industry.",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Truck & Bus News"
+     ],
+     "ids": [
+      "news-6457421882"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Truck & Bus News",
+       "url": "https://www.truckandbus.net.au/albo-to-the-rescue-again-feds-feed-13-critical-transport-projects-in-hvsi-program/",
        "kind": "report"
       }
      ]
@@ -317,7 +242,7 @@
   {
    "slug": "2026-12-07-new-richmond-bridge-to-strengthen-nsw-freight-corridor",
    "first_day": "2026-12-07",
-   "updated_day": "2026-12-15",
+   "updated_day": "2026-12-16",
    "versions": [
     {
      "day": "2026-12-07",
@@ -656,6 +581,345 @@
       {
        "name": "Big Rigs",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWZZek52dU4tTXpBVk82bXNrYmxFVUZuMzVXOVYtWm8xQmwyNXdqdC1abEFlbFNKOFRra2phdGltMERCQWNvV3F6aDR5a1plR0E0b3dWVTk2YzdlbXM4VmR6bDNSUjJFZUFBdGtGM0t2bkZFb3NPZl9OQ2NhaEE5QzdneXJ2dld0cnRPbUc5czMxdFVfdmZyMEJzb1YyMlZGblZ1TkpjVQ?oc=5",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-16",
+     "headline": "Melbourne truckies warned of 90 minute West Gate Bridge delays",
+     "summary": "Melbourne freight operators are being warned to prepare for delays of up to 90 minutes during major maintenance works on the West Gate Bridge over the Christmas and New Year period.",
+     "who": "",
+     "when": "",
+     "story": "Transport Victoria has scheduled the works from 9pm Saturday, 26 December 2026, until 6am Monday, 4 January 2027.\n\nCrews will resurface an 850-metre section of the inside citybound lane, including new asphalt and waterproofing.\n\nThree of the bridge's five citybound lanes will close, with only two remaining open under traffic management and a reduced speed limit of 40km/h. One outbound lane will also close to provide a safety buffer for workers.\n\nAdditional maintenance will take place along the West Gate Freeway between Todd Road and the Bolte Bridge interchange during the same period and throughout January and February.\n\nAlternative routes for heavy vehicles\n\nThe West Gate Tunnel will remain available to eligible heavy vehicles travelling towards the Port of Melbourne, CityLink and Melbourne's northern suburbs. Tolls apply.\n\nThe tunnel provides direct access to the port via Mackenzie Road and Appleton Dock Road, bypassing 17 sets of traffic lights.\n\nHowever, placarded dangerous goods vehicles cannot use the tunnel and must use the Hyde Street ramps in Yarraville to access the port precinct.\n\nExisting inner-west No-Truck Zones and truck curfews will remain in force, with camera enforcement continuing throughout the works. Some oversized vehicles may also require permits to use the tunnel or CityLink.\n\nTransport Victoria is encouraging operators to plan ahead, consider off-peak travel and check NHVR Network Maps to confirm vehicle access and permit requirements.",
+     "impact": "The West Gate Bridge is a critical freight connection for Melbourne's port and industrial network. Lane closures over nine days could affect delivery schedules, port movements and driver turnaround times. Operators should review planned movements between 26 December and 4 January and communicate potential delays to customers.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3552792602"
+     ],
+     "edited": true,
+     "photo": {
+      "path": "daily/2026-12-16/news-3552792602-cda3f2c2.jpg",
+      "credit": "7news",
+      "caption": "",
+      "alt": "Westgate Brdige",
+      "rights": "permission"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-15-hvia-wants-employer-views-on-automotive-manufacturing-training",
+   "first_day": "2026-12-15",
+   "updated_day": "2026-12-15",
+   "versions": [
+    {
+     "day": "2026-12-15",
+     "headline": "HVIA calls on employers to shape future heavy vehicle manufacturing training",
+     "summary": "Heavy Vehicle Industry Australia (HVIA) is urging employers to participate in a national review of the Automotive Manufacturing training package, as the industry looks to address skills shortages and ensure training keeps pace with changing technology.",
+     "who": "Employers who take on apprentices in manufacturing related trades",
+     "when": "",
+     "story": "The review, being conducted by the Australian Mining and Automotive Skills Alliance, will examine whether existing qualifications and training products reflect current employer requirements, including emerging skills associated with electric vehicles and new manufacturing technologies.\n\nHVIA's Learning and Development Committee has raised concerns about low uptake of existing training, as well as gaps and overlapping requirements across vehicle body building, chassis manufacturing, manufacturing and servicing.\n\nThe association wants feedback from all employers involved in manufacturing-related apprenticeships, including businesses that do not currently use nationally recognised training.\n\nA 10\u201315 minute survey will examine workforce requirements, skills gaps, existing training and barriers preventing employers from taking on apprentices.",
+     "impact": "Australia's heavy vehicle manufacturing industry needs a workforce equipped for the vehicles and technologies of tomorrow, not just the requirements of today. As electric trucks, alternative powertrains and increasingly sophisticated vehicle systems become more prevalent, training needs to evolve alongside the industry. However, low apprenticeship uptake and overlapping training requirements suggest the existing system may not be delivering what employers actually need. Training must be practical, relevant and aligned with the work being performed across manufacturing, body building, servicing and maintenance. Employers should take the opportunity to contribute. If industry does not clearly communicate its skills requirements, there is a risk that future training will continue to fall",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Heavy Vehicle Industry Australia"
+     ],
+     "ids": [
+      "news-5497214350"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://hvia.asn.au/wp-content/uploads/2020/10/Evan-Jones-Apprenticeship-screenshot.jpg",
+      "credit": "Heavy Vehicle Industry Australia",
+      "alt": "Photo from Heavy Vehicle Industry Australia's release: Have Your Say On Auto Manufacturing Training",
+      "caption": "",
+      "page": "https://hvia.asn.au/have-your-say-on-auto-manufacturing-training/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy Vehicle Industry Australia",
+       "url": "https://hvia.asn.au/have-your-say-on-auto-manufacturing-training/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-15",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
+     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+     "who": "",
+     "when": "",
+     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
+     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
+     "topic": "",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-f9cdcdc1"
+     ],
+     "edited": true
+    },
+    {
+     "day": "2026-12-11",
+     "headline": "Woolworths cyber outage creates wider pressure across grocery supply chain",
+     "summary": "Woolworths\u2019 cyberattack continues to disrupt online retail operations, with the flow-on effects now extending to suppliers, competing retailers and grocery distribution planning as the outage enters its third day.",
+     "who": "Carriers delivering to Woolworths distribution centres and stores",
+     "when": "",
+     "story": "Woolworths\u2019 website and app remained offline on Thursday, with no confirmed timeframe for restoring online shopping. The shutdown has left customers unable to place online orders, while existing orders have been subject to refunds.\n\nThe impact is also being felt beyond Woolworths. Coles has experienced a surge in online demand, introducing a virtual waiting room on its website. The retailer has also reportedly asked suppliers not to send additional goods to its distribution centres while it manages the increased demand.\n\nMeanwhile, Woolworths has written to suppliers reassuring them that payments for goods will continue, an important issue for businesses managing cash flow during the disruption.\n\nThe outage has also affected shared systems supporting other retail operations, including Big W, Dan Murphy\u2019s and BWS.",
+     "impact": "The latest developments highlight how disruption at a major retailer can quickly create pressure across the wider grocery supply chain. The shift in customer demand towards Coles creates a different set of logistics pressures, potentially requiring suppliers and transport providers to adjust delivery schedules, volumes and capacity across competing retail networks. For suppliers, uncertainty around delivery instructions and order volumes can complicate production planning, inventory management and transport bookings. For carriers, changes in freight demand can affect vehicle utilisation, scheduling and the availability of work. The financial implications also extend beyond the retailer itself. Suppliers still need to manage production, wages, inventory and transport costs, even when nor",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-2957665054"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "A cyber attack on Woolworths' warehouse management systems is continuing to affect truck deliveries, with some distribution centres and stores on manual processes and the Transport Workers' Union warning of ongoing consequences for drivers and operators.",
+      "why_it_matters": "Woolworths runs a very large national distribution network, so a warehouse systems outage quickly becomes a loading, waiting and scheduling problem for the carriers that serve it. The union warning suggests the effects may not end when systems come back. The timing, going into the busy Christmas period, adds pressure.",
+      "whats_new": [
+       "The union has warned the incident could have ongoing consequences for truck drivers and transport operators, which points to effects lasting beyond the first days of disruption.",
+       "The latest account says some distribution centres and stores have switched to manual processes, and raises concern about delays across the whole distribution network."
+      ],
+      "already_reported": [
+       "Warehouse management systems were affected and distribution centres in Victoria and NSW had reverted to manual order processing.",
+       "Suppliers were asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+       "The union said Woolworths operates 26 distribution centres nationally, handling about 4,000 loads each day to more than 1,500 stores.",
+       "The union was in talks with Woolworths and carriers including Toll, Linfox and Ron Finemore Transport, and asked that affected transport workers be offered alternative work and not be financially disadvantaged.",
+       "Online shopping was suspended for Woolworths supermarkets, BIG W and Milkrun while stores stayed open."
+      ],
+      "context": [
+       {
+        "text": "Our earlier story reported that the union said drivers were still reporting for work and that no stand downs had been reported at the time of its update.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+        ]
+       },
+       {
+        "text": "Our earlier story reported that the Cyber Security Minister said stores remained open and supply lines remained operational, while online services were disrupted.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+        ]
+       },
+       {
+        "text": "Contracts between carriers and large retailers usually decide who bears the cost of waiting time, cancelled bookings and rescheduled slots, and owner drivers and small subcontractors often have the least room to absorb those costs.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators delivering to Woolworths sites could face longer waits, changed slots and rescheduled runs, and may need to confirm arrangements with each receiver before dispatch.",
+       "carriers": "Carriers could carry costs from delayed loading, cancelled work and idle equipment unless their contracts say otherwise. Smaller subcontractors may be most exposed.",
+       "drivers": "Drivers may face longer waits at sites and changed delivery windows, which could affect work hours and earnings. The union has raised concern about consequences for drivers.",
+       "customers": "Suppliers and shippers sending freight to Woolworths may see delivery delays and rebooked slots while manual processes continue.",
+       "supply_chain": "Manual processing at distribution centres could slow the flow of freight to stores and may cause knock on delays for other freight sharing the same carriers and equipment."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Some distribution centres and stores have switched to manual processes, and delays are a concern across the distribution network.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "The union has warned the incident could have ongoing consequences for truck drivers and transport operators.",
+        "basis": "confirmed",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Carriers may absorb unpaid waiting time and lost revenue if scheduled work is delayed or cancelled and contracts do not cover it.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "operational",
+        "text": "Slot and paperwork arrangements could keep changing as sites move between manual and automated processes, making confirmation before dispatch important.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "26",
+         "what": "Woolworths distribution centres nationally, according to the union",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        },
+        {
+         "value": "about 4,000",
+         "what": "loads handled each day, according to the union",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        },
+        {
+         "value": "more than 1,500",
+         "what": "stores served",
+         "ids": [
+          "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "NSW",
+        "Victoria",
+        "Queensland"
+       ],
+       "organisations": [
+        "Woolworths",
+        "Transport Workers' Union",
+        "Toll",
+        "Linfox",
+        "Ron Finemore Transport",
+        "BIG W",
+        "Milkrun"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Woolworths' warehouse management systems have been affected, raising concerns about delays across its distribution network.",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "text": "The Transport Workers' Union has warned the cybersecurity incident could have ongoing consequences for truck drivers and transport operators.",
+        "ids": [
+         "news-2957665054"
+        ]
+       },
+       {
+        "text": "Some distribution centres and stores have been forced to adopt manual processes.",
+        "ids": [
+         "news-2957665054"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Who pays for waiting time, cancelled bookings and rescheduled runs, and will Woolworths set out a process for carriers to claim it?",
+       "Which distribution centres and routes are still on manual processes, and when will normal slot booking and paperwork resume?"
+      ],
+      "watch_next": [
+       "Any Woolworths update on system restoration and which sites are back to normal operation.",
+       "Further statements from the union on stand downs, lost work and pay for affected drivers.",
+       "Notices to carriers and suppliers about slot changes, delivery delays or paperwork requirements.",
+       "Whether the disruption spreads to other freight sharing the same carriers or equipment."
+      ],
+      "perspective": {
+       "headline": "Treat Woolworths runs as uncertain until each receiver confirms",
+       "body": "This looks like a story about who carries the cost, not only about the outage itself. A sensible operator would call each receiver before dispatch, record every delay and keep a log of waiting time. Owner drivers and small subcontractors should check their contract terms now, before the claim conversation starts. Fleet managers could also plan spare capacity in case rebooked slots bunch up after systems return."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The latest account adds little beyond what we have reported, and it rests on a single unofficial source. The lasting effect on carriers is still unclear.",
+       "research_needed": [
+        "Get a Woolworths statement on current status and which distribution centres remain on manual processes.",
+        "Get the union's detail on what ongoing consequences it expects for drivers and operators.",
+        "Ask carriers whether waiting time and cancelled work are being compensated."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": true
+      },
+      "at": "2026-12-10T08:10+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Coolcaesar at English Wikipedia",
+      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Woolworths Limited Headquarters",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/woolworths-cyber-attack-disrupts-national-truck-delivery-operations/",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-15",
+     "headline": "Woolworths counts $180m sales hit as freight disruption threatens Christmas supply",
+     "summary": "Woolworths has revealed an estimated $180 million reduction in group sales following cyberattacks that disrupted its distribution systems, store operations and online services.",
+     "who": "Carriers and linehaul operators serving Woolworths",
+     "when": "",
+     "story": "The sales impact covers the period from 8\u201313 December, with approximately $140 million attributed to its Australian Food business. The company has warned that further sales and earnings impacts are likely while systems remain offline.\n\nThe disruption has forced Woolworths to rethink how it moves stock through its national distribution network, with some of its highly automated facilities struggling to operate without normal IT systems.\n\nAccording to reporting by The Sydney Morning Herald, the supermarket giant has turned to additional long-haul trucking to move food between states and relieve pressure on affected distribution centres.\n\nSemi-trailers have reportedly been moving stock from Victoria and Western Australia into South Australia, and from NSW into Queensland.\n\nRather than relying entirely on its traditional distribution model, Woolworths is also arranging for some suppliers to deliver products directly to individual supermarkets.\n\nChicken supplier Baiada and food manufacturer Bega Group are among the businesses reportedly supporting these arrangements.\n\nThe retailer has doubled its daily store deliveries to approximately 2,400 since the disruption began, while staff have reverted to manual stock counts and ordering processes to keep products moving.\n\nAll distribution centres remain open, but availability challenges are particularly pronounced across South East Queensland, Adelaide and metropolitan Melbourne. Sydney and Melbourne are also experiencing shortages of some fresh produce and milk.\n\nWoolworths has not provided a confirmed timeframe for the full restoration of its systems and online shopping services, warning that difficult trading conditions could continue towards Christmas.\n\nThe disruption is also affecting suppliers, with some businesses reporting delayed collections, reduced orders and difficulty getting products into the supermarket network.",
+     "impact": "",
+     "topic": "Business",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-4406142339"
+     ],
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Coolcaesar at English Wikipedia",
+      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "what": "Woolworths Limited Headquarters",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Big Rigs",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2ZMbEw0ZXhtMU5waGEtZXlTckVna0JyUUVvLW1oR1VLb0FWVkU4YW90Vldrcl85YUVsV3lIdzRaRzdZZVpTN3p1MlViM1Rzb2d4UnZYTzczR3dqbG1vaHRvcG9aQXFMYWxZeHdGeVZSR1VjOXRwdzhTWk50TDJPajZjX0NxMFM4UHdhZDRKWXNRaV8wNy1TZzZUZW1ZMVRJ?oc=5",
        "kind": "report"
       }
      ]
@@ -1503,85 +1767,6 @@
        "name": "NatRoad",
        "url": "https://www.natroad.com.au/inquiry-into-the-use-of-technology-to-assist-in-improving-productivity/",
        "kind": "original"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-10-5-2-million-for-13-heavy-vehicle-safety-projects",
-   "first_day": "2026-12-10",
-   "updated_day": "2026-12-11",
-   "versions": [
-    {
-     "day": "2026-12-10",
-     "headline": "$5.2 million for 13 heavy vehicle safety projects, including bridge strike trial",
-     "summary": "The Federal Government is investing $5.2 million in 13 heavy vehicle safety projects, including an artificial intelligence trial designed to prevent oversize and overmass (OSOM) trucks from striking low-clearance bridges.",
-     "who": "Operators, drivers and oversize haulers",
-     "when": "",
-     "story": "The funding is being delivered through Round 11 of the Heavy Vehicle Safety Initiative (HVSI), administered by the National Heavy Vehicle Regulator (NHVR).\n\nThe Queensland Transport and Logistics Council (QTLC) will use its funding to trial AI-powered bridge height detection and vehicle dimension monitoring. The technology is designed to warn drivers and operators when approaching height-restricted structures, including rail bridges.\n\nQTLC Chair Neil Findlay said bridge strikes remained one of the freight industry's most disruptive and preventable incidents.\n\n\u201cBridge strikes are one of the most disruptive, costly and preventable incidents facing Australia's freight network,\u201d Mr Findlay said.\n\nThe trial will test technology already being used in the UK, with the potential to improve network access, productivity and supply chain efficiency.\n\nOther Round 11 projects include a smartphone-based fatigue detection app, safer heavy vehicle route planning, regional railway crossing alerts, electric vehicle recovery training and improved livestock transport safety education.\n\nThe funding also supports simulator training for international drivers and research into heavy vehicle safety and Performance Based Standards (PBS) combinations.\n\nSince 2016, the Federal Government has invested nearly $50 million through the initiative, supporting more than 195 industry-led projects.",
-     "impact": "The latest funding round highlights how technology is increasingly being used to address some of the freight industry's most persistent safety risks. Bridge strikes are a particularly costly example, creating infrastructure damage, network closures, traffic disruption and significant consequences for operators. The QTLC trial is worth watching because preventing a strike before a vehicle reaches a restricted structure could deliver benefits well beyond the individual operator. The challenge will be translating a successful trial into technology that is widely adopted across the heavy vehicle industry.",
-     "topic": "Safety and enforcement",
-     "outlets": 5,
-     "verified": true,
-     "sources": [
-      "Heavy vehicle regulator (NHVR)"
-     ],
-     "ids": [
-      "news-8517221573"
-     ],
-     "edited": true,
-     "sourced": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bridge_bidding_sequence.jpg/1920px-Bridge_bidding_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "KoeppiK",
-      "alt": "This picture shows an auction of contract bridge with bidding boxes. The player at the bottom (north) is dealer and starts with \"Pass\". The auction continues clockwise. The next player (at the left si",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Bridge_bidding_sequence.jpg",
-      "kind": "file",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "what": "Bridge bidding sequence",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "Heavy vehicle regulator (NHVR)",
-       "url": "https://www.nhvr.gov.au/news/2026/12/09/more-funding-for-innovative-heavy-vehicle-safety-projects",
-       "kind": "original"
-      },
-      {
-       "name": "Big Rigs",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHZJSTNRdUxUYVBEM0xPZHdjbmg4NjhkZ25udmxjM2NXV1ZJYU1EWXhJLTZORWZpcmd0M0N5U2pWSUE0SDEwR25UTU1zYjY3WU9wbk5uVjFHa0Z1a2R1QlBoUEdzZ1FhejRLQUtoRE52YjhxSGJGVVR1QmlKRS1aRU1oR0R4LS1zc2ZMcjVmVk5KWWFKeFZnSWxn?oc=5",
-       "kind": "report"
-      }
-     ]
-    },
-    {
-     "day": "2026-12-11",
-     "headline": "$5.2M for 13 heavy vehicle safety projects, including livestock PBS",
-     "summary": "Thirteen industry projects will share $5.2 million in Round 11 of the Heavy Vehicle Safety Initiative (HVSI), with funding targeting vehicle safety, driver wellbeing, fatigue management and technology across Australia's road freight industry.",
-     "who": "Livestock carriers, drivers and heavy vehicle operators",
-     "when": "",
-     "story": "Administered by the National Heavy Vehicle Regulator (NHVR), the initiative is funded by the Australian Government. Since 2016, almost $50 million has been allocated to more than 195 projects.\n\nOne of the successful recipients is Heavy Vehicle Industry Australia (HVIA) member Smedley's Engineers, which will investigate improved Performance Based Standards (PBS) requirements for livestock transport vehicles.\n\nMany livestock combinations operate with trailers up to 4.6 metres high. Their higher centre of gravity can make it difficult to meet existing rollover stability requirements, limiting participation in the PBS scheme.\n\nSmedley's project will analyse existing livestock vehicle configurations, model their performance and develop proposed PBS standards suited to livestock transport. It will also undertake industry awareness activities, with potential benefits including safer combinations, increased deck capacity and reduced pavement wear.\n\nOther funded initiatives include Monash University's After The Dust Settles project, which will develop resources supporting drivers, families and workplaces before, during and after serious crashes.\n\nFurther projects will explore AI-powered bridge strike prevention for oversize and overmass vehicles, smartphone-based fatigue detection, simulator training and national online Chain of Responsibility training for livestock transport.\n\nAssistant Minister for Regional Development, Senator Anthony Chisholm, said: \"For heavy vehicle drivers, the roads are their workplace, and all road users deserve a safe journey.\"",
-     "impact": "The funding round recognises that heavy vehicle safety requires more than driver behaviour and enforcement. Vehicle design, technology, training and the conditions in which operators work all play a role. The Smedley's project is particularly relevant to livestock transport, where vehicle configurations can make compliance with existing standards challenging. Developing standards that better reflect the operating characteristics of these combinations could create opportunities to improve safety while increasing productive capacity. Technology-led projects targeting bridge strikes and fatigue also demonstrate the potential for practical interventions to reduce risk before incidents occur. The next measure of success will be implementation. For operators, the value of these projects will",
-     "topic": "Safety and enforcement",
-     "outlets": 7,
-     "verified": true,
-     "sources": [
-      "PowerTorque"
-     ],
-     "ids": [
-      "news-1652528448"
-     ],
-     "edited": true,
-     "sourced": true,
-     "source_links": [
-      {
-       "name": "PowerTorque",
-       "url": "https://primemovermag.com.au/5-2m-funding-for-heavy-vehicle-safety-projects/",
-       "kind": "report"
       }
      ]
     }
