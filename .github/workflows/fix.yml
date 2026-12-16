@@ -73,7 +73,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50             # 30 until 9 Dec 2026: every story is now written in full from its sources
     steps:
       - name: Is the timer set up?
         id: setup
