@@ -2,6 +2,357 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-17-acsc-handbook-gives-small-fleets-a-cyber-security-checklist",
+   "first_day": "2026-12-17",
+   "updated_day": "2026-12-17",
+   "versions": [
+    {
+     "day": "2026-12-17",
+     "headline": "Cyber security handbook urges small transport businesses to strengthen online protection",
+     "summary": "The Australian Cyber Security Centre (ACSC) has released a cyber security handbook aimed at helping small business owners, managers and employees protect their organisations against online threats, including phishing, ransomware and business email compromise.",
+     "who": "Owner drivers and small fleet operators",
+     "when": "",
+     "story": "The handbook, reported by Heavy Vehicle Industry Australia (HVIA), provides practical guidance for businesses looking to improve their cyber security without requiring extensive technical expertise.\n\nThe ACSC, which operates within the Australian Signals Directorate, leads the Australian Government's cyber security efforts.\n\nIts recommendations include enabling multi-factor authentication across business accounts, using strong and unique passwords or passkeys, and installing security updates as soon as they become available.\n\nBusinesses are also encouraged to replace devices and software that no longer receive security updates, regularly back up business and customer information, and test that data can be successfully restored.\n\nStaff awareness is another key focus, with the centre urging businesses to train employees to recognise suspicious emails, phishing attempts and other common scams.\n\nIt also recommends independently verifying payment requests through trusted communication channels to reduce the risk of business email compromise, where criminals impersonate suppliers, executives or customers to redirect payments.\n\nThe guidance extends beyond technology, highlighting the responsibility business owners have to protect business and customer information.\n\nOther recommendations include restricting employee access to information based on their roles, selecting products designed with security in mind and regularly testing an incident response plan.\n\nThe ACSC said: \"Keeping your employees up to date on cyber security could prevent a cybercriminal accessing your business, money or data\".\n\nFor businesses that have already experienced an attack, the centre directs users to its online guidance on recovering from a cyber incident.",
+     "impact": "Transport operators increasingly rely on digital systems for freight management, customer information, invoicing, payroll, scheduling and supplier payments. A compromised email account or ransomware attack can disrupt operations, delay payments and expose sensitive commercial information. Basic measures such as multi-factor authentication, verified payment instructions and tested backups can significantly strengthen a business's protection.",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Heavy Vehicle Industry Australia"
+     ],
+     "ids": [
+      "news-4009906370"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://hvia.asn.au/wp-content/uploads/2026/12/operations-centre-2.jpg",
+      "credit": "Heavy Vehicle Industry Australia",
+      "alt": "Photo from Heavy Vehicle Industry Australia's release: Handbook Offers Cyber Security Tips",
+      "caption": "",
+      "page": "https://hvia.asn.au/handbook-provides-cyber-security-tips-for-biz/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy Vehicle Industry Australia",
+       "url": "https://hvia.asn.au/handbook-provides-cyber-security-tips-for-biz/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-17-sct-logistics-appoints-foster-as-new-ceo",
+   "first_day": "2026-12-17",
+   "updated_day": "2026-12-17",
+   "versions": [
+    {
+     "day": "2026-12-17",
+     "headline": "SCT Logistics appoints Scott Foster as chief executive",
+     "summary": "SCT Logistics has appointed Scott Foster as its new Chief Executive Officer, following his recent appointment as Chief Transformation Officer and Acting Chief Operating Officer in September 2026.",
+     "who": "SCT Logistics customers and staff",
+     "when": "",
+     "story": "Foster brings more than 20 years of executive leadership experience across complex, asset-intensive manufacturing, distribution and logistics businesses throughout Australia, New Zealand and Asia-Pacific.\n\nThe appointment was announced on 16 December 2026.\n\nFoster said he was proud to have been entrusted with leading the privately owned Australian freight and logistics business.\n\nHe highlighted the increasing cost and commercial pressures facing Australian businesses, saying the ability to move freight efficiently, reliably and competitively had never been more important.\n\nSCT operates a national intermodal network incorporating rail freight, road transport, strategically located terminals, warehousing and distribution.\n\nThe company employs approximately 1,000 people across Australia.\n\nFoster said his time within the business had given him an appreciation of the experience and technical expertise of its workforce, adding that much of what SCT needed to succeed already existed within its people.\n\nHis priorities include strengthening customer relationships, improving business performance and making better decisions across the organisation.\n\nHe also acknowledged the company's history, shaped by decades of investment and involvement from the founding family.",
+     "impact": "Foster's appointment comes after his recent move into SCT's senior leadership team. His background in asset-intensive industries and experience across logistics and distribution will be relevant as SCT continues to manage its national rail, road and intermodal operations amid rising costs and commercial pressures.",
+     "topic": "Carriers",
+     "outlets": 3,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-7767368918"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/sct-logistics-appoints-new-ceo/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-17-free-christmas-day-lunch-for-drivers-at-select-bp",
+   "first_day": "2026-12-17",
+   "updated_day": "2026-12-17",
+   "versions": [
+    {
+     "day": "2026-12-17",
+     "headline": "Healthy Heads and bp offer free Christmas lunches for transport workers",
+     "summary": "Healthy Heads in Trucks & Sheds has partnered with bp to provide free Christmas lunches for Australia's transport, warehousing and logistics workforce on Christmas Day.",
+     "who": "Drivers and transport workers working Christmas Day",
+     "when": "Christmas Day",
+     "story": "The initiative will run at 20 participating bp truckstops across six states and territories on Friday, 25 December, between 11am and 2pm.\n\nDrivers and transport workers can choose from a traditional Christmas roast, including pork or turkey with roasted vegetables, greens and gravy. Plum pudding with custard and ice cream will also be available.\n\nTo claim a free meal, workers must download the Healthy Heads app and present it at the register of a participating bp location.\n\nThe initiative covers selected locations across Queensland, New South Wales, Victoria, Western Australia, South Australia and the Northern Territory.\n\nNow in its fourth year, the partnership recognises the thousands of transport and logistics workers who continue operating throughout the Christmas period, often spending the day away from family and friends.",
+     "impact": "Thousands of transport workers remain on the road during Christmas, keeping essential freight moving while much of the country takes a break. The initiative provides practical support and recognises the contribution of drivers and logistics workers over the festive period. How to find participating locations: Visit the Healthy Heads website or download the Healthy Heads app to view the participating bp truckstops and find the nearest location. Drivers should check the participating location list before travelling.",
+     "topic": "The Last Mile",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-8607133098"
+     ],
+     "quirky": true,
+     "edited": true,
+     "source_links": [
+      {
+       "name": "PowerTorque",
+       "url": "https://primemovermag.com.au/healthy-heads-and-bp-offer-transporters-free-xmas-day-lunch/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search",
+   "first_day": "2026-12-16",
+   "updated_day": "2026-12-17",
+   "versions": [
+    {
+     "day": "2026-12-16",
+     "headline": "Maitland westbound overpass moves to contractor search",
+     "summary": "Transport for NSW has opened expressions of interest for design and delivery partners on the westbound overpass at the Cessnock Road and New England Highway roundabout, Maitland. The Australian Government is providing $100 million to the NSW Government to fund it.",
+     "who": "Carriers using the New England Highway at Maitland",
+     "when": "",
+     "story": "The Department of Infrastructure released the news on 15 December through the Minister for Roads. Transport for NSW is running a Very Early Contractor Involvement process. It will select partners to develop a design option and a construction method, ahead of detailed design and construction.\n\nShortlisted partners will work with Transport to settle on a preferred solution. The project sits under the NSW Government's Project Swift initiative. That brings contractors in early and fast tracks business cases, design and property acquisition.\n\nAn eastbound overpass at the roundabout was finished in 2016. In 2019 traffic lights went in to ease westbound queues at peak times. The department says continued growth has left westbound traffic with congestion and slow travel at this intersection.\n\nTransport is running extra traffic counts and noise monitoring in December alongside the contractor process.\n\nFederal Minister for Infrastructure Catherine King said: \u201cComplementing the eastbound overpass, this project will deliver safer and more reliable travel for motorists and freight, while supporting housing growth across the Maitland and Cessnock region.\u201d\n\nTransport says it will keep the community informed as planning goes on.",
+     "impact": "",
+     "topic": "Roads and infrastructure",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Transport for NSW"
+     ],
+     "ids": [
+      "news-4602417205"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg/1920px-New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kerry Raymond",
+      "alt": "New England Highway, looking north from Emu Creek State School, East Greenmount, 2022",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:New_England_Highway,_looking_south_from_Emu_Creek_State_School,_East_Greenmount,_2022.jpg",
+      "kind": "file",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "what": "New England Highway, looking south from Emu Creek State School, East Greenmount, 2022",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Transport for NSW",
+       "url": "https://www.transport.nsw.gov.au/news-and-events/media-releases/westbound-overpass-of-new-england-highway-continuing-to-progress",
+       "kind": "original"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-17",
+     "headline": "Westbound overpass planned to ease congestion at Hunter Valley intersection",
+     "summary": "The NSW Government is progressing plans for a new westbound overpass at a congested Hunter Valley roundabout, with Transport for NSW beginning an early contractor involvement process to develop a preferred design and construction solution.",
+     "who": "Linehaul and local carriers running westbound through Maitland and the Hunter",
+     "when": "Now",
+     "story": "The Department of Infrastructure said contractors will work alongside Transport for NSW to develop design options and construction methods. A shortlist of potential delivery partners will help refine the preferred solution before the project moves into detailed design and construction.\n\nThe project aims to address ongoing congestion and slow travel times for westbound motorists and freight operators, despite previous upgrades at the intersection.\n\nAn eastbound overpass at the same roundabout was completed in 2016, followed by the installation of traffic lights in 2019 to improve westbound traffic flow during peak periods. However, continued population and housing growth across the Maitland and Cessnock region has placed further pressure on the intersection.\n\nTransport for NSW is also undertaking additional investigations alongside the contractor process, including traffic counts and noise monitoring throughout December.\n\nThe project forms part of the Minns Government's Project Swift, an initiative designed to involve construction contractors earlier in the planning process and accelerate business cases, design development and project delivery.\n\nFederal Infrastructure Minister Catherine King said the project would complement the existing eastbound overpass.\n\n\"Complementing the eastbound overpass, this project will deliver safer and more reliable travel for motorists and freight, while supporting housing growth across the Maitland and Cessnock region,\" she said.\n\nTransport for NSW will continue to update the community as planning and investigations progress.e community informed as planning and investigations continue.",
+     "impact": "The proposed overpass is intended to improve freight efficiency through a growing regional transport corridor. For operators travelling through the Maitland and Cessnock areas, reducing westbound congestion could improve journey reliability, reduce delays and support more efficient regional freight movements.",
+     "topic": "Roads and infrastructure",
+     "outlets": 4,
+     "verified": true,
+     "sources": [
+      "Infrastructure Magazine"
+     ],
+     "ids": [
+      "news-9673181876"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "Transport for NSW has opened expressions of interest for design and delivery partners on a westbound overpass at the Cessnock Road and New England Highway roundabout in Maitland, backed by $100 million from the Australian Government.",
+      "why_it_matters": "The roundabout is a pinch point for westbound traffic on the New England Highway in the Hunter. Freight is named in the federal minister's comment on the project. Nothing changes on the road for now, because the project is at the early contractor stage.",
+      "whats_new": [
+       "The only addition is a general note that westbound runs through the roundabout still queue at peak, which is a scheduling reminder and not a new development."
+      ],
+      "already_reported": [
+       "Transport for NSW is running a Very Early Contractor Involvement process to pick partners for a design option and construction method.",
+       "The Australian Government is providing $100 million.",
+       "The eastbound overpass was finished in 2016 and traffic lights were added in 2019 to ease westbound peak queues.",
+       "Extra traffic counts and noise monitoring are under way in December.",
+       "The project sits under Project Swift, and the federal infrastructure minister said it would help motorists and freight."
+      ],
+      "context": [
+       {
+        "text": "An eastbound overpass at the roundabout was finished in 2016, and traffic lights went in during 2019 to ease westbound queues at peak times.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+        ]
+       },
+       {
+        "text": "The Singleton Bypass on the New England Highway recently opened, and existing permits for the old route through town cover the bypass under NHVR notices. That is a separate project on the same highway corridor.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       }
+      ],
+      "implications": {
+       "operators": "Westbound peak queues at this roundabout are likely to continue for some time, so schedulers could keep allowing for delay on Hunter runs.",
+       "carriers": "Carriers running westbound through Maitland may see no change to transit times until the design is settled and construction starts. Any later construction staging could affect access.",
+       "drivers": "Drivers should expect the same peak westbound congestion at this intersection. Roadworks are not yet scheduled."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Westbound congestion and slow travel at the intersection continue while the contractor process and design work run.",
+        "basis": "confirmed",
+        "ids": [
+         "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Once construction starts, lane closures or speed changes near the roundabout could affect westbound freight. No staging has been announced.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "A completed overpass could cut westbound delay on Hunter runs and improve schedule reliability, but the benefit is years away and depends on the design chosen.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$100 million",
+         "what": "Australian Government funding for the westbound overpass",
+         "ids": [
+          "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+         ]
+        },
+        {
+         "value": "2016",
+         "what": "Year the eastbound overpass was finished",
+         "ids": [
+          "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+         ]
+        },
+        {
+         "value": "2019",
+         "what": "Year traffic lights were added to ease westbound queues",
+         "ids": [
+          "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "December",
+         "what": "Extra traffic counts and noise monitoring run alongside the contractor process",
+         "ids": [
+          "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+         ]
+        }
+       ],
+       "locations": [
+        "Maitland",
+        "Cessnock Road and New England Highway roundabout",
+        "Hunter region",
+        "Cessnock"
+       ],
+       "organisations": [
+        "Transport for NSW",
+        "Department of Infrastructure",
+        "Australian Government",
+        "NSW Government"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Transport for NSW has opened expressions of interest for design and delivery partners on the westbound overpass at the Cessnock Road and New England Highway roundabout in Maitland.",
+        "ids": [
+         "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+        ]
+       },
+       {
+        "text": "The Australian Government is providing $100 million to the NSW Government to fund the project.",
+        "ids": [
+         "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+        ]
+       },
+       {
+        "text": "Shortlisted partners will work with Transport to settle on a preferred solution before detailed design and construction.",
+        "ids": [
+         "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search"
+        ]
+       }
+      ],
+      "open_questions": [
+       "When will a preferred design be chosen, and when could construction start on the westbound overpass?",
+       "Will construction need lane closures or speed reductions at the roundabout, and what would that mean for heavy vehicle access on the New England Highway?"
+      ],
+      "watch_next": [
+       "Announcement of the shortlisted design and delivery partners.",
+       "Any traffic management plans or timelines once the preferred solution is settled.",
+       "Results of the December traffic counts and noise monitoring."
+      ],
+      "perspective": {
+       "headline": "A long lead project that changes little on the road for now",
+       "body": "This is a funding and process story, not a road change. Nothing will move freight faster at this roundabout in the near term. A sensible Hunter operator keeps peak westbound delay in schedules and watches for construction staging, because that is when disruption could bite. Until then the news is a signal that the fix is funded and on its way."
+      },
+      "recommendation": {
+       "verdict": "reject",
+       "reason": "We published this on 16 December and the new version adds nothing material. The supplied source record is about a different project, so it cannot support any new reporting.",
+       "research_needed": [
+        "Confirm whether any new official detail, such as a timeline or partner shortlist, has been released since 16 December.",
+        "Obtain the project page or media release from the department or Transport for NSW to support any follow up."
+       ],
+       "model_verdict": "reject"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": false
+      },
+      "at": "2026-12-16T08:09+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg/1920px-New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kerry Raymond",
+      "alt": "New England Highway, looking north from Emu Creek State School, East Greenmount, 2022",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:New_England_Highway,_looking_south_from_Emu_Creek_State_School,_East_Greenmount,_2022.jpg",
+      "kind": "file",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "what": "New England Highway, looking south from Emu Creek State School, East Greenmount, 2022",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Infrastructure Magazine",
+       "url": "https://infrastructuremagazine.com.au/coffs-harbour-bypass-completes-pacific-highway-link/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority",
    "first_day": "2026-12-16",
    "updated_day": "2026-12-16",
@@ -48,53 +399,6 @@
        "name": "PowerTorque",
        "url": "https://primemovermag.com.au/lbrca-calls-for-regional-diesel-reserves/",
        "kind": "report"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-16-maitland-westbound-overpass-moves-to-contractor-search",
-   "first_day": "2026-12-16",
-   "updated_day": "2026-12-16",
-   "versions": [
-    {
-     "day": "2026-12-16",
-     "headline": "Maitland westbound overpass moves to contractor search",
-     "summary": "Transport for NSW has opened expressions of interest for design and delivery partners on the westbound overpass at the Cessnock Road and New England Highway roundabout, Maitland. The Australian Government is providing $100 million to the NSW Government to fund it.",
-     "who": "Carriers using the New England Highway at Maitland",
-     "when": "",
-     "story": "The Department of Infrastructure released the news on 15 December through the Minister for Roads. Transport for NSW is running a Very Early Contractor Involvement process. It will select partners to develop a design option and a construction method, ahead of detailed design and construction.\n\nShortlisted partners will work with Transport to settle on a preferred solution. The project sits under the NSW Government's Project Swift initiative. That brings contractors in early and fast tracks business cases, design and property acquisition.\n\nAn eastbound overpass at the roundabout was finished in 2016. In 2019 traffic lights went in to ease westbound queues at peak times. The department says continued growth has left westbound traffic with congestion and slow travel at this intersection.\n\nTransport is running extra traffic counts and noise monitoring in December alongside the contractor process.\n\nFederal Minister for Infrastructure Catherine King said: \u201cComplementing the eastbound overpass, this project will deliver safer and more reliable travel for motorists and freight, while supporting housing growth across the Maitland and Cessnock region.\u201d\n\nTransport says it will keep the community informed as planning goes on.",
-     "impact": "",
-     "topic": "Roads and infrastructure",
-     "outlets": 2,
-     "verified": true,
-     "sources": [
-      "Transport for NSW"
-     ],
-     "ids": [
-      "news-4602417205"
-     ],
-     "edited": true,
-     "sourced": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg/1920px-New_England_Highway%2C_looking_south_from_Emu_Creek_State_School%2C_East_Greenmount%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Kerry Raymond",
-      "alt": "New England Highway, looking north from Emu Creek State School, East Greenmount, 2022",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:New_England_Highway,_looking_south_from_Emu_Creek_State_School,_East_Greenmount,_2022.jpg",
-      "kind": "file",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "what": "New England Highway, looking south from Emu Creek State School, East Greenmount, 2022",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "Transport for NSW",
-       "url": "https://www.transport.nsw.gov.au/news-and-events/media-releases/westbound-overpass-of-new-england-highway-continuing-to-progress",
-       "kind": "original"
       }
      ]
     }
