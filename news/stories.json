@@ -2,6 +2,703 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-18",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "Coffs Harbour Bypass opens, completing final Pacific Highway upgrade link",
+     "summary": "The $2.2 billion Coffs Harbour Bypass opened to traffic on 17 December, completing the final link in the Pacific Highway upgrade between Sydney and Brisbane and delivering a continuous dual-carriageway route along the east coast corridor.",
+     "who": "Linehaul operators and B double fleets on the Sydney to Brisbane run",
+     "when": "Open now",
+     "story": "The 14-kilometre bypass allows motorists and freight operators to avoid travelling through Coffs Harbour's CBD, removing up to 12 sets of traffic lights and saving up to 12 minutes on journeys through the regional centre.\n\nAround 20,000 vehicles are expected to use the new route each day, taking approximately 12,500 vehicles off local streets and reducing congestion through the city.\n\nJointly funded by the Australian and NSW governments, the project received $1.76 billion in federal funding and $440 million from the NSW Government.\n\nThe new route includes three tunnels, 21 bridges and three major interchanges connecting traffic to the local road network. More than 600 workers contributed to the construction.\n\nHeavy vehicle restrictions\n\nOperators should be aware of several restrictions applying to the new bypass.\n\nThe maximum permitted vehicle height is 5.3 metres, and dangerous goods vehicles are prohibited from using the tunnels.\n\nHeavy vehicles exceeding the height limit or unable to comply with the applicable restrictions must continue using the former Pacific Highway alignment, now renamed Solitary Islands Way.\n\nThe NHVR has also introduced temporary authorisation notices allowing eligible Class 1, 2 and 3 heavy vehicles operating under existing permits to access the new bypass, subject to the relevant conditions.\n\nHigh-risk oversize and overmass operators must obtain updated permits and amend their Traffic Management Plans where required.",
+     "impact": "The opening is a significant milestone for Australia's east coast freight network. Removing the remaining traffic signals through Coffs Harbour improves journey consistency, reduces stop-start driving and provides more predictable transit times for interstate operators. It also removes a longstanding congestion bottleneck during peak holiday periods. Operators should review the new heavy vehicle access arrangements before using the bypass, particularly those carrying dangerous goods or operating oversize and overmass combinations.",
+     "topic": "Roads and infrastructure",
+     "outlets": 6,
+     "verified": true,
+     "sources": [
+      "Prime Mover"
+     ],
+     "ids": [
+      "news-7503629727"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The $2.2 billion Coffs Harbour Bypass opened to traffic on 17 December and completes the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+      "why_it_matters": "The Bypass takes through traffic around Coffs Harbour and closes the last gap in the upgraded Pacific Highway. That is relevant to linehaul and B double fleets on the Sydney to Brisbane run. The detail that matters most to operators, such as heavy vehicle access conditions and permits, is not yet in the record.",
+      "whats_new": [
+       "The Coffs Harbour Bypass opened to traffic on 17 December.",
+       "The opening is described as completing the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+       "The project is reported at $2.2 billion."
+      ],
+      "already_reported": [
+       "On 10 December we reported that the Singleton Bypass on the New England Highway is open and that existing Class 1, 2 and 3 permits for the old route can be used on it. That is a different road and a different state of play, but it shows how the NHVR has handled access on new bypasses."
+      ],
+      "context": [
+       {
+        "text": "The Singleton Bypass opened a week earlier. The NHVR published authorisation notices so operators with permits for the old alignment could use the new road without a new permit.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       },
+       {
+        "text": "The Bypass is described as the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+        "basis": "sources",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "Heavy vehicle access to roads in New South Wales is generally governed by road manager and NHVR arrangements, and operators on restricted vehicles or permit routes need to confirm that a new road is covered by their access conditions.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Fleets on the Sydney to Brisbane run may be able to route trucks around Coffs Harbour. Run sheets, routing software and driver briefings are likely to need updating. Operators should check their own timings before they promise any change to delivery windows.",
+       "carriers": "Carriers could see a change in transit times and running costs on the corridor, but no figures have been published to size it. Carriers on permit routes may need to check that their permits cover the new road.",
+       "drivers": "Drivers may need briefing on the new alignment and on any changes to where they stop and rest around Coffs Harbour. Whether this changes fatigue planning is not known.",
+       "customers": "Shippers may eventually see more reliable transit on the corridor, but no transit time saving has been published. Delivery windows should not be changed until carriers have tested the route.",
+       "supply_chain": "A finished Pacific Highway link could change how linehaul schedulers plan the Sydney to Brisbane run. The size of any effect is not yet known."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Run sheets, routing software and driver briefings need updating so trucks use the Bypass.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Heavy vehicle access conditions for the Bypass have not been stated. Permit holders may need a notice or an updated permit, as was the case at Singleton.",
+        "basis": "analysis",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Any time or fuel saving on the corridor could flow into linehaul scheduling and pricing over time, but no saving has been quantified.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$2.2 billion",
+         "what": "Reported cost of the Coffs Harbour Bypass",
+         "ids": [
+          "news-7503629727"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "17 December",
+         "what": "Bypass opened to traffic",
+         "ids": [
+          "news-7503629727"
+         ]
+        }
+       ],
+       "locations": [
+        "Coffs Harbour",
+        "Pacific Highway",
+        "Sydney",
+        "Brisbane",
+        "New South Wales"
+       ],
+       "organisations": [
+        "Department of Infrastructure",
+        "NHVR"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Coffs Harbour Bypass is open to traffic as of 17 December.",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "The Bypass completes the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "The project is reported at $2.2 billion.",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "The NHVR published authorisation notices for the Singleton Bypass so existing permits for the old route cover the new road.",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Are all heavy vehicle combinations, including B doubles, allowed on the Coffs Harbour Bypass, and do operators with permits need a new notice or an updated permit?",
+       "What time saving can a linehaul truck expect compared with the old route through Coffs Harbour, and are there any speed limits or restrictions that apply to heavy vehicles on the new road?"
+      ],
+      "watch_next": [
+       "Any NHVR or road manager notice on heavy vehicle access to the Bypass.",
+       "Operator reports of actual transit times and any route restrictions after the first weeks of use.",
+       "Whether routing software and navigation providers update to the new alignment."
+      ],
+      "perspective": {
+       "headline": "Good news on the map, but check access before you reroute",
+       "body": "A finished Pacific Highway is a real change for the Sydney to Brisbane run. The open question is access, not the road itself. The Singleton notices a week earlier show that heavy vehicle coverage is handled separately from the opening. A sensible operator would confirm permit and access status first, then run a few trips and time them before touching any customer window. Treat early savings claims with caution until your own data backs them up."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The opening is real and relevant, but it rests on one source that is not official, and the heavy vehicle access conditions that operators need are not stated.",
+       "research_needed": [
+        "Confirm the opening and the $2.2 billion figure with an official source such as the Department of Infrastructure or Transport for NSW.",
+        "Check whether the NHVR or the road manager has published a notice or access conditions for heavy vehicles, including B doubles, on the Bypass.",
+        "Get an official or measured transit time comparison against the old route."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-17T08:14+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pacific_Highway_at_Chatswood%2C_New_South_Wales.jpg/1920px-Pacific_Highway_at_Chatswood%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andrew Harvey",
+      "alt": "Pacific Highway at Chatswood, New South Wales",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Pacific_Highway_at_Chatswood,_New_South_Wales.jpg",
+      "kind": "file",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "what": "Pacific Highway at Chatswood, New South Wales",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Prime Mover",
+       "url": "https://primemovermag.com.au/2-2b-coffs-harbour-bypass-opens/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-18",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "NHVR: new PBS braking standard starts 18 January 2027",
+     "summary": "The NHVR says a revised PBS braking standard starts on 18 January 2027 for vehicles entering the scheme for the first time. Load proportioning valves will no longer be allowed.",
+     "who": "PBS operators, certifiers and trailer builders",
+     "when": "From 18 January 2027",
+     "story": "The National Heavy Vehicle Regulator reminded industry about the revised Directional Stability Under Braking (DSUB) standard for the Performance Based Standards (PBS) scheme. It modernises braking rules for PBS vehicles and leans harder on stability technology. It also adds checks that confirm the systems have power, work and carry no faults while the vehicle is in use.\n\nHauling units, including rigid trucks and buses, need at least ABS. Trailers and dollies need trailer EBS with a roll stability function.\n\nCombinations must also have a way to show the driver that the braking systems are powered and working.\n\nVehicles with a PBS Vehicle Approval (VA) issued before 18 January 2027 are grandfathered indefinitely and generally do not have to upgrade. Vehicles listed on VA applications lodged before that date are treated the same way, even if the VA is issued later.\n\nOne catch. A grandfathered vehicle that tows a first time PBS vehicle must supply electrical power so the first vehicle's braking system can operate.\n\nTo check a vehicle's PBS status, email pbs@nhvr.gov.au with \"PBS approval status enquiry\" in the subject line, or ask your preferred PBS Certifier.\n\nNHVR Chief Engineer Les Bruzsa said: \"The revised DSUB standard builds on that success by bringing braking requirements into line with advances in vehicle technology and supporting the continued improvement of safety across the PBS fleet.\"\n\nThe NHVR says the extra checks for certifiers may affect certification costs and that it worked with certifiers to keep that to a minimum. Big Rigs reported that the regulator dropped contentious checks ahead of the new rules.\n\nFAQs and grandfathering examples are on the NHVR website, or email PBSReview@nhvr.gov.au.",
+     "impact": "",
+     "topic": "Rules and regulation",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-4274930618"
+     ],
+     "sourced": true,
+     "analysis": {
+      "development": "The NHVR has confirmed a revised Directional Stability Under Braking standard for the PBS scheme that applies to vehicles entering the scheme for the first time from 18 January 2027, banning load proportioning valves and requiring stability technology and in use checks.",
+      "why_it_matters": "The change sets a higher braking and stability baseline for new PBS vehicles and adds assurance that the systems are powered and fault free in service. Trailer builders, certifiers and operators ordering new PBS combinations need to specify equipment to the new standard. Vehicles approved or applied for before the start date are grandfathered, so the main pressure falls on new builds and on mixed fleets.",
+      "whats_new": [
+       "The start date is stated as 18 January 2027, with the NHVR reminding industry ahead of it.",
+       "Load proportioning valves will no longer be permitted on vehicles entering PBS for the first time.",
+       "Hauling units, including rigid trucks and buses, need at least ABS, and trailers and dollies need trailer EBS with a roll stability function.",
+       "Combinations must have a means to show the driver that braking systems are powered, operational and fault free.",
+       "Grandfathering applies to vehicles with a PBS Vehicle Approval issued before 18 January 2027 and to vehicles listed on applications lodged before that date.",
+       "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power so the new vehicle's braking system can operate.",
+       "The NHVR says the extra certifier checks may affect certification costs."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "Our earlier stories this month covered the federal decision to freeze the heavy vehicle road user charge and the industry's focus on cost pressure. That is the cost backdrop against which any added vehicle specification or certification expense will be judged.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       },
+       {
+        "text": "The NHVR Chief Engineer describes the PBS scheme as having supported safer and more productive heavy vehicles, and presents the revised standard as building on that record.",
+        "basis": "sources",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "The PBS scheme lets vehicles access the network based on how they perform against set safety and infrastructure measures, rather than fixed prescriptive dimension rules. Independent certifiers assess designs against those standards.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators planning new PBS combinations that will be approved after the start date may need to specify trailer EBS with roll stability, ABS on hauling units and a driver indication of braking system status. Operators with approvals or applications lodged before the date may avoid upgrades, which could make the timing of an application commercially important.",
+       "carriers": "Carriers running mixed fleets may need to check that older grandfathered prime movers can supply the electrical power a first time PBS trailer needs. This could limit which units can be paired.",
+       "drivers": "Drivers may see more dash or in cab indication of braking system status on new combinations. They are likely to need to know what the indication means and what to do when it shows a fault.",
+       "customers": "Customers booking PBS capacity are unlikely to see an immediate change. Any added build or certification cost could eventually flow into rates for new equipment.",
+       "supply_chain": "Trailer builders and certifiers will need to align designs and assessments to the revised standard. The NHVR says certifier checks may affect certification costs."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "New entrants to the PBS scheme from 18 January 2027 must meet the revised braking standard, while vehicles with an earlier approval or earlier lodged application are grandfathered.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "safety",
+        "text": "The standard increases the use of advanced braking and stability technology and adds checks that the systems are powered, operational and fault free in use.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Extra checks for certifiers may affect certification costs.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power for the first vehicle's braking system.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Operators could bring forward applications to lock in grandfathering, and could face higher purchase prices for new compliant trailers.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "18 January 2027",
+         "what": "Revised DSUB standard applies to vehicles entering PBS for the first time. Approvals issued, and applications lodged, before this date are grandfathered.",
+         "ids": [
+          "news-4274930618"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "National Heavy Vehicle Regulator (NHVR)",
+        "PBS certifiers",
+        "Trailer builders"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The revised Directional Stability Under Braking standard for the PBS scheme applies from 18 January 2027 to vehicles entering the scheme for the first time.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Load proportioning valves will no longer be permitted.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Minimum ABS is required on hauling units, including rigid trucks and buses, and trailer EBS with a roll stability function is required on trailers and dollies.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Combinations must have a means to indicate that braking systems are powered, operational and fault free.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Vehicles with a PBS Vehicle Approval issued before 18 January 2027 are grandfathered, as are vehicles listed on applications lodged before that date.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "NHVR Chief Engineer Les Bruzsa said the revised standard brings braking requirements into line with advances in vehicle technology.",
+        "ids": [
+         "news-4274930618"
+        ]
+       }
+      ],
+      "open_questions": [
+       "How much will certification and compliant trailer builds cost, and who carries that cost between builder, certifier and operator?",
+       "Exactly how is a vehicle listed on an application treated if the application is amended after 18 January 2027, and what proof of lodgement will the NHVR accept?"
+      ],
+      "watch_next": [
+       "NHVR FAQs and grandfathering examples ahead of the start date.",
+       "Guidance from PBS certifiers and trailer builders on build lead times and pricing.",
+       "Any NHVR detail on how in use assurance of braking systems will be checked or enforced."
+      ],
+      "perspective": {
+       "headline": "Grandfathering makes application timing a real fleet decision",
+       "body": "This is a narrow change, but it rewards operators who plan early. If you expect to add PBS vehicles soon, talk to your certifier now about whether lodging before the start date makes sense. Check that older prime movers can supply the power a new trailer's braking system needs, because that is the catch most likely to cause trouble on the day. Do not assume cost will stay flat, since the regulator itself says certification costs may move. Treat it as a procurement and pairing issue, not a reason to rush out and upgrade a compliant fleet."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The change matters to PBS operators and starts soon, but the source is not flagged as official and the text we hold stops before the full detail. The grandfathering rules and the power supply requirement should be checked against the NHVR page and FAQs before we lead with them.",
+       "research_needed": [
+        "Confirm the grandfathering and power supply rules against the NHVR website and FAQs.",
+        "Ask a PBS certifier or trailer builder about cost and lead time effects.",
+        "Confirm what the in use assurance measures require of operators."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-17T08:14+00:00"
+     },
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/17/nhvr-reminds-industry-of-changes-to-pbs-braking-standard-in-2027",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-18-arena-opens-1-05-billion-cleaner-fuels-program-renewable",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-18",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "$1.05 billion cleaner fuels program opens applications, targeting renewable diesel production",
+     "summary": "The Australian Renewable Energy Agency (ARENA) has opened applications for its $1.05 billion Cleaner Fuels Program, with renewable diesel and sustainable aviation fuel identified as priority areas for investment.",
+     "who": "Fuel producers and diesel fleet owners",
+     "when": "Webinar 20 January 2027",
+     "story": "The program aims to accelerate the development of advanced Australian projects, helping producers reach final investment decisions and move towards commercial production of lower-carbon liquid fuels.\n\nFunding will be linked to the volume of eligible fuel produced, with successful projects potentially receiving support for up to 10 years.\n\nThe initiative is designed to reduce the financial risks associated with establishing domestic cleaner fuel production facilities and encourage private investment in Australia's emerging low-carbon fuels industry.\n\nThe program builds on a separate $250 million funding stream under the Future Made in Australia Innovation Fund, also targeting sustainable aviation fuel and renewable diesel.\n\nTwo-stage application process\n\nARENA will assess applications through a competitive two-stage process.\n\nCompanies must first submit an Expression of Interest, with only shortlisted applicants invited to progress to a full application.\n\nAn information webinar is scheduled for 20 January 2027, covering program eligibility, funding arrangements and the application process.\n\nImplications for the transport industry\n\nARENA says renewable diesel and sustainable aviation fuel can be used in many existing vehicles, aircraft and fuel infrastructure, potentially reducing emissions without requiring immediate fleet replacement or significant infrastructure changes.\n\nFor the road freight industry, renewable diesel could offer an alternative pathway to lower emissions, particularly for heavy vehicles operating long distances and in applications where battery-electric technology remains difficult to implement commercially.\n\nAustralia currently imports the majority of its liquid fuel requirements. ARENA says developing domestic cleaner fuel production could help reduce reliance on overseas supply, strengthen fuel security and generate investment and employment, particularly in regional communities.\n\nARENA CEO Darren Miller said: \"This program is about helping cleaner fuels become a commercial reality in Australia.\"\n\nThe announcement was reported by Heavy Vehicle Industry Australia.",
+     "impact": "Renewable diesel could provide an alternative emissions-reduction pathway for Australia's existing heavy vehicle fleet without requiring operators to immediately replace diesel trucks or invest in new refuelling infrastructure. However, the commercial viability of domestic production, fuel availability and pricing will ultimately determine whether it becomes a realistic option for freight operators. The program also has potential implications for Australia's long-term fuel security by encouraging domestic production of liquid fuels.",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Heavy Vehicle Industry Australia"
+     ],
+     "ids": [
+      "news-8568352920"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "ARENA has opened applications for its $1.05 billion Cleaner Fuels Program, which will pay projects for each unit of eligible low carbon liquid fuel they produce, with sustainable aviation fuel and renewable diesel as the priority.",
+      "why_it_matters": "Renewable diesel is a fuel that existing trucks and fuel infrastructure can use, so it is a decarbonisation path that does not depend on replacing fleets. The program targets local production, which could matter for fuel security in a country that imports most of its liquid fuels. Nothing here changes what operators pay at the pump yet, because projects must first reach a final investment decision.",
+      "whats_new": [
+       "The $1.05 billion Cleaner Fuels Program is now open for applications.",
+       "Funding is tied to how much eligible fuel a project produces, and support could run for up to 10 years.",
+       "The process is competitive and staged, with Expressions of Interest first and a full application only for shortlisted companies.",
+       "ARENA will run an information webinar on 20 January 2027 on eligibility and how to apply.",
+       "The program builds on a $250 million stream of the Future Made in Australia Innovation Fund for the same fuels."
+      ],
+      "already_reported": [
+       "ARENA has recently backed heavy vehicle decarbonisation through conditional funding of up to $26.1 million for a battery swap network for electric trucks, a different technology path from liquid fuels."
+      ],
+      "context": [
+       {
+        "text": "ARENA has been funding heavy vehicle decarbonisation projects, including a conditional funding approval for a battery swapping network along the Melbourne to Newcastle freight corridor.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval"
+        ]
+       },
+       {
+        "text": "The new program builds on an existing Innovation Fund stream for the same fuels and moves to a production based funding model.",
+        "basis": "sources",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "Australia imports most of its liquid fuels, which is the stated reason for backing a local industry.",
+        "basis": "sources",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "Production linked support pays only once fuel is actually made, which shifts some of the delivery risk onto the project developer rather than the funder.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Diesel fleet owners could eventually gain access to a locally made drop in fuel without changing trucks or depots. That is a possibility rather than an offer, as no projects have been selected and no supply terms exist.",
+       "carriers": "Carriers with hard to electrify work, such as long haul and regional linehaul, may see renewable diesel as a lower emissions option that suits their current fleet. Customers asking for emissions cuts could make early supply arrangements attractive.",
+       "drivers": "Drivers are unlikely to notice any change in the near term. The fuels are described as usable in many existing trucks, so no new vehicle skills or equipment should be needed.",
+       "customers": "Shippers with emissions targets could look to renewable diesel as a way to cut freight emissions without waiting for fleet turnover. Any cost premium is unknown.",
+       "supply_chain": "Local production in regional Australia could change where fuel is made and how it moves. Fuel producers, feedstock suppliers and regional communities are the first to be affected."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "Funding that follows production could help new fuel facilities get up and running and grow domestic output.",
+        "basis": "confirmed",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Because the fuels can be used in many existing trucks and fuel infrastructure, fleets could cut emissions without waiting for fleet or infrastructure changes.",
+        "basis": "confirmed",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Competition for limited renewable diesel supply between aviation and road users could shape early pricing and availability for trucking.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "A staged selection process means only shortlisted projects will progress, so the number and location of future fuel plants is not yet known.",
+        "basis": "analysis",
+        "ids": [
+         "news-8568352920"
+        ]
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$1.05 billion",
+         "what": "Total size of the Cleaner Fuels Program",
+         "ids": [
+          "news-8568352920"
+         ]
+        },
+        {
+         "value": "up to 10 years",
+         "what": "Possible length of support for a project",
+         "ids": [
+          "news-8568352920"
+         ]
+        },
+        {
+         "value": "$250 million",
+         "what": "Existing Innovation Fund stream for the same fuels that the program builds on",
+         "ids": [
+          "news-8568352920"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "20 January 2027",
+         "what": "ARENA information webinar on eligibility and how to apply",
+         "ids": [
+          "news-8568352920"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia",
+        "Regional Australia"
+       ],
+       "organisations": [
+        "Australian Renewable Energy Agency (ARENA)",
+        "Future Made in Australia Innovation Fund"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "ARENA has opened applications for the $1.05 billion Cleaner Fuels Program.",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "The priority focus is sustainable aviation fuel and renewable diesel.",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "Funding is based on how much eligible low carbon liquid fuel a project produces, and projects could receive support for up to 10 years.",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "The program is a competitive process with Expressions of Interest first, and only shortlisted companies are invited to lodge a full application.",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "ARENA will hold an information webinar on 20 January 2027.",
+        "ids": [
+         "news-8568352920"
+        ]
+       },
+       {
+        "text": "Australia imports most of its liquid fuels.",
+        "ids": [
+         "news-8568352920"
+        ]
+       }
+      ],
+      "open_questions": [
+       "When do Expressions of Interest close, and when will shortlisted projects be named?",
+       "Will any funded renewable diesel be priced or supplied to road freight fleets, and on what terms, or will aviation take priority?"
+      ],
+      "watch_next": [
+       "The ARENA webinar on 20 January 2027 and the published eligibility rules.",
+       "The Expressions of Interest closing date and the shortlist of projects.",
+       "Any announced offtake or supply deals that name road freight customers.",
+       "Fuel quality and engine warranty positions from truck makers on renewable diesel."
+      ],
+      "perspective": {
+       "headline": "Local renewable diesel is a long game, not a near term fuel plan",
+       "body": "This is a supply side program, and its first effect will be on fuel producers, not fleets. The useful point for a fleet manager is that renewable diesel suits trucks already on the road, which makes it a realistic option for work that electric trucks will struggle with. That is a different bet from the battery swap funding ARENA approved this week, and it is likely both will run in parallel. A sensible operator would not change purchasing now. They could ask their fuel supplier about future renewable diesel supply and check engine warranty positions. They should watch the shortlist for projects near their routes."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The program is real and relevant to diesel fleets, but the story rests on one outlet and has no official ARENA release to confirm the details. Road freight access to the fuel is also unclear.",
+       "research_needed": [
+        "Confirm the program terms, eligibility and Expressions of Interest dates on the official ARENA release",
+        "Check whether the program sets any expectation for supply to road transport",
+        "Confirm how the $250 million stream relates to the $1.05 billion total"
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-17T08:14+00:00"
+     },
+     "auto_photo": {
+      "url": "https://hvia.asn.au/wp-content/uploads/2023/08/DSC_5614-2-BTS23-Mack-powered-by-HVO-960x540-1.jpg",
+      "credit": "Heavy Vehicle Industry Australia",
+      "alt": "Photo from Heavy Vehicle Industry Australia's release: $1B To Kickstart Cleaner Fuels Made In Oz",
+      "caption": "",
+      "page": "https://hvia.asn.au/1b-to-kickstart-cleaner-fuels-made-in-oz/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy Vehicle Industry Australia",
+       "url": "https://hvia.asn.au/1b-to-kickstart-cleaner-fuels-made-in-oz/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-18-anz-clean-freight-council-signs-freight-decarbonisation-deal",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-18",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "ANZ Clean Freight Council and Smart Freight Centre join forces on freight decarbonisation",
+     "summary": "The ANZ Clean Freight Council and the Smart Freight Centre have signed a memorandum of understanding (MoU) aimed at accelerating freight decarbonisation across Australia and New Zealand.",
+     "who": "Carriers and shippers reporting freight emissions",
+     "when": "",
+     "story": "The agreement establishes a framework for collaboration between the organisations, with a focus on promoting lower-emissions freight operations, sharing industry knowledge and supporting the adoption of internationally recognised approaches to measuring and reducing transport emissions.\n\nThe partnership is intended to strengthen connections between regional freight operators, industry stakeholders and global decarbonisation initiatives.\n\nSmart Freight Centre is an international non-profit organisation focused on reducing greenhouse gas emissions from freight transportation. It develops industry frameworks and tools to help businesses measure, report and manage logistics-related emissions.\n\nThe ANZ Clean Freight Council works to bring together freight industry participants and support the transition towards more sustainable transport and logistics operations across Australia and New Zealand.",
+     "impact": "Freight decarbonisation is becoming an increasingly important consideration for transport operators, manufacturers and major freight customers. Greater alignment between Australian and international emissions measurement frameworks could help operators respond to customer reporting requirements, identify emissions reduction opportunities and demonstrate progress towards sustainability targets. The practical impact will depend on how the agreement translates into industry programs, resources and measurable initiatives for freight businesses.",
+     "topic": "Business",
+     "outlets": 4,
+     "verified": true,
+     "sources": [
+      "Prime Mover"
+     ],
+     "ids": [
+      "news-9000117954"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Prime Mover",
+       "url": "https://primemovermag.com.au/anz-clean-freight-council-and-smart-freight-centre-to-work-on-freight-decarbonisation/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-18-watchdog-closes-probe-into-four-major-diesel-suppliers",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-18",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "ACCC closes investigation into four major diesel suppliers following supply disruptions",
+     "summary": "The Australian Competition and Consumer Commission (ACCC) has closed its investigation into four major diesel suppliers following disruptions to fuel availability across Australia in March.",
+     "who": "Fleet owners buying diesel",
+     "when": "",
+     "story": "The investigation examined changes to diesel supply arrangements during the disruption, including the impact on independent regional wholesalers, distributors and customers.\n\nThe regulator found that suppliers changed their diesel allocation arrangements as demand increased, with regional customers and businesses without ongoing supply contracts particularly exposed.\n\nHowever, the investigation found insufficient evidence of anti-competitive conduct and has been closed. The ACCC will continue monitoring fuel pricing, supply and competition across the market.\n\nThe investigation has renewed calls for greater regional fuel security, with industry representatives advocating additional diesel storage and guaranteed priority access for essential rural freight operators.\n\nThe findings also highlight the challenges faced by independent fuel distributors and regional customers when supply becomes constrained, particularly in areas with fewer alternative sources of diesel",
+     "impact": "Diesel availability is critical to keeping Australia's freight network operating. Regional transport operators can be particularly vulnerable to supply disruptions, with limited alternative fuel sources potentially affecting deliveries, livestock movements and agricultural supply chains. The investigation's findings reinforce the importance of reliable fuel distribution and stronger regional supply resilience.",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-4776891201"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Big Rigs",
+       "url": "https://bigrigs.com.au/2026/12/17/watchdog-closes-probe-into-four-major-diesel-suppliers/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-17-acsc-handbook-gives-small-fleets-a-cyber-security-checklist",
    "first_day": "2026-12-17",
    "updated_day": "2026-12-17",
