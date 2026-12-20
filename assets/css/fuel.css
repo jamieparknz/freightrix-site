@@ -376,3 +376,66 @@ body.fl-page{padding-bottom:92px}
 @media (min-width:601px){.fl-actions{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr)}}
 .fl-bar{gap:8px}.fl-bar .fl-btn{min-height:48px;padding:0 16px;font-size:15px}
 .fl-chart-head .fl-chips button{min-width:76px;min-height:40px;justify-content:center;text-align:center}
+
+/* ---------- Diesel Price Updates board (20 Dec 2026): reads like a fuel app. One price, one city, one chart. ---------- */
+.dp{background:var(--ink);padding:0 0 26px}
+.dp-app{color:#E6EEF3;display:grid;gap:16px}
+.dp-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:rgba(255,255,255,.08);border-radius:14px;padding:4px}
+.dp-seg button{font:800 16px/1.15 var(--body);color:#C9D6E0;background:transparent;border:0;border-radius:11px;min-height:56px;padding:8px 10px;cursor:pointer}
+.dp-seg button small{display:block;font:500 13px var(--body);opacity:.85;margin-top:3px}
+.dp-seg button[aria-pressed=true]{background:var(--lime);color:var(--ink)}
+.dp-cities{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0;-webkit-overflow-scrolling:touch}
+.dp-cities::-webkit-scrollbar{display:none}
+.dp-cities button,.dp-range button{flex:0 0 auto;font:700 15px/1 var(--body);color:#fff;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.2);border-radius:99px;min-height:44px;padding:0 16px;cursor:pointer;white-space:nowrap}
+.dp-cities button[aria-pressed=true],.dp-range button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+.dp-hero{background:linear-gradient(160deg,#12264A,#0A1630);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px 18px 16px}
+.dp-where{margin:0;font:800 14px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--lime)}
+.dp-price{display:flex;align-items:flex-end;gap:12px;margin:4px 0 2px}
+.dp-price b{font:800 clamp(76px,24vw,128px)/.92 var(--cond);color:#fff;letter-spacing:-.02em}
+.dp-price span{font:600 14px/1.25 var(--body);color:#A9BCCB;padding-bottom:12px}
+.dp-when{margin:0 0 14px;font-size:15px;color:#C9D6E0}
+.dp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dp-stats div{background:rgba(255,255,255,.07);border-radius:12px;padding:10px 12px}
+.dp-stats span{display:block;font-size:13px;color:#A9BCCB;margin-bottom:3px}
+.dp-stats b{font:800 17px/1.15 var(--cond);color:#fff}
+.dp .up{color:#FF9A9C}.dp .down{color:var(--lime)}.dp .flat{color:#C9D6E0}
+.dp-chartbox{background:#fff;border-radius:18px;padding:14px 14px 10px;color:var(--ink)}
+.dp-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.dp-range{display:flex;gap:6px}
+.dp-range button{color:var(--ink);background:#F2EFE6;border-color:#F2EFE6}
+.dp-range button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dp-day{display:flex;align-items:center;gap:8px;font:700 15px var(--body);margin-left:auto}
+.dp-day input{font:600 16px var(--body);min-height:44px;border:1.5px solid var(--ink);border-radius:10px;padding:0 10px;background:#fff;color:var(--ink)}
+.dp-now{font:700 15px var(--body);min-height:44px;border:0;border-radius:10px;padding:0 14px;background:var(--lime);color:var(--ink);cursor:pointer}
+.dp-chart{position:relative;touch-action:pan-y;cursor:crosshair;border-radius:8px}
+.dp-chart:focus-visible{outline:3px solid #00788A;outline-offset:2px}
+.dp-chart svg{display:block;width:100%;height:auto}
+.dp-chart .g{stroke:#E6E1D4;stroke-width:1;vector-effect:non-scaling-stroke}
+.dp-chart .a{font:600 13px var(--body);fill:#4B5B68}
+.dp-chart .l{fill:none;stroke:#00788A;stroke-width:2.6;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.dp-chart .d{fill:#00788A}
+.dp-chart .c{stroke:#0A1630;stroke-width:1.5;stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
+.dp-chart .p{fill:#B9F23C;stroke:#0A1630;stroke-width:3;vector-effect:non-scaling-stroke}
+.dp-tip{position:absolute;top:0;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:10px;padding:6px 10px;font-size:13px;white-space:nowrap;pointer-events:none;text-align:center}
+.dp-tip b{font:800 20px var(--cond);color:var(--lime)}.dp-tip span{display:block;color:#C9D6E0}
+.dp-hint{margin:6px 0 0;font-size:13px;color:#4B5B68}
+.dp-listbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px}
+.dp-listbox h2{font:800 20px/1.1 var(--cond);color:#fff;margin:0 0 10px}
+.dp-list{display:grid;gap:4px}
+.dp-row{display:grid;grid-template-columns:minmax(96px,150px) minmax(0,1fr) 62px 76px;gap:10px;align-items:center;min-height:48px;padding:4px 10px;border:0;border-radius:10px;background:transparent;color:#fff;font:inherit;font-size:16px;text-align:left;cursor:pointer;width:100%}
+.dp-row:hover,.dp-row.on{background:rgba(255,255,255,.1)}
+.dp-row .n{font-weight:700}.dp-row em{font:800 11px var(--body);font-style:normal;letter-spacing:.06em;text-transform:uppercase;background:var(--lime);color:var(--ink);border-radius:4px;padding:2px 5px;margin-left:6px;vertical-align:middle}
+.dp-row em.hi{background:#FF9A9C}
+.dp-row .t{display:block;height:10px;border-radius:99px;background:rgba(255,255,255,.1)}.dp-row .t i{display:block;height:10px;border-radius:99px;background:#00E5F0}
+.dp-row.on .t i{background:var(--lime)}
+.dp-row b{font:800 20px var(--cond);text-align:right}.dp-row .m{font-size:13px;text-align:right}
+.dp-gap{margin:12px 0 0;font-size:15px;color:#C9D6E0}.dp-gap b{color:#fff}.dp-gap:empty{display:none}
+.dp-src{margin:0;font-size:13px;line-height:1.5;color:#A9BCCB;max-width:92ch}.dp-src a{color:#fff}
+.fl-calc-h{background:var(--paper,#F7F4EC);padding:26px 0 0}
+.fl-calc-h h2{font-size:clamp(28px,5vw,44px);line-height:1;margin:0 0 6px;color:var(--ink)}
+.fl-calc-h p{margin:0;font-size:16px;color:#33434F;max-width:64ch}
+@media (min-width:900px){
+ .dp-app{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"seg seg" "cities cities" "hero chart" "list chart" "src src";align-items:start;gap:18px}
+ .dp-seg{grid-area:seg;max-width:520px}.dp-cities{grid-area:cities;flex-wrap:wrap}.dp-hero{grid-area:hero}.dp-chartbox{grid-area:chart;align-self:stretch}.dp-listbox{grid-area:list}.dp-src{grid-area:src}
+}
+@media (max-width:520px){.dp-row{grid-template-columns:minmax(0,1fr) 58px 66px}.dp-row .t{display:none}.dp-day{margin-left:0;width:100%}.dp-day input{flex:1}.dp-stats b{font-size:15px}}
