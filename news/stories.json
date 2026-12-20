@@ -2,6 +2,238 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-21-pacific-highway-delays-after-truck-rollover-and-toxic-hazard",
+   "first_day": "2026-12-21",
+   "updated_day": "2026-12-21",
+   "versions": [
+    {
+     "day": "2026-12-21",
+     "headline": "Pacific Highway truck rollover sparks major holiday traffic chaos near Bulahdelah",
+     "summary": "Motorists face ongoing disruption on the Pacific Highway following a truck rollover involving hazardous materials near Bulahdelah, with emergency crews working through Sunday night to clear the scene and restore normal traffic conditions.",
+     "who": "Linehaul drivers and schedulers on the Pacific Highway",
+     "when": "Now",
+     "story": "Motorists travelling along the Pacific Highway are being warned to prepare for delays following a serious truck rollover near Bulahdelah, which has caused major disruption during one of the busiest holiday travel periods of the year.\n\nThe incident, which involved a truck carrying dangerous goods, prompted multiple highway closures and a complex hazardous-materials response, with specialist emergency crews working to safely manage the damaged load.\n\nThe truck was transporting highly flammable liquids, corrosive substances and lithium-ion batteries when it rolled over.\n\nTwo 1,000-litre containers were damaged, requiring NSW Fire and Rescue specialist crews to undertake an operation to remove approximately 2,000 litres of hazardous liquid.\n\nThe truck driver was transported to John Hunter Hospital and was reported to be in a stable condition.\n\nPacific Highway traffic disruption continues\n\nThe Pacific Highway was closed in both directions for a second time on Sunday as emergency services continued working at the scene.\n\nTraffic was subsequently allowed to move in both directions using a contra-flow arrangement on the southbound lanes.\n\nLight vehicles were diverted via Wootton Way, adding approximately one hour to journey times, while heavy vehicle operators were warned to expect delays of up to four hours.\n\nThe hazardous-materials clean-up was expected to continue into Sunday night, with the potential for further disruption as crews worked to make the area safe.\n\nHoliday motorists urged to plan ahead\n\nThe incident comes as thousands of motorists take to the roads for the Christmas holiday period, placing additional pressure on major transport routes connecting Sydney, Newcastle, the NSW North Coast and Queensland.\n\nThe Pacific Highway is a critical link for holidaymakers travelling between the two states, with Bulahdelah forming an important section of the coastal route.\n\nMotorists travelling through the area on Monday morning are being urged not to assume normal traffic conditions have resumed.\n\nDrivers should check the latest traffic information before departing, allow additional travel time and follow all directions from police and traffic controllers.\n\nHeavy vehicle operators should also factor in potential delays when planning their journeys.\n\nWith hazardous-materials operations having continued into Sunday night, the full extent of any remaining traffic disruption on Monday morning will depend on the progress of the clean-up and the reopening arrangements.",
+     "impact": "",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "ABC News"
+     ],
+     "ids": [
+      "news-8874939551"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "Traffic on the Pacific Highway is delayed while crews clear a toxic hazard after a truck rolled over.",
+      "why_it_matters": "The Pacific Highway is a key route for linehaul between regional centres and the capital cities. A hazard clean up after a rollover can slow or restrict traffic and disrupt delivery windows. Schedulers need to know now so they can adjust dispatch and warn receivers.",
+      "whats_new": [
+       "A truck rollover on the Pacific Highway has left a toxic hazard that crews are now clearing, with traffic delayed."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The Pacific Highway is a major freight route, and incidents involving hazardous substances usually need emergency services and specialist crews before a road reopens fully.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "A single outlet has reported the incident and the report carries no further detail.",
+        "basis": "sources",
+        "ids": [
+         "news-8874939551"
+        ]
+       }
+      ],
+      "implications": {
+       "operators": "Fleet managers could face late running on Pacific Highway runs while the clean up continues. Allowing extra time and checking live traffic before dispatch is a sensible step.",
+       "carriers": "Carriers may need to tell customers about possible late deliveries and consider rerouting where a practical alternative exists.",
+       "drivers": "Drivers on the Pacific Highway may meet delays or lane restrictions near the site and could need to adjust their rest and delivery plans.",
+       "customers": "Receivers on Pacific Highway routes could see late arrivals and may need a warning before trucks are dispatched.",
+       "supply_chain": "Delays at one point on a main corridor could flow on to depot schedules and receiving windows."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Traffic is delayed on the Pacific Highway while crews clear the hazard.",
+        "basis": "confirmed",
+        "ids": [
+         "news-8874939551"
+        ]
+       },
+       {
+        "kind": "safety",
+        "text": "A toxic hazard at the rollover site is being cleared by crews.",
+        "basis": "confirmed",
+        "ids": [
+         "news-8874939551"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Late deliveries and missed receiving windows are possible for freight using the affected section.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [],
+       "locations": [
+        "Pacific Highway"
+       ],
+       "organisations": [
+        "ABC News"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "Traffic is delayed on the Pacific Highway after a truck rollover.",
+        "ids": [
+         "news-8874939551"
+        ]
+       },
+       {
+        "text": "Crews are working to clear a toxic hazard from the rollover site.",
+        "ids": [
+         "news-8874939551"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Where on the Pacific Highway did the rollover happen, and which lanes or directions are closed or restricted?",
+       "What was the truck carrying, and when is the road expected to fully reopen?"
+      ],
+      "watch_next": [
+       "Updates from the road authority and emergency services on the reopening time",
+       "Any detour advice for heavy vehicles",
+       "Findings on the cause of the rollover and the nature of the hazard"
+      ],
+      "perspective": {
+       "headline": "Check the road before you dispatch, not after you are stuck",
+       "body": "This is a short term disruption story, and its value is in how quickly it reaches schedulers. With no location or reopening time yet, the safest approach is to treat all Pacific Highway runs as at risk until an official update appears. Warn receivers early and give drivers a clear call to ask for live advice. If the clean up drags on, a rerouting decision made early costs less than one made after a truck is already queued."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The report rests on one outlet with no official source and lacks the location, the substance involved and the expected reopening time. It matters to freight now, so it needs checking quickly.",
+       "research_needed": [
+        "Exact location and direction of the closure",
+        "Official advice from the road authority or emergency services",
+        "Identity of the hazardous substance and the expected reopening time"
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-20T08:10+00:00"
+     },
+     "photo": {
+      "path": "daily/2026-12-21/news-8874939551-dbbcc98a.jpg",
+      "credit": "Wootton Rural Fire Service",
+      "caption": "",
+      "alt": "Bulahdelah Roll Over Photo",
+      "rights": "own"
+     },
+     "source_links": [
+      {
+       "name": "ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmp2d2RjdXpKOVdrdzIyb08tb0Z3Um1nVTdQZ3lxcHJBendjOEZzOG9JbEw2bFhXNzVONVlWeGZpejJUZi1OTjM0eUFseGZwem1PSnQ3VFMybm9FOUVzc3VDX24xbENfX25oZjhELUZQOEtBMmFENDdzSHViQnhUMi1ZMVFoRmFscHhSQXFTSUxjZmYtVjJWc3hEU3RWNEN3ajVWb0l3akJRWVFBdHBDd0FrQQ?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-17-acsc-handbook-gives-small-fleets-a-cyber-security-checklist",
+   "first_day": "2026-12-17",
+   "updated_day": "2026-12-21",
+   "versions": [
+    {
+     "day": "2026-12-17",
+     "headline": "Cyber security handbook urges small transport businesses to strengthen online protection",
+     "summary": "The Australian Cyber Security Centre (ACSC) has released a cyber security handbook aimed at helping small business owners, managers and employees protect their organisations against online threats, including phishing, ransomware and business email compromise.",
+     "who": "Owner drivers and small fleet operators",
+     "when": "",
+     "story": "The handbook, reported by Heavy Vehicle Industry Australia (HVIA), provides practical guidance for businesses looking to improve their cyber security without requiring extensive technical expertise.\n\nThe ACSC, which operates within the Australian Signals Directorate, leads the Australian Government's cyber security efforts.\n\nIts recommendations include enabling multi-factor authentication across business accounts, using strong and unique passwords or passkeys, and installing security updates as soon as they become available.\n\nBusinesses are also encouraged to replace devices and software that no longer receive security updates, regularly back up business and customer information, and test that data can be successfully restored.\n\nStaff awareness is another key focus, with the centre urging businesses to train employees to recognise suspicious emails, phishing attempts and other common scams.\n\nIt also recommends independently verifying payment requests through trusted communication channels to reduce the risk of business email compromise, where criminals impersonate suppliers, executives or customers to redirect payments.\n\nThe guidance extends beyond technology, highlighting the responsibility business owners have to protect business and customer information.\n\nOther recommendations include restricting employee access to information based on their roles, selecting products designed with security in mind and regularly testing an incident response plan.\n\nThe ACSC said: \"Keeping your employees up to date on cyber security could prevent a cybercriminal accessing your business, money or data\".\n\nFor businesses that have already experienced an attack, the centre directs users to its online guidance on recovering from a cyber incident.",
+     "impact": "Transport operators increasingly rely on digital systems for freight management, customer information, invoicing, payroll, scheduling and supplier payments. A compromised email account or ransomware attack can disrupt operations, delay payments and expose sensitive commercial information. Basic measures such as multi-factor authentication, verified payment instructions and tested backups can significantly strengthen a business's protection.",
+     "topic": "Trucks and technology",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Heavy Vehicle Industry Australia"
+     ],
+     "ids": [
+      "news-4009906370"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://hvia.asn.au/wp-content/uploads/2026/12/operations-centre-2.jpg",
+      "credit": "Heavy Vehicle Industry Australia",
+      "alt": "Photo from Heavy Vehicle Industry Australia's release: Handbook Offers Cyber Security Tips",
+      "caption": "",
+      "page": "https://hvia.asn.au/handbook-provides-cyber-security-tips-for-biz/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy Vehicle Industry Australia",
+       "url": "https://hvia.asn.au/handbook-provides-cyber-security-tips-for-biz/",
+       "kind": "original"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-21",
+     "headline": "NatRoad warns trucking operators to strengthen cyber security amid rising business attacks",
+     "summary": "NatRoad has told members to tighten cyber security after attacks on Australian businesses. Fake invoices changed bank details and fake load bookings are the main risks for carriers.",
+     "who": "Fleet owners, owner drivers, dispatch and accounts staff",
+     "when": "",
+     "story": "NatRoad says cyber incidents hitting businesses across Australia are a warning for road freight too. The association says a fraudulent payment, a compromised account or an attack could stop deliveries, expose sensitive information and cost real money.\n\nOn scams, NatRoad says to watch for fake invoices, unexpected payment requests and changes to supplier banking details. Verify any change by ringing the supplier on a number you already trust. Criminals also pose as a carrier or customer to book fake pickups or redirect loads. Fake messages that look like they come from the NHVR; toll operators or fuel card providers are common.\n\nFor systems, NatRoad wants strong passwords and multi factor authentication. Keep computers, phones, fleet management systems and other software up to date. Back up financial records, customer information and operational data, and make sure you can restore it. Lost or stolen driver phones and tablets that run electronic work diary, telematics and fuel apps should be reported straight away.\n\nNatRoad splits the advice by job. Drivers should be wary of unexpected texts about tolls, deliveries, fuel cards or accounts, and should not click suspicious links. Accounts staff should take care with unusual invoices and banking changes, even when they look genuine. Dispatch teams should check unexpected changes to bookings or delivery instructions.\n\nNatRoad also says to check your cyber insurance. Look for cover for ransomware, fraudulent payments, data recovery and business interruption, and do not assume your current policy includes them. Plan how dispatch, deliveries and customer contact would run if your systems went down.\n\nIf you are hit, NatRoad says to disconnect affected devices and call your IT provider or a cyber specialist. Save screenshots of emails or chats before they disappear. Ring the bank at once if money moved. Change compromised passwords from a safe device, tell your insurer, and restore from clean backups once it is safe.\n\nReport incidents to the Australian Cyber Security Centre at cyber.gov.au or on 1300 292 371, open 24 hours a day, 7 days a week. Businesses with annual turnover of $3 million or more must report any ransomware or cyber extortion payment to the Australian Signals Directorate within 72 hours of paying.",
+     "impact": "",
+     "topic": "Trucks and technology",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "NatRoad"
+     ],
+     "ids": [
+      "news-9725728790"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://www.natroad.com.au/wp-content/uploads/2026/12/Laptop-with-security-items.jpg",
+      "credit": "NatRoad",
+      "alt": "Help protect your business from cyber security threats",
+      "caption": "",
+      "page": "https://www.natroad.com.au/help-protect-your-business-from-cyber-security-threats/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "NatRoad",
+       "url": "https://www.natroad.com.au/help-protect-your-business-from-cyber-security-threats/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link",
    "first_day": "2026-12-18",
    "updated_day": "2026-12-18",
@@ -693,53 +925,6 @@
        "name": "Big Rigs",
        "url": "https://bigrigs.com.au/2026/12/17/watchdog-closes-probe-into-four-major-diesel-suppliers/",
        "kind": "report"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-17-acsc-handbook-gives-small-fleets-a-cyber-security-checklist",
-   "first_day": "2026-12-17",
-   "updated_day": "2026-12-17",
-   "versions": [
-    {
-     "day": "2026-12-17",
-     "headline": "Cyber security handbook urges small transport businesses to strengthen online protection",
-     "summary": "The Australian Cyber Security Centre (ACSC) has released a cyber security handbook aimed at helping small business owners, managers and employees protect their organisations against online threats, including phishing, ransomware and business email compromise.",
-     "who": "Owner drivers and small fleet operators",
-     "when": "",
-     "story": "The handbook, reported by Heavy Vehicle Industry Australia (HVIA), provides practical guidance for businesses looking to improve their cyber security without requiring extensive technical expertise.\n\nThe ACSC, which operates within the Australian Signals Directorate, leads the Australian Government's cyber security efforts.\n\nIts recommendations include enabling multi-factor authentication across business accounts, using strong and unique passwords or passkeys, and installing security updates as soon as they become available.\n\nBusinesses are also encouraged to replace devices and software that no longer receive security updates, regularly back up business and customer information, and test that data can be successfully restored.\n\nStaff awareness is another key focus, with the centre urging businesses to train employees to recognise suspicious emails, phishing attempts and other common scams.\n\nIt also recommends independently verifying payment requests through trusted communication channels to reduce the risk of business email compromise, where criminals impersonate suppliers, executives or customers to redirect payments.\n\nThe guidance extends beyond technology, highlighting the responsibility business owners have to protect business and customer information.\n\nOther recommendations include restricting employee access to information based on their roles, selecting products designed with security in mind and regularly testing an incident response plan.\n\nThe ACSC said: \"Keeping your employees up to date on cyber security could prevent a cybercriminal accessing your business, money or data\".\n\nFor businesses that have already experienced an attack, the centre directs users to its online guidance on recovering from a cyber incident.",
-     "impact": "Transport operators increasingly rely on digital systems for freight management, customer information, invoicing, payroll, scheduling and supplier payments. A compromised email account or ransomware attack can disrupt operations, delay payments and expose sensitive commercial information. Basic measures such as multi-factor authentication, verified payment instructions and tested backups can significantly strengthen a business's protection.",
-     "topic": "Trucks and technology",
-     "outlets": 1,
-     "verified": true,
-     "sources": [
-      "Heavy Vehicle Industry Australia"
-     ],
-     "ids": [
-      "news-4009906370"
-     ],
-     "edited": true,
-     "sourced": true,
-     "auto_photo": {
-      "url": "https://hvia.asn.au/wp-content/uploads/2026/12/operations-centre-2.jpg",
-      "credit": "Heavy Vehicle Industry Australia",
-      "alt": "Photo from Heavy Vehicle Industry Australia's release: Handbook Offers Cyber Security Tips",
-      "caption": "",
-      "page": "https://hvia.asn.au/handbook-provides-cyber-security-tips-for-biz/",
-      "kind": "release",
-      "license": "",
-      "license_url": "",
-      "what": "",
-      "source": "",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "Heavy Vehicle Industry Australia",
-       "url": "https://hvia.asn.au/handbook-provides-cyber-security-tips-for-biz/",
-       "kind": "original"
       }
      ]
     }
