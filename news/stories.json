@@ -2,6 +2,277 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-22-non-compliance-29-8-per-cent-on-heavy-vehicle",
+   "first_day": "2026-12-22",
+   "updated_day": "2026-12-22",
+   "versions": [
+    {
+     "day": "2026-12-22",
+     "headline": "Non compliance 29.8 per cent on heavy vehicle avoidance routes",
+     "summary": "The NHVR's Operation Wayward found 29.8 per cent non compliance on avoidance routes, against 18.2 per cent on main freight routes. The national operation made 5,890 intercepts.",
+     "who": "Heavy vehicle drivers and operators nationally",
+     "when": "",
+     "story": "The National Heavy Vehicle Regulator (NHVR) ran Operation Wayward to look at heavy vehicle movements along major freight corridors and nearby alternative routes. The aim was to identify avoidance behaviour and road safety risks. Police in Queensland, New South Wales, Victoria and South Australia supported NHVR Safety and Compliance Officers. They helped identify fatigue, drug and alcohol use, work diary offences and vehicle defects.\n\nFatigue was a common offence on both route types. Loading offences were more common on avoidance routes. Main freight routes recorded more than three times the number of defects found on avoidance routes. Queensland had the highest number of offences on avoidance routes, including fatigue, registration and loading.\n\nMore than 300 vehicles, or 3.1 per cent, had no prior interaction with the NHVR. Almost 1,000, or 8.8 per cent, had been sighted through camera networks but never intercepted. Drivers stopped on avoidance routes had typically gone longer without regulatory contact.\n\nThe operation included 90 intercepts of operators identified as high risk. Non compliance was found among 15 of them. NHVR Chief Operations Officer Paul Salvati said the NHVR's intelligence led approach helped identify operators with a history of serious or repeated breaches of the Heavy Vehicle National Law.\n\nSalvati said: \"Regardless of which route a driver chooses, the same safety obligations apply, and we expect every heavy vehicle operator to meet those standards.\" He said not every driver on an alternative route is deliberately avoiding compliance.\n\nThe NHVR will use the findings to shape future compliance operations on major freight corridors and nearby avoidance routes. It runs a Heavy Vehicle Confidential Reporting Hotline on 1800 931 785. Fully Loaded also reported the results.",
+     "impact": "It says the results support extending compliance activity beyond traditional freight corridors.",
+     "topic": "Rules and regulation",
+     "outlets": 4,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-7705068751"
+     ],
+     "sourced": true,
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/21/national-operation-reveals-higher-non-compliance-on-heavy-vehicle-avoidance-routes",
+       "kind": "original"
+      },
+      {
+       "name": "Fully Loaded",
+       "url": "https://www.fullyloaded.com.au/nhvr-results-show-compliance-issues-on-alternate-routes/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-22-minus-1-keeps-food-relief-moving-with-free-transport",
+   "first_day": "2026-12-22",
+   "updated_day": "2026-12-22",
+   "versions": [
+    {
+     "day": "2026-12-22",
+     "headline": "Minus 1 keeps food relief moving with free transport for Foodbank",
+     "summary": "Australian cold-chain transport operator Minus 1 is continuing its support for Foodbank Australia, marking three years of providing free freight services to help deliver essential food and groceries to communities across the country.",
+     "who": "",
+     "when": "",
+     "story": "The partnership began in 2023 when Foodbank faced a shortage of refrigerated transport capacity, creating challenges in moving perishable food to people experiencing food insecurity.\n\nMinus 1 responded by committing a weekly allocation of transport across its 400-strong national fleet, helping Foodbank move fresh produce, dairy, meat, frozen meals and other essential supplies while maintaining temperature control.\n\nThe contribution has supported deliveries across state borders and into regional and remote communities, extending the reach of food relief services.\n\nThe partnership has also supported significant deliveries beyond regular grocery movements. In September, Minus 1 used its ambient fleet to transport 140,000 nappies from Melbourne to Adelaide for distribution to communities including Alice Springs, Katherine and Darwin.\n\nIts refrigerated fleet has also moved more than 200,000 kilograms of stonefruit from Melbourne to Foodbank warehouses in Sydney and Brisbane, helping make fresh produce available to families facing hardship.\n\nThe partnership highlights how transport operators can use their existing networks, vehicles and expertise to support communities beyond their commercial operations.",
+     "impact": "",
+     "topic": "Business",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-a87837dc"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-22-natroad-urges-motorists-to-share-the-road-with-trucks",
+   "first_day": "2026-12-22",
+   "updated_day": "2026-12-22",
+   "versions": [
+    {
+     "day": "2026-12-22",
+     "headline": "NatRoad urges motorists to share the road with trucks over summer",
+     "summary": "The National Road Transport Association (NatRoad) is urging motorists to take extra care around heavy vehicles during the Christmas and New Year holiday period, warning that December and January are among the busiest times of the year for freight movements.",
+     "who": "Motorists and heavy vehicle drivers",
+     "when": "December and January",
+     "story": "NatRoad says truck drivers continue working around the clock to deliver essential goods, including groceries, parcels, medical supplies and Christmas presents, while sharing increasingly busy roads with holiday traffic.\n\nOne of the key safety concerns raised by the association is motorists using truck-only rest bays, particularly when travelling with caravans. NatRoad says this prevents truck drivers from accessing designated areas for legally required fatigue breaks, potentially forcing them to continue driving or spend additional time and fuel searching for suitable parking.\n\nNatRoad chief executive Warren Clark said missing a mandated rest break created risks for drivers and other road users, while also affecting freight efficiency and delivery schedules.\n\nThe association has published a five-point checklist for motorists, advising them to avoid truck-only rest areas, maintain safe following distances, stay clear of truck blind spots, avoid cutting in front of heavy vehicles and allow additional room when trucks are turning, particularly at traffic lights and roundabouts.\n\nNatRoad says more than 200,000 Australians work in road freight transport, highlighting the importance of motorists understanding the challenges faced by heavy vehicle drivers during the busy holiday period.",
+     "impact": "",
+     "topic": "Safety and enforcement",
+     "outlets": 3,
+     "verified": true,
+     "sources": [
+      "NatRoad"
+     ],
+     "ids": [
+      "news-9446203077"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "NatRoad has asked motorists to share the road with trucks over the summer peak and has singled out cars and caravans parked in truck only rest bays as a major preventable hazard.",
+      "why_it_matters": "Drivers who cannot use a rest bay may miss a legally required fatigue break or burn extra fuel looking for another stop. That is a safety risk and a delivery and cost risk in the busiest freight period of the year. The message is general advice from an industry body and does not signal any rule change.",
+      "whats_new": [
+       "The rest bay complaint is new to our coverage. NatRoad says operators report cars and caravans in truck only bays as one of the biggest and most preventable summer hazards.",
+       "This is the first FREIGHTIX item on a motorist awareness campaign for the holiday peak."
+      ],
+      "already_reported": [
+       "NatRoad's recent advocacy on operator costs and margins, and the road user charge freeze, are covered in earlier stories. Neither deals with road sharing or rest areas."
+      ],
+      "context": [
+       {
+        "text": "NatRoad says December and January make up one of the busiest freight periods of the year, with drivers delivering groceries, parcels, medical supplies and Christmas gifts.",
+        "basis": "sources",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "text": "NatRoad says parking in truck only rest bays stops drivers taking legally required fatigue breaks and forces them to keep driving or search for another stop, using more fuel.",
+        "basis": "sources",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "text": "Earlier reporting covered NatRoad warning that rising costs and tight margins are squeezing road freight businesses, and the Federal Government freezing the heavy vehicle road user charge. Wasted fuel and delays matter more to operators under that cost pressure.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-11-natroad-tells-inquiry-road-freight-needs-help-to-adopt",
+         "2026-12-08-trucking-industry-welcomes-ruc-freeze-but-calls-for-fuel"
+        ]
+       },
+       {
+        "text": "In most states, heavy vehicle drivers must follow fatigue management rules that require work and rest breaks to be recorded and kept. Operators and others in the chain of responsibility can be held accountable if schedules push drivers into breaches.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Fleet managers may want to build rest stop contingency into holiday trip plans. Rest bays blocked by cars and caravans could push drivers off schedule, so dispatchers should know alternative stops on key routes.",
+       "carriers": "Carriers could see delays and extra fuel use where bays are blocked. They may want to record any such incidents so they have evidence if they raise the issue with road authorities.",
+       "drivers": "Drivers may find rest bays occupied on busy holiday routes. Planning breaks earlier and knowing the next stop along the route could reduce the risk of running short on time.",
+       "customers": "Shippers may see some holiday delivery delays if drivers cannot find a legal place to stop. Allowing realistic transit times could help.",
+       "supply_chain": "Peak season freight depends on drivers being able to take legal breaks on time. Blocked rest bays are a small but real source of delay for retail and medical deliveries."
+      },
+      "consequences": [
+       {
+        "kind": "safety",
+        "text": "NatRoad says blocked rest bays stop drivers taking legally required fatigue breaks, which it describes as a safety issue for drivers and other motorists.",
+        "basis": "confirmed",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "NatRoad says unnecessary delays waste fuel and put pressure on holiday deliveries.",
+        "basis": "confirmed",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "kind": "regulatory",
+        "text": "If a driver cannot stop at a suitable bay, the operator and driver could face compliance questions over fatigue rules. How regulators treat that situation is not addressed in the material.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "operational",
+        "text": "Dispatchers may need to build more buffer into holiday schedules on busy corridors where rest bays fill up.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "December and January",
+         "what": "The period NatRoad describes as one of the busiest freight periods of the year",
+         "ids": [
+          "news-9446203077"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia wide"
+       ],
+       "organisations": [
+        "NatRoad (National Road Transport Association)"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "NatRoad is urging motorists to take simple precautions when sharing the road with trucks ahead of the holiday season.",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "text": "NatRoad says December and January make up one of the busiest freight periods of the year.",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "text": "NatRoad says one of the biggest and most preventable hazards reported by heavy vehicle operators in summer is cars and caravans parking in truck only rest bays.",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "text": "NatRoad says this prevents drivers taking legally required fatigue breaks and forces them to keep driving or burn extra fuel looking for other stops.",
+        "ids": [
+         "news-9446203077"
+        ]
+       },
+       {
+        "text": "NatRoad chief executive Warren Clark says safety is always the priority at this time of year.",
+        "ids": [
+         "news-9446203077"
+        ]
+       }
+      ],
+      "open_questions": [
+       "How often are truck only rest bays blocked, and on which highways and routes is it worst? NatRoad gives no data or locations.",
+       "Do road authorities plan any signage, patrols or fines for non truck vehicles in truck only bays over the holiday period, and what would the penalty be?"
+      ],
+      "watch_next": [
+       "Any response from state road authorities or the NHVR on rest bay misuse over the holiday period.",
+       "Operator reports of blocked bays on major interstate routes during peak travel days.",
+       "Whether other industry bodies back NatRoad's message or add specific route concerns."
+      ],
+      "perspective": {
+       "headline": "Blocked rest bays are a scheduling risk, not just a courtesy issue",
+       "body": "This is an awareness campaign, and awareness alone rarely clears a bay. The more useful point for a fleet manager is that a legal break is only as reliable as the place to take it. Operators who plan breaks around likely busy stops, and who give drivers room to move a break without penalty, will cope better than those who run tight. It also helps to log every blocked bay with location and time. Good records give the industry something solid to take to road authorities, which a general plea does not."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The message is a seasonal advisory from an industry body with no official source and no data behind the rest bay claim. It matters to drivers now, but it needs local evidence or an authority response to carry real news value.",
+       "research_needed": [
+        "Ask NatRoad for evidence on how common blocked rest bays are and where.",
+        "Ask state road authorities and the NHVR whether enforcement or signage covers truck only bays.",
+        "Confirm the full text of the Clark quote and the checklist items from NatRoad directly."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-21T08:12+00:00"
+     },
+     "auto_photo": {
+      "url": "https://www.natroad.com.au/wp-content/uploads/2025/12/iStock_22233722_XLARGE.jpg",
+      "credit": "NatRoad",
+      "alt": "Help truckies keep Australia moving safely this Christmas",
+      "caption": "",
+      "page": "https://www.natroad.com.au/help-truckies-keep-australia-moving-safely-this-christmas/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "NatRoad",
+       "url": "https://www.natroad.com.au/help-truckies-keep-australia-moving-safely-this-christmas/",
+       "kind": "original"
+      },
+      {
+       "name": "Owner Driver",
+       "url": "https://www.ownerdriver.com.au/natroad-urges-motorist-safety-around-trucks-these-holidays/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-21-pacific-highway-delays-after-truck-rollover-and-toxic-hazard",
    "first_day": "2026-12-21",
    "updated_day": "2026-12-21",
