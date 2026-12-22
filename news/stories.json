@@ -2,6 +2,779 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-23-nhvr-shares-christmas-road-tips-with-a-nod-to",
+   "first_day": "2026-12-23",
+   "updated_day": "2026-12-23",
+   "versions": [
+    {
+     "day": "2026-12-23",
+     "headline": "NHVR shares Christmas road tips, with a nod to Santa",
+     "summary": "The NHVR is sharing road safety tips on social media up to 25 December. Acting Executive Director Steve Smith says truck drivers are working hard to deliver for the festive season.",
+     "who": "",
+     "when": "",
+     "story": "The National Heavy Vehicle Regulator (NHVR) wants all road users to take extra care over Christmas and New Year. It says heavy vehicle drivers are working through one of the busiest times of the year.\n\nSmith said: \"Just like Santa, truck drivers need their rest too, so it's also important motorists leave designated heavy vehicle rest areas available for those who need them.\"\n\nThe NHVR's tips for motorists include giving trucks room to turn at intersections and roundabouts and never cutting in front of a heavy vehicle. It also asks motorists to stay out of blind spots in front, behind and alongside trucks. It says trucks can take twice as long to stop as cars.\n\nThe NHVR also asks motorists to overtake only when there is a clear stretch of road and it is safe and legal. Smith said being patient when waiting to overtake a truck on the highway could save a life.\n\nNHVR staff will be on the roads through Christmas and New Year, working with industry to promote the advice. The tips are on the NHVR's Facebook, Instagram and LinkedIn channels.",
+     "impact": "",
+     "topic": "Rules and regulation",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-1957081911"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-23",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "Coffs Harbour Bypass opens, completing final Pacific Highway upgrade link",
+     "summary": "The $2.2 billion Coffs Harbour Bypass opened to traffic on 17 December, completing the final link in the Pacific Highway upgrade between Sydney and Brisbane and delivering a continuous dual-carriageway route along the east coast corridor.",
+     "who": "Linehaul operators and B double fleets on the Sydney to Brisbane run",
+     "when": "Open now",
+     "story": "The 14-kilometre bypass allows motorists and freight operators to avoid travelling through Coffs Harbour's CBD, removing up to 12 sets of traffic lights and saving up to 12 minutes on journeys through the regional centre.\n\nAround 20,000 vehicles are expected to use the new route each day, taking approximately 12,500 vehicles off local streets and reducing congestion through the city.\n\nJointly funded by the Australian and NSW governments, the project received $1.76 billion in federal funding and $440 million from the NSW Government.\n\nThe new route includes three tunnels, 21 bridges and three major interchanges connecting traffic to the local road network. More than 600 workers contributed to the construction.\n\nHeavy vehicle restrictions\n\nOperators should be aware of several restrictions applying to the new bypass.\n\nThe maximum permitted vehicle height is 5.3 metres, and dangerous goods vehicles are prohibited from using the tunnels.\n\nHeavy vehicles exceeding the height limit or unable to comply with the applicable restrictions must continue using the former Pacific Highway alignment, now renamed Solitary Islands Way.\n\nThe NHVR has also introduced temporary authorisation notices allowing eligible Class 1, 2 and 3 heavy vehicles operating under existing permits to access the new bypass, subject to the relevant conditions.\n\nHigh-risk oversize and overmass operators must obtain updated permits and amend their Traffic Management Plans where required.",
+     "impact": "The opening is a significant milestone for Australia's east coast freight network. Removing the remaining traffic signals through Coffs Harbour improves journey consistency, reduces stop-start driving and provides more predictable transit times for interstate operators. It also removes a longstanding congestion bottleneck during peak holiday periods. Operators should review the new heavy vehicle access arrangements before using the bypass, particularly those carrying dangerous goods or operating oversize and overmass combinations.",
+     "topic": "Roads and infrastructure",
+     "outlets": 6,
+     "verified": true,
+     "sources": [
+      "Prime Mover"
+     ],
+     "ids": [
+      "news-7503629727"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "The $2.2 billion Coffs Harbour Bypass opened to traffic on 17 December and completes the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+      "why_it_matters": "The Bypass takes through traffic around Coffs Harbour and closes the last gap in the upgraded Pacific Highway. That is relevant to linehaul and B double fleets on the Sydney to Brisbane run. The detail that matters most to operators, such as heavy vehicle access conditions and permits, is not yet in the record.",
+      "whats_new": [
+       "The Coffs Harbour Bypass opened to traffic on 17 December.",
+       "The opening is described as completing the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+       "The project is reported at $2.2 billion."
+      ],
+      "already_reported": [
+       "On 10 December we reported that the Singleton Bypass on the New England Highway is open and that existing Class 1, 2 and 3 permits for the old route can be used on it. That is a different road and a different state of play, but it shows how the NHVR has handled access on new bypasses."
+      ],
+      "context": [
+       {
+        "text": "The Singleton Bypass opened a week earlier. The NHVR published authorisation notices so operators with permits for the old alignment could use the new road without a new permit.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       },
+       {
+        "text": "The Bypass is described as the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+        "basis": "sources",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "Heavy vehicle access to roads in New South Wales is generally governed by road manager and NHVR arrangements, and operators on restricted vehicles or permit routes need to confirm that a new road is covered by their access conditions.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Fleets on the Sydney to Brisbane run may be able to route trucks around Coffs Harbour. Run sheets, routing software and driver briefings are likely to need updating. Operators should check their own timings before they promise any change to delivery windows.",
+       "carriers": "Carriers could see a change in transit times and running costs on the corridor, but no figures have been published to size it. Carriers on permit routes may need to check that their permits cover the new road.",
+       "drivers": "Drivers may need briefing on the new alignment and on any changes to where they stop and rest around Coffs Harbour. Whether this changes fatigue planning is not known.",
+       "customers": "Shippers may eventually see more reliable transit on the corridor, but no transit time saving has been published. Delivery windows should not be changed until carriers have tested the route.",
+       "supply_chain": "A finished Pacific Highway link could change how linehaul schedulers plan the Sydney to Brisbane run. The size of any effect is not yet known."
+      },
+      "consequences": [
+       {
+        "kind": "operational",
+        "text": "Run sheets, routing software and driver briefings need updating so trucks use the Bypass.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Heavy vehicle access conditions for the Bypass have not been stated. Permit holders may need a notice or an updated permit, as was the case at Singleton.",
+        "basis": "analysis",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Any time or fuel saving on the corridor could flow into linehaul scheduling and pricing over time, but no saving has been quantified.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "$2.2 billion",
+         "what": "Reported cost of the Coffs Harbour Bypass",
+         "ids": [
+          "news-7503629727"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "17 December",
+         "what": "Bypass opened to traffic",
+         "ids": [
+          "news-7503629727"
+         ]
+        }
+       ],
+       "locations": [
+        "Coffs Harbour",
+        "Pacific Highway",
+        "Sydney",
+        "Brisbane",
+        "New South Wales"
+       ],
+       "organisations": [
+        "Department of Infrastructure",
+        "NHVR"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Coffs Harbour Bypass is open to traffic as of 17 December.",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "The Bypass completes the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "The project is reported at $2.2 billion.",
+        "ids": [
+         "news-7503629727"
+        ]
+       },
+       {
+        "text": "The NHVR published authorisation notices for the Singleton Bypass so existing permits for the old route cover the new road.",
+        "ids": [
+         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Are all heavy vehicle combinations, including B doubles, allowed on the Coffs Harbour Bypass, and do operators with permits need a new notice or an updated permit?",
+       "What time saving can a linehaul truck expect compared with the old route through Coffs Harbour, and are there any speed limits or restrictions that apply to heavy vehicles on the new road?"
+      ],
+      "watch_next": [
+       "Any NHVR or road manager notice on heavy vehicle access to the Bypass.",
+       "Operator reports of actual transit times and any route restrictions after the first weeks of use.",
+       "Whether routing software and navigation providers update to the new alignment."
+      ],
+      "perspective": {
+       "headline": "Good news on the map, but check access before you reroute",
+       "body": "A finished Pacific Highway is a real change for the Sydney to Brisbane run. The open question is access, not the road itself. The Singleton notices a week earlier show that heavy vehicle coverage is handled separately from the opening. A sensible operator would confirm permit and access status first, then run a few trips and time them before touching any customer window. Treat early savings claims with caution until your own data backs them up."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The opening is real and relevant, but it rests on one source that is not official, and the heavy vehicle access conditions that operators need are not stated.",
+       "research_needed": [
+        "Confirm the opening and the $2.2 billion figure with an official source such as the Department of Infrastructure or Transport for NSW.",
+        "Check whether the NHVR or the road manager has published a notice or access conditions for heavy vehicles, including B doubles, on the Bypass.",
+        "Get an official or measured transit time comparison against the old route."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-17T08:14+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pacific_Highway_at_Chatswood%2C_New_South_Wales.jpg/1920px-Pacific_Highway_at_Chatswood%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andrew Harvey",
+      "alt": "Pacific Highway at Chatswood, New South Wales",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Pacific_Highway_at_Chatswood,_New_South_Wales.jpg",
+      "kind": "file",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "what": "Pacific Highway at Chatswood, New South Wales",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Prime Mover",
+       "url": "https://primemovermag.com.au/2-2b-coffs-harbour-bypass-opens/",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-23",
+     "headline": "Coffs Harbour Bypass dangerous goods backflip follows industry advocacy",
+     "summary": "Most dangerous goods vehicles can now use the new Coffs Harbour Bypass after Transport for NSW revised its original restrictions following advocacy from the road freight industry.",
+     "who": "Dangerous goods carriers on the Pacific",
+     "when": "",
+     "story": "Road Freight NSW (RFNSW) has welcomed the change, which allows most dangerous goods vehicles to travel through all three tunnels on the 14-kilometre bypass.\n\nThe revised arrangements represent a significant departure from the blanket prohibition communicated to operators ahead of the bypass opening on December 17.\n\nUnder the updated arrangements, only Class 1 explosives, Division 2.1 flammable gases and specified mixed-class placard loads remain prohibited from using the tunnels.\n\nVehicles carrying those restricted loads must continue using the former Pacific Highway alignment through Coffs Harbour, now known as Solitary Islands Way.\n\nRFNSW had consistently challenged the original restrictions, arguing that an evidence-based assessment should consider the comparative risks of transporting dangerous goods through tunnels and populated urban areas.\n\nThe association said the revised decision represented a more practical approach to freight safety and acknowledged the work of its Dangerous Goods Committee chairman, Leigh Smart, who had been advocating for improved access.\n\nRFNSW chief executive Simon O\u2019Hara said the outcome demonstrated the importance of industry representation and engagement with government authorities.\n\nThe arrangements are consistent with those already operating at the St Helena and Tugun tunnels in northern NSW.\n\nThe change is expected to benefit dangerous goods operators who can now use the bypass rather than navigate the previous highway route through the city, although restrictions remain for specific dangerous goods classifications.\n\nTransport for NSW has advised that existing advisory signage will be updated to reflect the revised legal arrangements.\n\nOperators should familiarise themselves with the applicable restrictions and NSW Road Rules before using the bypass.\n\nThe development follows the opening of the $2.2 billion Coffs Harbour Bypass, which provides a new route around the city and allows general traffic to avoid up to 12 sets of traffic lights.\n\nFor the road freight industry, the revised dangerous goods arrangements remove a significant operational restriction and demonstrate how industry advocacy can influence infrastructure access decisions.",
+     "impact": "",
+     "topic": "Roads and infrastructure",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Owner Driver"
+     ],
+     "ids": [
+      "news-5608415432"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "A single trade report says advocacy has led to a backflip on the dangerous goods restriction on the Coffs Harbour Bypass, but the detail of what has changed is not stated.",
+      "why_it_matters": "Dangerous goods carriers on the Pacific Highway were told on opening that their vehicles could not use the bypass tunnels. If that rule has been softened or reversed, it changes route choice, transit time and compliance for a specific group of operators. We cannot yet say what the change is, who it covers or when it starts.",
+      "whats_new": [
+       "A report says the dangerous goods restriction on the bypass has been reversed or changed after advocacy.",
+       "The change is attributed to industry advocacy, though the report gives no detail on who advocated or who made the decision."
+      ],
+      "already_reported": [
+       "The bypass opened to traffic on 17 December as the final link in the Pacific Highway upgrade between Sydney and Brisbane.",
+       "At opening, dangerous goods vehicles were prohibited from using the tunnels and had to use the former highway alignment, now Solitary Islands Way.",
+       "The maximum permitted vehicle height is 5.3 metres.",
+       "The NHVR introduced temporary authorisation notices for eligible Class 1, 2 and 3 heavy vehicles under existing permits."
+      ],
+      "context": [
+       {
+        "text": "The bypass opened on 17 December with a ban on dangerous goods vehicles in its three tunnels. Those vehicles were directed to Solitary Islands Way.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+        ]
+       },
+       {
+        "text": "Tunnel restrictions on dangerous goods in Australia are usually set by the road authority and are often tied to the tunnel's safety and emergency response design, so any change normally needs a formal decision and conditions.",
+        "basis": "background",
+        "ids": []
+       },
+       {
+        "text": "A trade outlet has reported that advocacy led to a backflip on the dangerous goods restriction.",
+        "basis": "sources",
+        "ids": [
+         "news-5608415432"
+        ]
+       }
+      ],
+      "implications": {
+       "operators": "Fleet managers running dangerous goods on the Pacific Highway may be able to use the bypass, but this is unconfirmed. Until the rule is clear, keep routing dangerous goods loads on the previous alignment unless the road authority confirms otherwise.",
+       "carriers": "Carriers could see shorter and more predictable transit times if access is widened. They may also need updated route plans, driver instructions and emergency information.",
+       "drivers": "Drivers carrying dangerous goods should not assume the tunnel ban has been lifted. Follow signage and written instructions from the road authority and their employer.",
+       "customers": "Shippers of dangerous goods may see better reliability on this corridor if access is widened, though nothing confirms this yet.",
+       "supply_chain": "Any change could affect transit planning for dangerous goods between Sydney and Brisbane, but the scope is unknown."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "A reversal of the tunnel ban would likely come with conditions such as time windows, escorts, load limits or placard class limits. The report does not say.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "operational",
+        "text": "If access is allowed, dangerous goods carriers could avoid the local alignment through Coffs Harbour and save time.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "safety",
+        "text": "Dangerous goods vehicles were barred from the tunnels at opening, which shows the restriction was a safety control. Any relaxation would need to show how tunnel risk is managed.",
+        "basis": "analysis",
+        "ids": [
+         "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+        ]
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "5.3 metres",
+         "what": "Maximum permitted vehicle height on the bypass",
+         "ids": [
+          "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+         ]
+        },
+        {
+         "value": "3",
+         "what": "Tunnels on the bypass",
+         "ids": [
+          "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "17 December",
+         "what": "Bypass opened to traffic with the dangerous goods tunnel restriction in place",
+         "ids": [
+          "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+         ]
+        }
+       ],
+       "locations": [
+        "Coffs Harbour Bypass",
+        "Pacific Highway",
+        "Solitary Islands Way",
+        "Sydney to Brisbane corridor"
+       ],
+       "organisations": [
+        "Owner Driver",
+        "NHVR",
+        "Australian Government",
+        "NSW Government"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Coffs Harbour Bypass opened on 17 December and dangerous goods vehicles were prohibited from using the tunnels.",
+        "ids": [
+         "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+        ]
+       },
+       {
+        "text": "Heavy vehicles unable to comply with the bypass restrictions must continue using Solitary Islands Way.",
+        "ids": [
+         "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link"
+        ]
+       },
+       {
+        "text": "A trade outlet reported that advocacy led to a dangerous goods backflip on the Coffs Harbour Bypass.",
+        "ids": [
+         "news-5608415432"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What exactly has changed: is the tunnel ban lifted entirely, or only for certain dangerous goods classes, quantities or times, and what conditions apply?",
+       "Who made the decision, when does it take effect, and where will operators find the official notice or updated permit conditions?"
+      ],
+      "watch_next": [
+       "An official notice from the road authority or the NHVR on dangerous goods access to the bypass.",
+       "Updated signage and permit or authorisation conditions for dangerous goods vehicles.",
+       "Any conditions on escorts, time windows or load limits for tunnel use."
+      ],
+      "perspective": {
+       "headline": "Do not reroute dangerous goods until the rule is in writing",
+       "body": "A single trade report is not a basis for sending dangerous goods loads through a tunnel. The ban was a safety control, so any change is likely to come with conditions that matter. Fleet managers should keep current routing, then ask the road authority and their dangerous goods adviser for written confirmation. If access is widened, a sensible operator would update route plans, driver briefings and emergency information before the first load goes through."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on one outlet with no official source and no detail on what changed. It matters to dangerous goods carriers on a major corridor, so it is worth confirming before publishing.",
+       "research_needed": [
+        "Official notice or statement from the road authority or NHVR on the revised dangerous goods rule",
+        "Exact scope, conditions and start date of any change",
+        "Which advocacy group or groups pushed for it and what they were told"
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-22T08:14+00:00"
+     },
+     "source_links": [
+      {
+       "name": "Owner Driver",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzVfMjQwajRNM1lZdS1aM3Q5ZUZZRE42WE5PejdCZFdoZmd1bmtoa28xcGxaSVVXaTZEOXhzQ29Jb2VaSzlqVUprMy1pb0xJeDBuZ0NpSE14MnUtRlZ2QWRGZENSN0ZoakNkZ184UnJOeFBaRWlua2U2Mm1CTno3UXZ2X2txamN2NnhqalFtVWZDbWZPZTN2bjJn?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027",
+   "first_day": "2026-12-18",
+   "updated_day": "2026-12-23",
+   "versions": [
+    {
+     "day": "2026-12-18",
+     "headline": "NHVR: new PBS braking standard starts 18 January 2027",
+     "summary": "The NHVR says a revised PBS braking standard starts on 18 January 2027 for vehicles entering the scheme for the first time. Load proportioning valves will no longer be allowed.",
+     "who": "PBS operators, certifiers and trailer builders",
+     "when": "From 18 January 2027",
+     "story": "The National Heavy Vehicle Regulator reminded industry about the revised Directional Stability Under Braking (DSUB) standard for the Performance Based Standards (PBS) scheme. It modernises braking rules for PBS vehicles and leans harder on stability technology. It also adds checks that confirm the systems have power, work and carry no faults while the vehicle is in use.\n\nHauling units, including rigid trucks and buses, need at least ABS. Trailers and dollies need trailer EBS with a roll stability function.\n\nCombinations must also have a way to show the driver that the braking systems are powered and working.\n\nVehicles with a PBS Vehicle Approval (VA) issued before 18 January 2027 are grandfathered indefinitely and generally do not have to upgrade. Vehicles listed on VA applications lodged before that date are treated the same way, even if the VA is issued later.\n\nOne catch. A grandfathered vehicle that tows a first time PBS vehicle must supply electrical power so the first vehicle's braking system can operate.\n\nTo check a vehicle's PBS status, email pbs@nhvr.gov.au with \"PBS approval status enquiry\" in the subject line, or ask your preferred PBS Certifier.\n\nNHVR Chief Engineer Les Bruzsa said: \"The revised DSUB standard builds on that success by bringing braking requirements into line with advances in vehicle technology and supporting the continued improvement of safety across the PBS fleet.\"\n\nThe NHVR says the extra checks for certifiers may affect certification costs and that it worked with certifiers to keep that to a minimum. Big Rigs reported that the regulator dropped contentious checks ahead of the new rules.\n\nFAQs and grandfathering examples are on the NHVR website, or email PBSReview@nhvr.gov.au.",
+     "impact": "",
+     "topic": "Rules and regulation",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-4274930618"
+     ],
+     "sourced": true,
+     "analysis": {
+      "development": "The NHVR has confirmed a revised Directional Stability Under Braking standard for the PBS scheme that applies to vehicles entering the scheme for the first time from 18 January 2027, banning load proportioning valves and requiring stability technology and in use checks.",
+      "why_it_matters": "The change sets a higher braking and stability baseline for new PBS vehicles and adds assurance that the systems are powered and fault free in service. Trailer builders, certifiers and operators ordering new PBS combinations need to specify equipment to the new standard. Vehicles approved or applied for before the start date are grandfathered, so the main pressure falls on new builds and on mixed fleets.",
+      "whats_new": [
+       "The start date is stated as 18 January 2027, with the NHVR reminding industry ahead of it.",
+       "Load proportioning valves will no longer be permitted on vehicles entering PBS for the first time.",
+       "Hauling units, including rigid trucks and buses, need at least ABS, and trailers and dollies need trailer EBS with a roll stability function.",
+       "Combinations must have a means to show the driver that braking systems are powered, operational and fault free.",
+       "Grandfathering applies to vehicles with a PBS Vehicle Approval issued before 18 January 2027 and to vehicles listed on applications lodged before that date.",
+       "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power so the new vehicle's braking system can operate.",
+       "The NHVR says the extra certifier checks may affect certification costs."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "Our earlier stories this month covered the federal decision to freeze the heavy vehicle road user charge and the industry's focus on cost pressure. That is the cost backdrop against which any added vehicle specification or certification expense will be judged.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
+        ]
+       },
+       {
+        "text": "The NHVR Chief Engineer describes the PBS scheme as having supported safer and more productive heavy vehicles, and presents the revised standard as building on that record.",
+        "basis": "sources",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "The PBS scheme lets vehicles access the network based on how they perform against set safety and infrastructure measures, rather than fixed prescriptive dimension rules. Independent certifiers assess designs against those standards.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators planning new PBS combinations that will be approved after the start date may need to specify trailer EBS with roll stability, ABS on hauling units and a driver indication of braking system status. Operators with approvals or applications lodged before the date may avoid upgrades, which could make the timing of an application commercially important.",
+       "carriers": "Carriers running mixed fleets may need to check that older grandfathered prime movers can supply the electrical power a first time PBS trailer needs. This could limit which units can be paired.",
+       "drivers": "Drivers may see more dash or in cab indication of braking system status on new combinations. They are likely to need to know what the indication means and what to do when it shows a fault.",
+       "customers": "Customers booking PBS capacity are unlikely to see an immediate change. Any added build or certification cost could eventually flow into rates for new equipment.",
+       "supply_chain": "Trailer builders and certifiers will need to align designs and assessments to the revised standard. The NHVR says certifier checks may affect certification costs."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "New entrants to the PBS scheme from 18 January 2027 must meet the revised braking standard, while vehicles with an earlier approval or earlier lodged application are grandfathered.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "safety",
+        "text": "The standard increases the use of advanced braking and stability technology and adds checks that the systems are powered, operational and fault free in use.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Extra checks for certifiers may affect certification costs.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power for the first vehicle's braking system.",
+        "basis": "confirmed",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Operators could bring forward applications to lock in grandfathering, and could face higher purchase prices for new compliant trailers.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "18 January 2027",
+         "what": "Revised DSUB standard applies to vehicles entering PBS for the first time. Approvals issued, and applications lodged, before this date are grandfathered.",
+         "ids": [
+          "news-4274930618"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "National Heavy Vehicle Regulator (NHVR)",
+        "PBS certifiers",
+        "Trailer builders"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The revised Directional Stability Under Braking standard for the PBS scheme applies from 18 January 2027 to vehicles entering the scheme for the first time.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Load proportioning valves will no longer be permitted.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Minimum ABS is required on hauling units, including rigid trucks and buses, and trailer EBS with a roll stability function is required on trailers and dollies.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Combinations must have a means to indicate that braking systems are powered, operational and fault free.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "Vehicles with a PBS Vehicle Approval issued before 18 January 2027 are grandfathered, as are vehicles listed on applications lodged before that date.",
+        "ids": [
+         "news-4274930618"
+        ]
+       },
+       {
+        "text": "NHVR Chief Engineer Les Bruzsa said the revised standard brings braking requirements into line with advances in vehicle technology.",
+        "ids": [
+         "news-4274930618"
+        ]
+       }
+      ],
+      "open_questions": [
+       "How much will certification and compliant trailer builds cost, and who carries that cost between builder, certifier and operator?",
+       "Exactly how is a vehicle listed on an application treated if the application is amended after 18 January 2027, and what proof of lodgement will the NHVR accept?"
+      ],
+      "watch_next": [
+       "NHVR FAQs and grandfathering examples ahead of the start date.",
+       "Guidance from PBS certifiers and trailer builders on build lead times and pricing.",
+       "Any NHVR detail on how in use assurance of braking systems will be checked or enforced."
+      ],
+      "perspective": {
+       "headline": "Grandfathering makes application timing a real fleet decision",
+       "body": "This is a narrow change, but it rewards operators who plan early. If you expect to add PBS vehicles soon, talk to your certifier now about whether lodging before the start date makes sense. Check that older prime movers can supply the power a new trailer's braking system needs, because that is the catch most likely to cause trouble on the day. Do not assume cost will stay flat, since the regulator itself says certification costs may move. Treat it as a procurement and pairing issue, not a reason to rush out and upgrade a compliant fleet."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The change matters to PBS operators and starts soon, but the source is not flagged as official and the text we hold stops before the full detail. The grandfathering rules and the power supply requirement should be checked against the NHVR page and FAQs before we lead with them.",
+       "research_needed": [
+        "Confirm the grandfathering and power supply rules against the NHVR website and FAQs.",
+        "Ask a PBS certifier or trailer builder about cost and lead time effects.",
+        "Confirm what the in use assurance measures require of operators."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-17T08:14+00:00"
+     },
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/17/nhvr-reminds-industry-of-changes-to-pbs-braking-standard-in-2027",
+       "kind": "original"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-23",
+     "headline": "NHVR revises PBS braking standard for new vehicles from 18 January 2027",
+     "summary": "The National Heavy Vehicle Regulator (NHVR) has introduced a revised Directional Stability Under Braking (DSUB) standard for vehicles entering the Performance Based Standards (PBS) scheme for the first time from January 18, 2027.",
+     "who": "PBS vehicle operators, certifiers and trailer builders",
+     "when": "From 18 January 2027",
+     "story": "The updated requirements modernise braking standards and introduce additional checks to ensure braking systems are powered, operational and free from faults while vehicles are in service.\n\nFour key changes will apply to new PBS vehicles. Load Proportioning Valves will no longer be permitted, while hauling units, including rigid trucks and buses, must be fitted with minimum anti-lock braking systems (ABS).\n\nTrailers and dollies will be required to have electronic braking systems (EBS) incorporating a roll stability function. PBS combinations must also have a means of confirming that their braking systems are powered, operational and free from faults.\n\nExisting PBS vehicles will generally be protected from the new requirements. Vehicles holding a PBS Vehicle Approval issued before January 18, 2027, will be grandfathered indefinitely and will not generally need to be upgraded.\n\nThe same protection applies to vehicles listed on PBS approval applications lodged before that date, even if the approval itself is issued after January 18.\n\nHowever, one important condition applies when grandfathered vehicles are combined with newly approved PBS vehicles. The grandfathered vehicle must supply electrical power to ensure the towed vehicle\u2019s braking system can operate.\n\nNHVR chief engineer Les Bruzsa said the revised standard builds on the existing PBS framework by bringing braking requirements into line with advances in vehicle technology and supporting continued safety improvements across the fleet.\n\nThe changes are also intended to reduce rollover risks by strengthening braking and stability requirements for new PBS combinations.\n\nPBS certifiers will face additional assessment requirements under the revised standard, which may affect certification costs. The NHVR says it has worked with certifiers to minimise the impact.\n\nOperators can check whether a vehicle is covered by the grandfathering arrangements by emailing pbs@nhvr.gov.au with the subject line \u2018PBS approval status enquiry\u2019, or by contacting a PBS certifier.\n\nFurther information, including frequently asked questions and grandfathering examples, is available through the NHVR. Questions about the revised standard can be directed to PBSReview@nhvr.gov.au.\n\nSource: National Heavy Vehicle Regulator, as reported by Truck & Bus News.",
+     "impact": "",
+     "topic": "Rules and regulation",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Truck & Bus News"
+     ],
+     "ids": [
+      "news-6933634469"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "The NHVR has confirmed a revised Directional Stability Under Braking standard for Performance Based Standards vehicles that applies from 18 January 2027 to vehicles entering the scheme for the first time.",
+      "why_it_matters": "The standard bans load proportioning valves on new PBS vehicles and requires ABS on hauling units and trailer EBS with roll stability on trailers and dollies. Builders, certifiers and operators planning new PBS combinations will need to design to it from the start date. Existing approved vehicles are largely protected, but they carry one towing condition.",
+      "whats_new": [
+       "Nothing material. The core rules, start date, grandfathering terms and towing condition were all published on 18 December.",
+       "The only addition is that the NHVR chief engineer said the standard is intended to reduce rollover risk, which the earlier story did not include."
+      ],
+      "already_reported": [
+       "The revised standard starts on 18 January 2027 for vehicles entering PBS for the first time.",
+       "Load proportioning valves are no longer allowed, hauling units need at least ABS, and trailers and dollies need trailer EBS with roll stability.",
+       "Vehicles with a PBS approval issued before the start date, or listed on an application lodged before it, are grandfathered indefinitely.",
+       "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power for the braking system.",
+       "Certifiers face extra checks that may affect certification costs.",
+       "How to check PBS status and where to send questions."
+      ],
+      "context": [
+       {
+        "text": "The NHVR says the revised standard modernises PBS braking requirements and adds assurance that braking systems are powered, operational and fault free in service.",
+        "basis": "sources",
+        "ids": [
+         "news-6933634469"
+        ]
+       },
+       {
+        "text": "Our earlier story on 18 December covered the same standard, including the grandfathering rules and the certifier cost warning.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027"
+        ]
+       },
+       {
+        "text": "The PBS scheme lets operators use vehicles designed and assessed against performance measures rather than fixed prescriptive dimension and mass rules, and certifiers assess designs before approval.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators with existing PBS approvals are generally not required to upgrade. Those with a towing unit that may pull a first time PBS vehicle may need to confirm it can supply the electrical power the towed braking system needs. This is analysis.",
+       "carriers": "Carriers planning new PBS combinations after the start date could face different specifications and cost, particularly for trailers and dollies that need EBS with roll stability. This is analysis.",
+       "drivers": "Drivers may see more in cab indication that braking systems are powered and working on new combinations. The NHVR says the intent is to reduce rollover risk.",
+       "customers": "Customers who contract new PBS capacity may see build costs and lead times reflected in rates, though no source states this. This is analysis.",
+       "supply_chain": "Trailer builders and certifiers are directly affected, with certifiers facing additional checks that the NHVR says may affect certification costs."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "Load proportioning valves are no longer permitted, minimum ABS is required on hauling units and trailer EBS with roll stability is required on trailers and dollies for vehicles entering PBS for the first time.",
+        "basis": "confirmed",
+        "ids": [
+         "news-6933634469"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "Certifier checks are additional and may affect certification costs, according to the NHVR.",
+        "basis": "confirmed",
+        "ids": [
+         "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "Mixed fleets could face compatibility checks where grandfathered prime movers tow new vehicles, because of the power supply condition.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "safety",
+        "text": "The NHVR says the standard is intended to reduce rollover risk.",
+        "basis": "confirmed",
+        "ids": [
+         "news-6933634469"
+        ]
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [
+        {
+         "date": "18 January 2027",
+         "what": "Revised DSUB standard applies to vehicles entering PBS for the first time. Approvals issued before this date, or listed on applications lodged before it, are grandfathered.",
+         "ids": [
+          "news-6933634469",
+          "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "National Heavy Vehicle Regulator (NHVR)",
+        "PBS certifiers",
+        "Trailer builders"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The NHVR has introduced a revised Directional Stability Under Braking standard for PBS vehicles that applies from 18 January 2027 to vehicles entering the scheme for the first time.",
+        "ids": [
+         "news-6933634469"
+        ]
+       },
+       {
+        "text": "Load proportioning valves are no longer permitted, hauling units need minimum ABS, and trailers and dollies need trailer EBS with a roll stability function.",
+        "ids": [
+         "news-6933634469"
+        ]
+       },
+       {
+        "text": "Vehicles with a PBS Vehicle Approval issued before 18 January 2027 are grandfathered indefinitely and are generally not required to upgrade.",
+        "ids": [
+         "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027"
+        ]
+       },
+       {
+        "text": "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power so the towed vehicle's braking system can operate.",
+        "ids": [
+         "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What does the extra certifier work cost, and will it be passed on to operators and trailer builders as higher approval fees?",
+       "Which existing prime movers and dollies can supply the electrical power a first time PBS trailer needs, and will retrofits be needed to tow them?"
+      ],
+      "watch_next": [
+       "NHVR FAQs and grandfathering examples ahead of 18 January 2027.",
+       "Any change to certification fees or certifier practice once the standard starts.",
+       "Trailer builder announcements on EBS and roll stability specifications for new PBS builds."
+      ],
+      "perspective": {
+       "headline": "Grandfathering protects your fleet, but check what you tow with",
+       "body": "The grandfathering is generous, so most existing PBS operators have little to do. The catch is the towing condition. A fleet that mixes older prime movers with new PBS trailers could find the power supply requirement is the real constraint. A sensible operator would confirm approval status now, and check electrical supply on towing units before ordering new equipment. Anyone with an application in progress should check it was lodged before the start date. This is our analysis, not a confirmed outcome."
+      },
+      "recommendation": {
+       "verdict": "reject",
+       "reason": "The story repeats what we published on 18 December and adds only a minor comment on rollover risk, and it rests on a single non official outlet. A short update is only worth running if the NHVR publishes new guidance or the start date brings changes.",
+       "research_needed": [
+        "Check the NHVR website for the official notice and the FAQs.",
+        "Confirm the electrical power requirement with the NHVR or a PBS certifier."
+       ],
+       "model_verdict": "reject"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": false
+      },
+      "at": "2026-12-22T08:13+00:00"
+     },
+     "source_links": [
+      {
+       "name": "Truck & Bus News",
+       "url": "https://www.truckandbus.net.au/give-me-a-brake-new-pbs-braking-standard-to-make-trucks-safer-and-more-stable/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-22-non-compliance-29-8-per-cent-on-heavy-vehicle",
    "first_day": "2026-12-22",
    "updated_day": "2026-12-22",
@@ -498,400 +1271,6 @@
       {
        "name": "NatRoad",
        "url": "https://www.natroad.com.au/help-protect-your-business-from-cyber-security-threats/",
-       "kind": "original"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-18-coffs-harbour-bypass-opens-finishing-the-pacific-highway-link",
-   "first_day": "2026-12-18",
-   "updated_day": "2026-12-18",
-   "versions": [
-    {
-     "day": "2026-12-18",
-     "headline": "Coffs Harbour Bypass opens, completing final Pacific Highway upgrade link",
-     "summary": "The $2.2 billion Coffs Harbour Bypass opened to traffic on 17 December, completing the final link in the Pacific Highway upgrade between Sydney and Brisbane and delivering a continuous dual-carriageway route along the east coast corridor.",
-     "who": "Linehaul operators and B double fleets on the Sydney to Brisbane run",
-     "when": "Open now",
-     "story": "The 14-kilometre bypass allows motorists and freight operators to avoid travelling through Coffs Harbour's CBD, removing up to 12 sets of traffic lights and saving up to 12 minutes on journeys through the regional centre.\n\nAround 20,000 vehicles are expected to use the new route each day, taking approximately 12,500 vehicles off local streets and reducing congestion through the city.\n\nJointly funded by the Australian and NSW governments, the project received $1.76 billion in federal funding and $440 million from the NSW Government.\n\nThe new route includes three tunnels, 21 bridges and three major interchanges connecting traffic to the local road network. More than 600 workers contributed to the construction.\n\nHeavy vehicle restrictions\n\nOperators should be aware of several restrictions applying to the new bypass.\n\nThe maximum permitted vehicle height is 5.3 metres, and dangerous goods vehicles are prohibited from using the tunnels.\n\nHeavy vehicles exceeding the height limit or unable to comply with the applicable restrictions must continue using the former Pacific Highway alignment, now renamed Solitary Islands Way.\n\nThe NHVR has also introduced temporary authorisation notices allowing eligible Class 1, 2 and 3 heavy vehicles operating under existing permits to access the new bypass, subject to the relevant conditions.\n\nHigh-risk oversize and overmass operators must obtain updated permits and amend their Traffic Management Plans where required.",
-     "impact": "The opening is a significant milestone for Australia's east coast freight network. Removing the remaining traffic signals through Coffs Harbour improves journey consistency, reduces stop-start driving and provides more predictable transit times for interstate operators. It also removes a longstanding congestion bottleneck during peak holiday periods. Operators should review the new heavy vehicle access arrangements before using the bypass, particularly those carrying dangerous goods or operating oversize and overmass combinations.",
-     "topic": "Roads and infrastructure",
-     "outlets": 6,
-     "verified": true,
-     "sources": [
-      "Prime Mover"
-     ],
-     "ids": [
-      "news-7503629727"
-     ],
-     "edited": true,
-     "analysis": {
-      "development": "The $2.2 billion Coffs Harbour Bypass opened to traffic on 17 December and completes the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
-      "why_it_matters": "The Bypass takes through traffic around Coffs Harbour and closes the last gap in the upgraded Pacific Highway. That is relevant to linehaul and B double fleets on the Sydney to Brisbane run. The detail that matters most to operators, such as heavy vehicle access conditions and permits, is not yet in the record.",
-      "whats_new": [
-       "The Coffs Harbour Bypass opened to traffic on 17 December.",
-       "The opening is described as completing the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
-       "The project is reported at $2.2 billion."
-      ],
-      "already_reported": [
-       "On 10 December we reported that the Singleton Bypass on the New England Highway is open and that existing Class 1, 2 and 3 permits for the old route can be used on it. That is a different road and a different state of play, but it shows how the NHVR has handled access on new bypasses."
-      ],
-      "context": [
-       {
-        "text": "The Singleton Bypass opened a week earlier. The NHVR published authorisation notices so operators with permits for the old alignment could use the new road without a new permit.",
-        "basis": "previous_reporting",
-        "ids": [
-         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
-        ]
-       },
-       {
-        "text": "The Bypass is described as the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
-        "basis": "sources",
-        "ids": [
-         "news-7503629727"
-        ]
-       },
-       {
-        "text": "Heavy vehicle access to roads in New South Wales is generally governed by road manager and NHVR arrangements, and operators on restricted vehicles or permit routes need to confirm that a new road is covered by their access conditions.",
-        "basis": "background",
-        "ids": []
-       }
-      ],
-      "implications": {
-       "operators": "Fleets on the Sydney to Brisbane run may be able to route trucks around Coffs Harbour. Run sheets, routing software and driver briefings are likely to need updating. Operators should check their own timings before they promise any change to delivery windows.",
-       "carriers": "Carriers could see a change in transit times and running costs on the corridor, but no figures have been published to size it. Carriers on permit routes may need to check that their permits cover the new road.",
-       "drivers": "Drivers may need briefing on the new alignment and on any changes to where they stop and rest around Coffs Harbour. Whether this changes fatigue planning is not known.",
-       "customers": "Shippers may eventually see more reliable transit on the corridor, but no transit time saving has been published. Delivery windows should not be changed until carriers have tested the route.",
-       "supply_chain": "A finished Pacific Highway link could change how linehaul schedulers plan the Sydney to Brisbane run. The size of any effect is not yet known."
-      },
-      "consequences": [
-       {
-        "kind": "operational",
-        "text": "Run sheets, routing software and driver briefings need updating so trucks use the Bypass.",
-        "basis": "analysis",
-        "ids": []
-       },
-       {
-        "kind": "regulatory",
-        "text": "Heavy vehicle access conditions for the Bypass have not been stated. Permit holders may need a notice or an updated permit, as was the case at Singleton.",
-        "basis": "analysis",
-        "ids": [
-         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "Any time or fuel saving on the corridor could flow into linehaul scheduling and pricing over time, but no saving has been quantified.",
-        "basis": "analysis",
-        "ids": []
-       }
-      ],
-      "key_details": {
-       "figures": [
-        {
-         "value": "$2.2 billion",
-         "what": "Reported cost of the Coffs Harbour Bypass",
-         "ids": [
-          "news-7503629727"
-         ]
-        }
-       ],
-       "deadlines": [
-        {
-         "date": "17 December",
-         "what": "Bypass opened to traffic",
-         "ids": [
-          "news-7503629727"
-         ]
-        }
-       ],
-       "locations": [
-        "Coffs Harbour",
-        "Pacific Highway",
-        "Sydney",
-        "Brisbane",
-        "New South Wales"
-       ],
-       "organisations": [
-        "Department of Infrastructure",
-        "NHVR"
-       ]
-      },
-      "confirmed_facts": [
-       {
-        "text": "The Coffs Harbour Bypass is open to traffic as of 17 December.",
-        "ids": [
-         "news-7503629727"
-        ]
-       },
-       {
-        "text": "The Bypass completes the final link of the Pacific Highway upgrade between Sydney and Brisbane.",
-        "ids": [
-         "news-7503629727"
-        ]
-       },
-       {
-        "text": "The project is reported at $2.2 billion.",
-        "ids": [
-         "news-7503629727"
-        ]
-       },
-       {
-        "text": "The NHVR published authorisation notices for the Singleton Bypass so existing permits for the old route cover the new road.",
-        "ids": [
-         "2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england"
-        ]
-       }
-      ],
-      "open_questions": [
-       "Are all heavy vehicle combinations, including B doubles, allowed on the Coffs Harbour Bypass, and do operators with permits need a new notice or an updated permit?",
-       "What time saving can a linehaul truck expect compared with the old route through Coffs Harbour, and are there any speed limits or restrictions that apply to heavy vehicles on the new road?"
-      ],
-      "watch_next": [
-       "Any NHVR or road manager notice on heavy vehicle access to the Bypass.",
-       "Operator reports of actual transit times and any route restrictions after the first weeks of use.",
-       "Whether routing software and navigation providers update to the new alignment."
-      ],
-      "perspective": {
-       "headline": "Good news on the map, but check access before you reroute",
-       "body": "A finished Pacific Highway is a real change for the Sydney to Brisbane run. The open question is access, not the road itself. The Singleton notices a week earlier show that heavy vehicle coverage is handled separately from the opening. A sensible operator would confirm permit and access status first, then run a few trips and time them before touching any customer window. Treat early savings claims with caution until your own data backs them up."
-      },
-      "recommendation": {
-       "verdict": "research",
-       "reason": "The opening is real and relevant, but it rests on one source that is not official, and the heavy vehicle access conditions that operators need are not stated.",
-       "research_needed": [
-        "Confirm the opening and the $2.2 billion figure with an official source such as the Department of Infrastructure or Transport for NSW.",
-        "Check whether the NHVR or the road manager has published a notice or access conditions for heavy vehicles, including B doubles, on the Bypass.",
-        "Get an official or measured transit time comparison against the old route."
-       ],
-       "model_verdict": "research"
-      },
-      "checked": {
-       "removed": 0,
-       "copied": true
-      },
-      "at": "2026-12-17T08:14+00:00"
-     },
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pacific_Highway_at_Chatswood%2C_New_South_Wales.jpg/1920px-Pacific_Highway_at_Chatswood%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Andrew Harvey",
-      "alt": "Pacific Highway at Chatswood, New South Wales",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Pacific_Highway_at_Chatswood,_New_South_Wales.jpg",
-      "kind": "file",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "what": "Pacific Highway at Chatswood, New South Wales",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "Prime Mover",
-       "url": "https://primemovermag.com.au/2-2b-coffs-harbour-bypass-opens/",
-       "kind": "report"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-18-nhvr-new-pbs-braking-standard-starts-18-january-2027",
-   "first_day": "2026-12-18",
-   "updated_day": "2026-12-18",
-   "versions": [
-    {
-     "day": "2026-12-18",
-     "headline": "NHVR: new PBS braking standard starts 18 January 2027",
-     "summary": "The NHVR says a revised PBS braking standard starts on 18 January 2027 for vehicles entering the scheme for the first time. Load proportioning valves will no longer be allowed.",
-     "who": "PBS operators, certifiers and trailer builders",
-     "when": "From 18 January 2027",
-     "story": "The National Heavy Vehicle Regulator reminded industry about the revised Directional Stability Under Braking (DSUB) standard for the Performance Based Standards (PBS) scheme. It modernises braking rules for PBS vehicles and leans harder on stability technology. It also adds checks that confirm the systems have power, work and carry no faults while the vehicle is in use.\n\nHauling units, including rigid trucks and buses, need at least ABS. Trailers and dollies need trailer EBS with a roll stability function.\n\nCombinations must also have a way to show the driver that the braking systems are powered and working.\n\nVehicles with a PBS Vehicle Approval (VA) issued before 18 January 2027 are grandfathered indefinitely and generally do not have to upgrade. Vehicles listed on VA applications lodged before that date are treated the same way, even if the VA is issued later.\n\nOne catch. A grandfathered vehicle that tows a first time PBS vehicle must supply electrical power so the first vehicle's braking system can operate.\n\nTo check a vehicle's PBS status, email pbs@nhvr.gov.au with \"PBS approval status enquiry\" in the subject line, or ask your preferred PBS Certifier.\n\nNHVR Chief Engineer Les Bruzsa said: \"The revised DSUB standard builds on that success by bringing braking requirements into line with advances in vehicle technology and supporting the continued improvement of safety across the PBS fleet.\"\n\nThe NHVR says the extra checks for certifiers may affect certification costs and that it worked with certifiers to keep that to a minimum. Big Rigs reported that the regulator dropped contentious checks ahead of the new rules.\n\nFAQs and grandfathering examples are on the NHVR website, or email PBSReview@nhvr.gov.au.",
-     "impact": "",
-     "topic": "Rules and regulation",
-     "outlets": 2,
-     "verified": true,
-     "sources": [
-      "Heavy vehicle regulator (NHVR)"
-     ],
-     "ids": [
-      "news-4274930618"
-     ],
-     "sourced": true,
-     "analysis": {
-      "development": "The NHVR has confirmed a revised Directional Stability Under Braking standard for the PBS scheme that applies to vehicles entering the scheme for the first time from 18 January 2027, banning load proportioning valves and requiring stability technology and in use checks.",
-      "why_it_matters": "The change sets a higher braking and stability baseline for new PBS vehicles and adds assurance that the systems are powered and fault free in service. Trailer builders, certifiers and operators ordering new PBS combinations need to specify equipment to the new standard. Vehicles approved or applied for before the start date are grandfathered, so the main pressure falls on new builds and on mixed fleets.",
-      "whats_new": [
-       "The start date is stated as 18 January 2027, with the NHVR reminding industry ahead of it.",
-       "Load proportioning valves will no longer be permitted on vehicles entering PBS for the first time.",
-       "Hauling units, including rigid trucks and buses, need at least ABS, and trailers and dollies need trailer EBS with a roll stability function.",
-       "Combinations must have a means to show the driver that braking systems are powered, operational and fault free.",
-       "Grandfathering applies to vehicles with a PBS Vehicle Approval issued before 18 January 2027 and to vehicles listed on applications lodged before that date.",
-       "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power so the new vehicle's braking system can operate.",
-       "The NHVR says the extra certifier checks may affect certification costs."
-      ],
-      "already_reported": [],
-      "context": [
-       {
-        "text": "Our earlier stories this month covered the federal decision to freeze the heavy vehicle road user charge and the industry's focus on cost pressure. That is the cost backdrop against which any added vehicle specification or certification expense will be judged.",
-        "basis": "previous_reporting",
-        "ids": [
-         "2026-12-07-truck-road-user-charge-frozen-saving-industry-90-million"
-        ]
-       },
-       {
-        "text": "The NHVR Chief Engineer describes the PBS scheme as having supported safer and more productive heavy vehicles, and presents the revised standard as building on that record.",
-        "basis": "sources",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "text": "The PBS scheme lets vehicles access the network based on how they perform against set safety and infrastructure measures, rather than fixed prescriptive dimension rules. Independent certifiers assess designs against those standards.",
-        "basis": "background",
-        "ids": []
-       }
-      ],
-      "implications": {
-       "operators": "Operators planning new PBS combinations that will be approved after the start date may need to specify trailer EBS with roll stability, ABS on hauling units and a driver indication of braking system status. Operators with approvals or applications lodged before the date may avoid upgrades, which could make the timing of an application commercially important.",
-       "carriers": "Carriers running mixed fleets may need to check that older grandfathered prime movers can supply the electrical power a first time PBS trailer needs. This could limit which units can be paired.",
-       "drivers": "Drivers may see more dash or in cab indication of braking system status on new combinations. They are likely to need to know what the indication means and what to do when it shows a fault.",
-       "customers": "Customers booking PBS capacity are unlikely to see an immediate change. Any added build or certification cost could eventually flow into rates for new equipment.",
-       "supply_chain": "Trailer builders and certifiers will need to align designs and assessments to the revised standard. The NHVR says certifier checks may affect certification costs."
-      },
-      "consequences": [
-       {
-        "kind": "regulatory",
-        "text": "New entrants to the PBS scheme from 18 January 2027 must meet the revised braking standard, while vehicles with an earlier approval or earlier lodged application are grandfathered.",
-        "basis": "confirmed",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "kind": "safety",
-        "text": "The standard increases the use of advanced braking and stability technology and adds checks that the systems are powered, operational and fault free in use.",
-        "basis": "confirmed",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "Extra checks for certifiers may affect certification costs.",
-        "basis": "confirmed",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "kind": "operational",
-        "text": "A grandfathered vehicle towing a first time PBS vehicle must supply electrical power for the first vehicle's braking system.",
-        "basis": "confirmed",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "kind": "commercial",
-        "text": "Operators could bring forward applications to lock in grandfathering, and could face higher purchase prices for new compliant trailers.",
-        "basis": "analysis",
-        "ids": []
-       }
-      ],
-      "key_details": {
-       "figures": [],
-       "deadlines": [
-        {
-         "date": "18 January 2027",
-         "what": "Revised DSUB standard applies to vehicles entering PBS for the first time. Approvals issued, and applications lodged, before this date are grandfathered.",
-         "ids": [
-          "news-4274930618"
-         ]
-        }
-       ],
-       "locations": [
-        "Australia"
-       ],
-       "organisations": [
-        "National Heavy Vehicle Regulator (NHVR)",
-        "PBS certifiers",
-        "Trailer builders"
-       ]
-      },
-      "confirmed_facts": [
-       {
-        "text": "The revised Directional Stability Under Braking standard for the PBS scheme applies from 18 January 2027 to vehicles entering the scheme for the first time.",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "text": "Load proportioning valves will no longer be permitted.",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "text": "Minimum ABS is required on hauling units, including rigid trucks and buses, and trailer EBS with a roll stability function is required on trailers and dollies.",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "text": "Combinations must have a means to indicate that braking systems are powered, operational and fault free.",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "text": "Vehicles with a PBS Vehicle Approval issued before 18 January 2027 are grandfathered, as are vehicles listed on applications lodged before that date.",
-        "ids": [
-         "news-4274930618"
-        ]
-       },
-       {
-        "text": "NHVR Chief Engineer Les Bruzsa said the revised standard brings braking requirements into line with advances in vehicle technology.",
-        "ids": [
-         "news-4274930618"
-        ]
-       }
-      ],
-      "open_questions": [
-       "How much will certification and compliant trailer builds cost, and who carries that cost between builder, certifier and operator?",
-       "Exactly how is a vehicle listed on an application treated if the application is amended after 18 January 2027, and what proof of lodgement will the NHVR accept?"
-      ],
-      "watch_next": [
-       "NHVR FAQs and grandfathering examples ahead of the start date.",
-       "Guidance from PBS certifiers and trailer builders on build lead times and pricing.",
-       "Any NHVR detail on how in use assurance of braking systems will be checked or enforced."
-      ],
-      "perspective": {
-       "headline": "Grandfathering makes application timing a real fleet decision",
-       "body": "This is a narrow change, but it rewards operators who plan early. If you expect to add PBS vehicles soon, talk to your certifier now about whether lodging before the start date makes sense. Check that older prime movers can supply the power a new trailer's braking system needs, because that is the catch most likely to cause trouble on the day. Do not assume cost will stay flat, since the regulator itself says certification costs may move. Treat it as a procurement and pairing issue, not a reason to rush out and upgrade a compliant fleet."
-      },
-      "recommendation": {
-       "verdict": "research",
-       "reason": "The change matters to PBS operators and starts soon, but the source is not flagged as official and the text we hold stops before the full detail. The grandfathering rules and the power supply requirement should be checked against the NHVR page and FAQs before we lead with them.",
-       "research_needed": [
-        "Confirm the grandfathering and power supply rules against the NHVR website and FAQs.",
-        "Ask a PBS certifier or trailer builder about cost and lead time effects.",
-        "Confirm what the in use assurance measures require of operators."
-       ],
-       "model_verdict": "research"
-      },
-      "checked": {
-       "removed": 0,
-       "copied": true
-      },
-      "at": "2026-12-17T08:14+00:00"
-     },
-     "source_links": [
-      {
-       "name": "Heavy vehicle regulator (NHVR)",
-       "url": "https://www.nhvr.gov.au/news/2026/12/17/nhvr-reminds-industry-of-changes-to-pbs-braking-standard-in-2027",
        "kind": "original"
       }
      ]
