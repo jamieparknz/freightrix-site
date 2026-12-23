@@ -2,6 +2,490 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-24-cti-logistics-tips-20-profit-rise-for-half-year",
+   "first_day": "2026-12-24",
+   "updated_day": "2026-12-24",
+   "versions": [
+    {
+     "day": "2026-12-24",
+     "headline": "CTI Logistics forecasts stronger half-year revenue amid growth across transport sector",
+     "summary": "CTI Logistics (ASX: CLX) is forecasting a 20% increase in profit before tax for the six months to 31 December 2026, following stronger trading conditions across the group.",
+     "who": "CTI Logistics shareholders and customers",
+     "when": "Half year to December 2026",
+     "story": "The company also expects revenue to increase by approximately 7%, compared with the $178.4 million recorded in the first half of the previous financial year.\n\nCTI operates across a range of freight and logistics services, including its core transport network, GMK Logistics, which specialises in flooring and building-products logistics, and Foxline Express Parcels.\n\nThe outlook comes as several major Australian transport operators report growth in revenue.\n\nLindsay Australia reported record FY2026 revenue of approximately $1.073 billion, an increase of 26.2% on the previous year. Its transport division generated approximately $763 million in revenue, reflecting increased activity across its freight operations.\n\nRail freight operator Aurizon reported FY2026 revenue of $4.194 billion, up 6%, while Mainfreight's Australian operations generated approximately $1.51 billion in revenue for the year ended March 2026, an increase of 0.2%.\n\nWhile the companies operate across different areas of the transport and logistics market, their results provide an indication of revenue growth across major Australian freight businesses.\n\nCTI's latest forecast follows a strong FY2026, when group revenue increased 9.7% to $357.1 million.\n\nThe company expects to release its auditor-reviewed half-year results in late February 2027. Its shares rose approximately 14% on Wednesday following the trading update.",
+     "impact": "",
+     "topic": "Carriers",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "Kalkine"
+     ],
+     "ids": [
+      "news-966401909"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "CTI Logistics is forecasting a 20% profit rise for the half year to December 2026.",
+      "why_it_matters": "CTI Logistics is a listed Australian transport and logistics carrier, so a forecast profit lift gives a read on how freight demand and margins are tracking in the peak period. It matters mainly to shareholders and to customers and competitors who watch how carriers are performing. The evidence is thin, so the signal should be treated with care.",
+      "whats_new": [
+       "CTI Logistics is reported to be forecasting a 20% profit rise for the half year to December 2026.",
+       "The forecast is reported to reflect busier trucks and better margins, though the basis for that is not set out in the source."
+      ],
+      "already_reported": [
+       "Our earlier stories covered road safety advice for motorists over Christmas and New Year from the NHVR and NatRoad, and the busy holiday freight period. Neither covers CTI Logistics or carrier earnings."
+      ],
+      "context": [
+       {
+        "text": "Our earlier reporting noted that the Christmas and New Year period is one of the busiest of the year for heavy vehicle drivers and freight movements.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-23-nhvr-shares-christmas-road-tips-with-a-nod-to",
+         "2026-12-22-natroad-urges-motorists-to-share-the-road-with-trucks"
+        ]
+       },
+       {
+        "text": "CTI Logistics is an ASX listed company, trading under the code CLX.",
+        "basis": "sources",
+        "ids": [
+         "news-966401909"
+        ]
+       },
+       {
+        "text": "Listed companies in Australia are subject to continuous disclosure rules, so earnings guidance is normally released through the exchange and not only through media.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators may read the forecast as a sign that peak season freight demand is solid, but one carrier's result does not show the whole market. Smaller fleets could face different margins depending on their customers and routes.",
+       "carriers": "Competing carriers could face pressure from a rival reporting better margins, and may be asked by customers about rates. This is analysis only, as the source gives no detail on pricing.",
+       "customers": "Customers of CTI Logistics may see a financially stronger carrier, though better margins could also mean rates are holding firm. This is analysis and not stated in the source."
+      },
+      "consequences": [
+       {
+        "kind": "commercial",
+        "text": "A forecast profit rise of 20% is reported for CTI Logistics for the half year to December 2026.",
+        "basis": "confirmed",
+        "ids": [
+         "news-966401909"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "If the reported margin gains reflect higher rates and not better efficiency, customers could face firmer pricing into early next year.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "Falling diesel wholesale prices over the past 30 days may be easing cost pressure for carriers, which could be one factor behind better margins.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "20%",
+         "what": "Forecast profit rise for the half year to December 2026",
+         "ids": [
+          "news-966401909"
+         ]
+        },
+        {
+         "value": "218.1 cents per litre",
+         "what": "National average diesel terminal gate price as at 18 December 2026",
+         "ids": [
+          "news-966401909"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "Half year to December 2026",
+         "what": "Period covered by the profit forecast",
+         "ids": [
+          "news-966401909"
+         ]
+        }
+       ],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "CTI Logistics (ASX:CLX)"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "CTI Logistics (ASX:CLX) is forecasting a 20% profit rise for the half year to December 2026.",
+        "ids": [
+         "news-966401909"
+        ]
+       }
+      ],
+      "open_questions": [
+       "Is the 20% a company issued guidance statement, or an analyst or media estimate, and what is the profit base it is measured against?",
+       "Which divisions or routes are driving the busier trucks and better margins, and are rate increases a factor?"
+      ],
+      "watch_next": [
+       "Any formal ASX announcement or trading update from CTI Logistics confirming the guidance.",
+       "The half year result and commentary on freight volumes, margins and rates.",
+       "Whether other listed carriers give similar guidance for the same period."
+      ],
+      "perspective": {
+       "headline": "One carrier's good half is not a market signal yet",
+       "body": "A strong forecast from a listed carrier is welcome news, but it tells a fleet manager little until the source and the drivers are clear. Margins can improve from rates, mix or cost control, and each means something different for customers and competitors. A sensible operator would check their own contract rates and fuel recovery arrangements before assuming the market has turned. Wait for the company's own statement before treating this as a trend."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on a single unofficial source with no detail on the basis of the forecast, and no company statement is cited. It is relevant to carriers but needs confirming before publication.",
+       "research_needed": [
+        "Find the ASX announcement or company statement behind the 20% figure.",
+        "Confirm whether the forecast is company guidance or an external estimate, and the profit base it is compared with.",
+        "Confirm the reported 14% share price move and its timing, as only a secondary source is given."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": false
+      },
+      "at": "2026-12-23T08:13+00:00"
+     },
+     "source_links": [
+      {
+       "name": "Kalkine",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnRTVWVVVG9JWW4wclgxdVhMdENWX2s0blFXVjhlU0VNbFhwSnJyYmNyY1p0MUxMTTF5Uk5sOVYwb21WSEszWDBZSDl5SXhzaFlOR0ZWY2EyUmtWOXlVd1FsNVBVZ2tJS0djYkljZFYzeTA2RXBQbmpjWUYxcmNuWENEcUpsRW1pdmFjakdGdXZWZ1luX2NDeXZkek1GMkJQZ1I4ZUd3LS1RZw?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-24-abercrombie-bridge-load-limit-cut-to-23-tonnes-detour",
+   "first_day": "2026-12-24",
+   "updated_day": "2026-12-24",
+   "versions": [
+    {
+     "day": "2026-12-24",
+     "headline": "Abercrombie Bridge load limit cut to 23 tonnes, detour in place",
+     "summary": "Heavy vehicles over 23 tonnes must not cross Abercrombie Bridge in New South Wales, the NHVR said. The alternate route runs via Crookwell, Goulburn, Taralga, Black Springs, Oberon and Bathurst.",
+     "who": "Heavy vehicle operators using Abercrombie Bridge, NSW",
+     "when": "",
+     "story": "The National Heavy Vehicle Regulator (NHVR) has advised operators of a reduced load limit of 23 tonnes on Abercrombie Bridge in New South Wales. Heavy vehicles over that weight are required to take the alternate route. The NHVR points to Transport for NSW for further information on the reduction.\n\nMotorists travelling northbound and diverting from Crookwell can use Laggan Road and Laggan Taralga Road to join Taralga Road.\n\nOperators of Class 1, 2 and 3 vehicles travelling under a Notice must consult their relevant enforceable network map to confirm a suitable approved alternate route, unless specified otherwise. Operators of Class 1, 2 and 3 vehicles travelling under a Permit must not leave the approved route listed in their permit unless they obtain an updated permit from the NHVR.\n\nPerformance Based Standards (PBS) Tier 1 vehicles on the PBS Tier 1 network or the Grain Harvest Management Scheme (GHMS) network must use set diversion routes. Northbound, that is Union Street, Chantry Street, Tarlo Street, Taralga Road, Abercrombie Road, O'Connell Road and Littlebourne Street. Southbound, it is the same streets in reverse, starting at Littlebourne Street.\n\nThe NHVR says this diversion adds approximately 10 minutes to journey times.\n\nThe NHVR's National Network Maps have been updated to show the diversion on the PBS Tier 1 network. Because of technical difficulties, the changes may not yet be visible on the GHMS network.",
+     "impact": "",
+     "topic": "Rules and regulation",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Heavy vehicle regulator (NHVR)"
+     ],
+     "ids": [
+      "news-7753939231"
+     ],
+     "sourced": true,
+     "analysis": {
+      "development": "The NHVR has advised that heavy vehicles over 23 tonnes must not cross Abercrombie Bridge in New South Wales, and has set out a detour plus separate rules for Notice, Permit and PBS Tier 1 operators.",
+      "why_it_matters": "The detour instructions are what operators need to stay legal. Permit holders cannot leave their approved route without an updated permit, and Notice operators must check their enforceable network map. The NHVR also says its GHMS network map may not yet show the change, so some operators could be working from out of date information.",
+      "whats_new": [
+       "The NHVR has published the detailed alternate route for heavy vehicles over 23 tonnes, via Crookwell, Goulburn, Taralga, Black Springs, Oberon and Bathurst.",
+       "Compliance rules are now set out by vehicle type. Class 1, 2 and 3 vehicles under a Notice must check their enforceable network map. Those under a Permit must stay on the permit route unless the NHVR issues an updated permit.",
+       "PBS Tier 1 vehicles on the PBS Tier 1 or GHMS networks have a named street by street diversion in both directions.",
+       "The NHVR says the diversion adds approximately 10 minutes to journey times.",
+       "The NHVR says its National Network Maps now show the diversion on the PBS Tier 1 network, but the GHMS network may not yet show it because of technical difficulties.",
+       "The NHVR refers questions on the reason for the reduction to Transport for NSW."
+      ],
+      "already_reported": [
+       "Our earlier story said Transport for NSW introduced the limit as a safety precaution while the bridge condition is managed.",
+       "Our earlier story said upcoming bridge maintenance works were likely to cause delays of up to 90 minutes."
+      ],
+      "context": [
+       {
+        "text": "Our earlier story placed the bridge on Abercrombie Road, approximately 67 kilometres north of Crookwell, and said Transport for NSW introduced the limit as a safety precaution.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle"
+        ]
+       },
+       {
+        "text": "Our earlier story flagged further maintenance works at the bridge that were likely to cause delays of up to 90 minutes.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle"
+        ]
+       },
+       {
+        "text": "The NHVR administers national network maps, notices and permits that decide where restricted access vehicles may travel, while the road owner decides the bridge limit itself. That is why the NHVR points operators to Transport for NSW for the reason behind the reduction.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators running over 23 tonnes need to update route plans and dispatch instructions now. Those on a Notice should check their enforceable network map, and those on a Permit should confirm the approved route still works or seek an updated permit before the next trip.",
+       "carriers": "Carriers could face extra kilometres, fuel and driver time on the longer alternate route. They may also need to review quotes for work that relied on the bridge. Permit holders may face delays if an updated permit is needed.",
+       "drivers": "Drivers should not rely on navigation apps or habit. Over 23 tonnes, they must follow the stated alternate route or their permit route. PBS Tier 1 drivers should follow the named street diversion.",
+       "customers": "Shippers and receivers in the surrounding region may see later deliveries on heavier loads. They could also be asked to accept lighter loads or split consignments.",
+       "supply_chain": "Agricultural and regional freight that depends on heavier combinations is the most exposed. The effect is likely to be strongest where there is no short alternative."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "Vehicles over 23 tonnes must not cross the bridge. Permit holders must stay on the approved permit route unless the NHVR issues an updated permit, and Notice operators must check their enforceable network map.",
+        "basis": "confirmed",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "The PBS Tier 1 diversion adds approximately 10 minutes to journey times.",
+        "basis": "confirmed",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "The GHMS network map may not yet show the diversion, so operators on that network could be planning from outdated information.",
+        "basis": "confirmed",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "kind": "commercial",
+        "text": "The longer alternate route for non PBS heavy vehicles could add fuel, driver hours and cost on affected runs. The size of the added cost is not stated.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "regulatory",
+        "text": "Operators who rely on a permit may need to apply for an updated permit, which could delay movements that were planned over the bridge.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "23 tonnes",
+         "what": "Reduced load limit on Abercrombie Bridge",
+         "ids": [
+          "news-7753939231"
+         ]
+        },
+        {
+         "value": "Approximately 10 minutes",
+         "what": "Added journey time on the PBS Tier 1 diversion",
+         "ids": [
+          "news-7753939231"
+         ]
+        },
+        {
+         "value": "67 kilometres",
+         "what": "Approximate distance of the bridge north of Crookwell, as previously reported",
+         "ids": [
+          "2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle"
+         ]
+        },
+        {
+         "value": "Up to 90 minutes",
+         "what": "Delays expected from upcoming bridge maintenance works, as previously reported",
+         "ids": [
+          "2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle"
+         ]
+        }
+       ],
+       "deadlines": [],
+       "locations": [
+        "Abercrombie Bridge, New South Wales",
+        "Crookwell",
+        "Goulburn",
+        "Taralga",
+        "Black Springs",
+        "Oberon",
+        "Bathurst",
+        "Laggan Road and Laggan Taralga Road"
+       ],
+       "organisations": [
+        "National Heavy Vehicle Regulator (NHVR)",
+        "Transport for NSW",
+        "Grain Harvest Management Scheme (GHMS)"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The NHVR has advised of a reduced load limit of 23 tonnes on Abercrombie Bridge in New South Wales.",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "text": "Heavy vehicles exceeding 23 tonnes must not cross the bridge and must use an alternate route via Crookwell, Goulburn, Taralga, Black Springs, Oberon and Bathurst.",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "text": "Operators of Class 1, 2 and 3 vehicles under a Permit must not travel off the approved permit route unless they obtain an updated permit from the NHVR.",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "text": "PBS Tier 1 vehicles on the PBS Tier 1 or GHMS network must use the set diversion streets, from Union Street to Littlebourne Street northbound and in reverse southbound.",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "text": "The NHVR says the diversion adds approximately 10 minutes to journey times.",
+        "ids": [
+         "news-7753939231"
+        ]
+       },
+       {
+        "text": "Transport for NSW introduced the 23 tonne limit as a safety precaution while the bridge condition is managed.",
+        "ids": [
+         "2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle"
+        ]
+       }
+      ],
+      "open_questions": [
+       "How long will the 23 tonne limit stay in place, and will the bridge be repaired, strengthened or replaced? Transport for NSW has not said in the material we hold.",
+       "Does the 10 minute figure apply only to the PBS Tier 1 street diversion? How much extra distance and time does the longer alternate route via Goulburn, Oberon and Bathurst add for other heavy vehicles?"
+      ],
+      "watch_next": [
+       "Transport for NSW advice on the cause, duration and any planned repair works at Abercrombie Bridge.",
+       "Whether the NHVR confirms the GHMS network map now shows the diversion.",
+       "Whether the maintenance works flagged in earlier reporting bring further delays or full closures."
+      ],
+      "perspective": {
+       "headline": "A bridge limit is a permit problem before it is a detour problem",
+       "body": "The headline is the weight limit, but the real exposure sits in compliance. A driver who follows a phone map off the approved route could breach a permit or notice condition. Fleet managers should check each vehicle's permit or network map and brief drivers before the next run. It is also worth asking customers early whether loads can be lightened or split. The GHMS map caveat is a reminder not to treat a map as final until the NHVR says it has updated."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The core limit was already reported on 15 December, and this update adds useful NHVR route and compliance detail. It rests on a single notice and gives no reason, duration or Transport for NSW confirmation.",
+       "research_needed": [
+        "Confirm the limit, detour and expected duration with Transport for NSW.",
+        "Check whether the NHVR notice text is complete, including the GHMS map status and the route description, which sits oddly beside the earlier reported bridge location.",
+        "Ask the NHVR how many permits are affected and how quickly updated permits are being issued."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": true
+      },
+      "at": "2026-12-23T08:13+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Aerial_view_of_Crookwell%2C_New_South_Wales.jpg/1920px-Aerial_view_of_Crookwell%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bidgee",
+      "alt": "Aerial view of Crookwell, New South Wales .",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Crookwell,_New_South_Wales.jpg",
+      "kind": "file",
+      "license": "CC BY-SA 3.0 au",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "what": "Aerial view of Crookwell, New South Wales",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Heavy vehicle regulator (NHVR)",
+       "url": "https://www.nhvr.gov.au/news/2026/12/23/heavy-vehicle-travel-update-abercrombie-bridge-load-limit-reduction-and-detour",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-24-truckie-fined-53-250-after-working-up-to-19",
+   "first_day": "2026-12-24",
+   "updated_day": "2026-12-24",
+   "versions": [
+    {
+     "day": "2026-12-24",
+     "headline": "$53,250 fatigue fine reinforces warning for Australia's transport industry",
+     "summary": "A truck driver fined $53,250 after working up to 19 hours in a 24-hour period has reinforced the importance of fatigue management across Australia's transport industry, with other prosecutions highlighting the risks of excessive driving hours, falsified work diaries and inadequate operator controls.",
+     "who": "Truck drivers and operators",
+     "when": "",
+     "story": "The driver was sentenced at Parramatta Local Court after an investigation by the National Heavy Vehicle Regulator (NHVR) identified multiple breaches of the Heavy Vehicle National Law.\n\nThe offences included exceeding maximum work hours, taking insufficient rest and making false or misleading work diary entries. The court also imposed a 12-month Supervisory Intervention Order requiring the driver to complete fatigue training and commence using an Electronic Work Diary.\n\nThe case is not an isolated example of fatigue non-compliance.\n\nIn August 2026, Brisbane Magistrates Court dealt with a driver who had worked 14 hours in a 24-hour period on 20 occasions over two months. The driver had presented fatigue-management accreditation documents from a previous employer but had not been inducted into the new employer's Basic Fatigue Management system. The court outcome was a conviction and financial penalty.\n\nAnother case recorded by the NHVR involved a driver who worked 15 hours and 15 minutes, 14 hours and 30 minutes and 13 hours and 45 minutes across three separate 24-hour periods. The driver was fined $12,000 and made subject to a 12-month Supervisory Intervention Order.\n\nThe enforcement action also highlights the responsibility of transport operators and other businesses involved in the movement of freight.\n\nUnder Chain of Responsibility laws, responsibility for managing transport safety risks extends beyond the person behind the wheel. Businesses involved in scheduling, consigning, loading, receiving and managing transport activities must take reasonably practicable steps to ensure heavy vehicle operations are conducted safely.\n\nAn earlier Queensland prosecution demonstrated the consequences for operators. In 2020, a trucking company was fined $60,000 after an investigation found two drivers had repeatedly exceeded fatigue limits. The NHVR identified failures in journey scheduling and the monitoring of vehicle GPS data, despite the trucks being fitted with tracking equipment.\n\nThe regulator said the company had failed to do everything reasonably practicable to prevent the breaches.\n\nFor transport businesses, the cases reinforce the need for realistic journey schedules, effective driver induction, accurate work and rest records, regular compliance monitoring and systems that identify fatigue risks before they become safety incidents.\n\nElectronic Work Diaries can assist with monitoring, but technology alone does not replace the responsibility to manage fatigue. Operators must ensure drivers understand their obligations and that work demands allow sufficient time for rest.\n\nThe NHVR warns that drivers must not operate a heavy vehicle while impaired by fatigue, even when they have technically complied with prescribed work and rest limits.\n\nWith fatigue enforcement continuing to identify serious breaches, the cases serve as a reminder that commercial pressures and delivery expectations cannot take priority over driver and public safety.",
+     "impact": "",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Big Rigs"
+     ],
+     "ids": [
+      "news-7194859254"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Big Rigs",
+       "url": "https://bigrigs.com.au/2026/12/23/truckie-fined-53250-after-working-up-to-19-hours-a-day/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-24-tge-parcels-named-fantastic-furniture-supply-partner-of-the",
+   "first_day": "2026-12-24",
+   "updated_day": "2026-12-24",
+   "versions": [
+    {
+     "day": "2026-12-24",
+     "headline": "TGE Parcels named Fantastic Furniture Supply Partner of the Year amid leadership changes",
+     "summary": "TGE Parcels has been named Fantastic Furniture's Supply Partner of the Year, recognising its contribution to the retailer's home delivery and distribution network.",
+     "who": "TGE Parcels and Fantastic Furniture",
+     "when": "",
+     "story": "The recognition comes as Team Global Express (TGE) undergoes leadership changes across its freight and parcels operations, following the departure of former group parcels CEO Nick Stratford.\n\nAccording to the Australian Financial Review, Stratford left the business in December following a restructure by private equity owner Allegro Funds, which has separated the freight and parcels divisions under dedicated leadership.\n\nChristine Holgate remains Group Executive Chair, while Jim Kafanelis leads the freight division and Lachlan Powell heads parcels.\n\nThe Fantastic Furniture award recognises TGE Parcels' work across home deliveries, medium-parcel services and the integration of distribution centre and store deliveries into a single parcel solution.\n\nFantastic Furniture Chief Supply Chain Officer Gavin Watson praised TGE's willingness to develop different delivery solutions, highlighting improvements across its distribution network and customer experience.\n\nTGE also acknowledged the contribution of its operational teams in delivering the service improvements.\n\nThe award provides a positive milestone for the parcels division as it continues under its separate leadership structure, with the business maintaining its focus on retail distribution and last-mile delivery services.",
+     "impact": "",
+     "topic": "The Good Run",
+     "outlets": 2,
+     "verified": true,
+     "sources": [
+      "PowerTorque"
+     ],
+     "ids": [
+      "news-1224908342"
+     ],
+     "quirky": true,
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fantastic_Furniture%2C_Beckenham.jpg/1920px-Fantastic_Furniture%2C_Beckenham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Samuel Wiki",
+      "alt": "Fantastic Furniture Cannington store, located at 50 William St, Beckenham, Western Australia",
+      "caption": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Fantastic_Furniture,_Beckenham.jpg",
+      "kind": "file",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "what": "Fantastic Furniture, Beckenham",
+      "source": "Wikimedia Commons",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Prime Mover",
+       "url": "https://primemovermag.com.au/tge-parcels-wins-national-supply-partner-award/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-23-nhvr-shares-christmas-road-tips-with-a-nod-to",
    "first_day": "2026-12-23",
    "updated_day": "2026-12-23",
