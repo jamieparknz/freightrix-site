@@ -2,6 +2,387 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-25-christmas-tractor-and-truck-convoy-raises-more-than-2",
+   "first_day": "2026-12-25",
+   "updated_day": "2026-12-25",
+   "versions": [
+    {
+     "day": "2026-12-25",
+     "headline": "Merry Christmas from FREIGHTIX \u2013 Helping to build a better future for Australian freight in 2027",
+     "summary": "As 2026 draws to a close, we want to take a moment to recognise the people who keep Australia's freight industry moving.",
+     "who": "",
+     "when": "",
+     "story": "To the truck drivers spending countless hours on the road, the transport operators managing increasingly complex networks, the warehouse teams working behind the scenes and everyone who plays a role in keeping Australia's supply chains moving - thank you.\n\nFreight is the backbone of the Australian economy. Yet the industry continues to face significant challenges, from rising operating costs and fuel uncertainty to road infrastructure pressures, safety concerns and the need for greater transparency.\n\nAt FREIGHTIX, we believe the industry deserves better access to the information, insights and resources that help it make informed decisions.\n\nThat's why 2027 is an important year for us.\n\nWe're working towards building a platform that brings Australia's freight industry closer together through timely industry news, operational intelligence, road and rail updates, fuel insights and practical information that supports better decision-making.\n\nOur ambition goes beyond simply reporting what's happening. We want to help create greater transparency, encourage accountability, support safer operations and contribute to a more efficient and commercially sustainable freight industry.\n\nWe know meaningful change doesn't happen overnight. It takes collaboration, commitment and a willingness to challenge the way things have always been done.\n\nThroughout 2027, we'll continue working towards that vision, building a platform that gives the Australian freight community a stronger voice and a more informed perspective on the issues shaping its future.\n\nTo everyone working across the industry, whether you're behind the wheel, in the warehouse, in the office or keeping operations moving behind the scenes, we wish you and your families a safe and happy Christmas.\n\nFor those working through the holiday period, thank you for keeping Australia supplied.\n\nFrom everyone at FREIGHTIX, Merry Christmas and here's to making a positive impact together in 2027.",
+     "impact": "",
+     "topic": "The Good Run",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Yahoo News UK"
+     ],
+     "ids": [
+      "news-3428426743"
+     ],
+     "quirky": true,
+     "edited": true,
+     "photo": {
+      "path": "daily/2026-12-25/news-3428426743-5d3997c4.jpg",
+      "credit": "FREIGHTIX Original",
+      "caption": "",
+      "alt": "Christmas Wishes From Freightix",
+      "rights": "licensed"
+     },
+     "source_links": [
+      {
+       "name": "Yahoo News UK",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHpnNGlnT041Zy04V0tZUHlkZVM1Q3FzejJ1RlBLQ1dyVDkwdGplend1RHlNVkNfM1M2emNCdmp1NDlqOUVFWEpPcm9YcHQwbnlvSFVPdWVOQV8zODJjMTIwWmRWZ2tNVXRLWnRMSHdCc3U3S1ZDWjUxTXpIYjRkbGxDX1A?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-25-afma-sets-out-why-fleets-need-to-rethink-safety",
+   "first_day": "2026-12-25",
+   "updated_day": "2026-12-25",
+   "versions": [
+    {
+     "day": "2026-12-25",
+     "headline": "Australian fleets urged to rethink safety as fatigue risks remain in focus",
+     "summary": "The Australasian Fleet Management Association (AfMA) has published an article examining why Australian fleets need to reconsider their safety strategies as regulatory expectations, operating pressures and technology continue to evolve.",
+     "who": "Fleet operators",
+     "when": "2027",
+     "story": "The warning follows a fatigue prosecution reported by FREIGHTIX yesterday, in which a truck driver was fined $53,250 after being found to have worked up to 19 hours in a 24-hour period. The investigation also identified insufficient rest and false or misleading work diary entries.\n\nThe case highlights the consequences of serious fatigue breaches and the importance of transport operators having effective systems to monitor driver hours, manage schedules and identify risks before they become safety incidents.\n\nAfMA's article, written by David Brown, Associate Vice President, APAC at Geotab, argues that fleet safety needs to move beyond investigating incidents after they occur and place greater emphasis on prevention.\n\nIt highlights the role of vehicle telematics, in-cab cameras and driver behaviour monitoring in helping operators identify risks such as fatigue, distraction, speeding and unsafe driving practices.\n\nThe article also points to research showing that 65% of businesses using in-cab video reported improvements in driver safety, highlighting the potential benefits of technology alongside driver education and safety procedures.\n\nFor heavy vehicle operators, the responsibility extends beyond individual drivers. Chain of Responsibility obligations require businesses across the supply chain to take reasonably practicable steps to ensure transport activities are conducted safely.\n\nAs the industry moves into 2027, the message for fleet operators is that fatigue management and driver safety cannot be treated as administrative compliance exercises. They require active monitoring, realistic scheduling, effective training and systems capable of identifying problems before they lead to serious consequences.",
+     "impact": "",
+     "topic": "Safety and enforcement",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "AfMA"
+     ],
+     "ids": [
+      "news-2650453339"
+     ],
+     "edited": true,
+     "analysis": {
+      "development": "An industry body for fleet managers has published a piece arguing that Australian fleets need to rethink how they approach safety in 2027.",
+      "why_it_matters": "Safety is a standing cost and compliance issue for every fleet. A call to rethink it ahead of a new year may signal where industry bodies expect scrutiny and investment to go. The piece itself carries no detail in the material we hold, so its practical weight is not yet clear.",
+      "whats_new": [
+       "A fleet management association has put out a piece framing 2027 as a year to rethink fleet safety.",
+       "Nothing else is available on what the piece actually recommends."
+      ],
+      "already_reported": [],
+      "context": [
+       {
+        "text": "The piece was published by the Australasian Fleet Management Association, which is not an official source.",
+        "basis": "sources",
+        "ids": [
+         "news-2650453339"
+        ]
+       },
+       {
+        "text": "Fleet safety in Australian road freight sits under a mix of state and territory road rules, national heavy vehicle law and workplace health and safety duties, and operators carry duties under each.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Fleet managers may want to read the full piece and test their own safety programs against it, but there is nothing in hand that sets a new requirement."
+      },
+      "consequences": [
+       {
+        "kind": "safety",
+        "text": "If the piece points to new safety priorities, fleets could face pressure to review policies, training and equipment. This depends on content we have not seen.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "Any shift in safety spending could add to costs at a time when fuel costs remain high compared with a year ago.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [],
+       "deadlines": [],
+       "locations": [
+        "Australia"
+       ],
+       "organisations": [
+        "Australasian Fleet Management Association (AfMA)"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Australasian Fleet Management Association published a piece on why Australian fleets need to rethink safety in 2027.",
+        "ids": [
+         "news-2650453339"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What specific safety changes does the piece recommend, and are they aimed at heavy vehicle fleets or light vehicle and passenger fleets?",
+       "Does the piece point to any regulatory change, enforcement push or deadline in 2027, or is it purely advice to fleets?"
+      ],
+      "watch_next": [
+       "The full text of the AfMA piece and any follow up guidance from the association.",
+       "Any announcements from road safety regulators or heavy vehicle authorities on 2027 enforcement priorities."
+      ],
+      "perspective": {
+       "headline": "A prompt to review fleet safety, not yet a change to act on",
+       "body": "On what we hold, this is an opinion style piece from an industry body and not a rule change. Fleet managers should not read it as a new obligation. It is a reasonable cue to review safety plans before the new year, especially around driver fatigue, vehicle technology and incident reporting. The useful step is to check whether the piece signals anything regulators are planning. Until then, treat it as background reading."
+      },
+      "recommendation": {
+       "verdict": "reject",
+       "reason": "The material is a single headline from one non official outlet with no detail, so there is nothing to report beyond the fact the piece exists. It could be revisited if the content shows a regulatory or enforcement signal.",
+       "research_needed": [
+        "Read the full AfMA piece and summarise its specific recommendations.",
+        "Check whether it refers to any regulator, law change or deadline for 2027.",
+        "Confirm whether it applies to heavy vehicle fleets or to fleets generally."
+       ],
+       "model_verdict": "reject"
+      },
+      "checked": {
+       "removed": 0,
+       "copied": true
+      },
+      "at": "2026-12-24T08:10+00:00"
+     },
+     "source_links": [
+      {
+       "name": "AfMA",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QLW15QVRIUm9UcHJWMFFOZmY5dWkyWU1tT21tRlQ3VnVtak96c0RFWW9URUJXeFlVUG1GUjNqcHZFTHFRTWRvTVJXdGc2d2JVMnEyT0x4NUJjV202SVdJUFNCZFpCbDJScm96YXc4UVoxTC14dlJkNzRLR2ZtUQ?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority",
+   "first_day": "2026-12-16",
+   "updated_day": "2026-12-25",
+   "versions": [
+    {
+     "day": "2026-12-16",
+     "headline": "LBRCA renews calls for regional diesel reserves and priority fuel access",
+     "summary": "The Livestock, Bulk and Rural Carriers Association (LBRCA) is calling on the Australian Government to establish regional diesel storage facilities and guarantee priority fuel access for essential rural freight operators, warning that regional supply disruptions can have significant consequences for agricultural supply chains and rural communities.",
+     "who": "Rural and regional carriers",
+     "when": "",
+     "story": "The association has renewed its push following a competition regulator investigation that confirmed the impact of March's diesel supply disruptions on customers in regional areas.\n\nThe proposal centres on improving fuel security outside major metropolitan centres, where transport operators can have fewer alternative fuel sources and longer distances between supply points. For livestock, bulk and rural carriers, a disruption to diesel availability can affect the movement of agricultural commodities, livestock, fertiliser and other essential goods.\n\nThe LBRCA wants government-funded regional diesel storage to provide a greater buffer against future supply interruptions. It is also seeking guaranteed priority access to fuel for essential rural freight, recognising the role road transport plays in maintaining agricultural production and regional supply chains.\n\nThe renewed diesel reserve campaign comes amid a broader push by the association to protect the industry's operating costs and taxation arrangements.\n\nOn 14 December, the LBRCA said fuel tax credits had survived the Federal Government's mid-year budget update, while calling for a longer-term guarantee in the May Budget.\n\nOn 7 December, it welcomed the decision to freeze the road user charge and urged the Treasurer to rule out changes to fuel tax credits.\n\nThe association has also been running its Don't Tax Our Truckies campaign since 26 November, highlighting the financial pressures facing freight operators.",
+     "impact": "Regional freight operators are particularly exposed to fuel supply disruptions. The LBRCA's proposal raises questions about how Australia protects essential freight supply chains during future fuel shortages, particularly in rural and remote communities.",
+     "topic": "Fuel and costs",
+     "outlets": 4,
+     "verified": true,
+     "sources": [
+      "Livestock and Rural Carriers Association"
+     ],
+     "ids": [
+      "news-5642587019"
+     ],
+     "edited": true,
+     "sourced": true,
+     "auto_photo": {
+      "url": "https://www.lbrca.org.au/wp-content/uploads/2026/09/Minimalist-Newsletter-Email-Header-_20_.png",
+      "credit": "Livestock and Rural Carriers Association",
+      "alt": "Photo from Livestock and Rural Carriers Association's release: RURAL CARRIERS CALL FOR REGIONAL DIESEL RESERVES AFTER ACCC INVESTIGATION",
+      "caption": "",
+      "page": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Livestock and Rural Carriers Association",
+       "url": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
+       "kind": "original"
+      },
+      {
+       "name": "Prime Mover",
+       "url": "https://primemovermag.com.au/lbrca-calls-for-regional-diesel-reserves/",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-25",
+     "headline": "LBRCA steps up pressure on governments over freight delays, fuel costs and road charges",
+     "summary": "The Livestock, Bulk and Rural Carriers Association (LBRCA) has stepped up its advocacy across several major issues affecting Australia's regional transport operators, warning that freight businesses cannot afford to wait years for improvements to the road network.",
+     "who": "Rural carriers, livestock and bulk haulers",
+     "when": "",
+     "story": "The association welcomed action announced by Transport for NSW on oversize and overmass (OSOM) movements but warned that the proposed arrangements would not be fully implemented until 2028.\n\nThe NSW Government plans to establish a centralised coordination function and dedicated regional escort workforce to manage the growing number of oversized loads associated with renewable energy developments.\n\nLBRCA said the announcement acknowledged concerns raised by rural operators about delays, road damage, driver fatigue and the impact on livestock movements. However, president Wade Lewis said the disruption was already occurring and operators needed practical measures before the new system was introduced.\n\nThe association has called for interim arrangements during 2027, advance notification and real-time information about OSOM movements, scheduling that considers existing freight traffic and seasonal agricultural demands, and investment in overtaking opportunities, pull-over bays and heavy vehicle rest areas.\n\nThe OSOM issue is part of a broader December advocacy campaign by LBRCA covering fuel availability and transport costs.\n\nOn 15 December, the association called for government-backed regional diesel reserves and priority fuel access for essential rural freight following an Australian Competition and Consumer Commission investigation into diesel supply disruptions.\n\nThe ACCC investigation found that changes to fuel allocation arrangements during supply shortages had created difficulties for some customers, particularly those in regional and rural areas without ongoing supply contracts.\n\nLBRCA also welcomed the decision to leave fuel tax credits unchanged in the Mid-Year Economic and Fiscal Outlook on 14 December, but called on Treasurer Jim Chalmers to guarantee the scheme would remain in place in the May 2027 Federal Budget.\n\nEarlier in the month, the association welcomed the decision to freeze the heavy vehicle road user charge until 30 June 2027, while continuing to push for certainty over fuel tax credits.\n\nOn 3 December, LBRCA warned that reducing fuel tax credits could increase costs for rural trucking businesses and potentially flow through to farmers, processors, retailers and consumers. Its policy and advocacy general manager, Scott O'Connell, also published commentary on the issue, while a separate association release questioned whether operators could absorb a potential $10,000 increase in costs.\n\nThe series of announcements highlights the financial and operational pressures facing regional freight businesses, with the association seeking action on both immediate operating costs and longer-term infrastructure and network reliability.\n\nFor rural carriers transporting livestock, grain, fertiliser, fuel and other essential goods, the message is that government decisions on road access, fuel security and taxation have direct consequences for the reliability and cost of freight.",
+     "impact": "",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Livestock and Rural Carriers Association"
+     ],
+     "ids": [
+      "news-8335903885"
+     ],
+     "edited": true,
+     "sourced": true,
+     "analysis": {
+      "development": "The Livestock, Bulk and Rural Carriers Association welcomed NSW action on oversize overmass movements on 22 December but warned that freight cannot wait until 2028.",
+      "why_it_matters": "Oversize overmass access affects how heavy and wide loads move across rural and regional NSW. The association's warning points to a delay in the full benefit of the NSW action. The only source is a list of headlines, so the detail of the action and the 2028 timing is not yet known.",
+      "whats_new": [
+       "The 22 December release welcoming NSW action on oversize overmass movements and warning that freight cannot wait until 2028 is new. Our earlier stories do not cover it.",
+       "The 17 December item on looking after truckies over Christmas appears in the association's list. Its content is not shown."
+      ],
+      "already_reported": [
+       "The 14 December statement that fuel tax credits survived the mid year budget update, with a call for a May Budget guarantee.",
+       "The 7 December welcome of the road user charge freeze and the call on the Treasurer to rule out fuel tax credit changes.",
+       "The Don't Tax Our Truckies campaign, which our earlier story says has run since 26 November."
+      ],
+      "context": [
+       {
+        "text": "The association's December releases cover oversize overmass movements, fuel and road charges, and are listed in its December member update.",
+        "basis": "sources",
+        "ids": [
+         "news-8335903885"
+        ]
+       },
+       {
+        "text": "Our earlier story reported the association's call for government funded regional diesel storage and priority fuel access for essential rural freight.",
+        "basis": "previous_reporting",
+        "ids": [
+         "2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority"
+        ]
+       },
+       {
+        "text": "Oversize overmass loads move under permits and conditions set by road managers and the heavy vehicle regulator, so changes to access rules can affect route approvals and waiting times.",
+        "basis": "background",
+        "ids": []
+       }
+      ],
+      "implications": {
+       "operators": "Operators moving oversize or overmass loads in NSW could face a long wait for any benefit if the changes do not take effect until 2028. They may need to keep planning around current permit conditions.",
+       "carriers": "Rural and bulk carriers that rely on oversize equipment, such as for agricultural machinery, may see the NSW action as only a partial fix. This is analysis, as the source gives no detail.",
+       "customers": "Customers booking oversize freight in NSW may continue to face current lead times and route limits until the details are known. This is analysis.",
+       "supply_chain": "Agricultural and regional supply chains that depend on oversize movements could see slower improvement than the industry wants if the 2028 timing holds."
+      },
+      "consequences": [
+       {
+        "kind": "regulatory",
+        "text": "The association says freight cannot wait until 2028, which suggests the NSW action carries a timeline that reaches that year.",
+        "basis": "confirmed",
+        "ids": [
+         "news-8335903885"
+        ]
+       },
+       {
+        "kind": "operational",
+        "text": "If the benefits of the NSW action arrive only in 2028, operators could face continued permit and routing constraints on oversize loads in the meantime.",
+        "basis": "analysis",
+        "ids": []
+       },
+       {
+        "kind": "commercial",
+        "text": "Delays to oversize access could add cost and time for carriers moving large rural equipment, though no source quantifies this.",
+        "basis": "analysis",
+        "ids": []
+       }
+      ],
+      "key_details": {
+       "figures": [
+        {
+         "value": "2028",
+         "what": "Year the association says freight cannot wait for in relation to NSW oversize overmass action",
+         "ids": [
+          "news-8335903885"
+         ]
+        }
+       ],
+       "deadlines": [
+        {
+         "date": "2028",
+         "what": "Timing the association warns is too late for freight, as stated in its headline",
+         "ids": [
+          "news-8335903885"
+         ]
+        }
+       ],
+       "locations": [
+        "New South Wales"
+       ],
+       "organisations": [
+        "Livestock, Bulk and Rural Carriers Association",
+        "NSW Government"
+       ]
+      },
+      "confirmed_facts": [
+       {
+        "text": "The Livestock, Bulk and Rural Carriers Association published a release on 22 December 2026 welcoming NSW action on oversize overmass movements and warning that freight cannot wait until 2028.",
+        "ids": [
+         "news-8335903885"
+        ]
+       },
+       {
+        "text": "The association's December member update, dated 24 December 2026, lists releases on fuel tax credits, the road user charge freeze, regional diesel reserves and grocery price warnings.",
+        "ids": [
+         "news-8335903885"
+        ]
+       }
+      ],
+      "open_questions": [
+       "What exactly is the NSW action on oversize overmass movements, and which agency announced it?",
+       "What does the 2028 date refer to, and which routes, permits or vehicle classes would be affected before then?"
+      ],
+      "watch_next": [
+       "An official NSW announcement or road manager notice setting out the oversize overmass changes and their timing.",
+       "The full text of the association's 22 December release and any response from the NSW Government or the heavy vehicle regulator."
+      ],
+      "perspective": {
+       "headline": "NSW oversize action is welcome, but the timing is the real issue",
+       "body": "A welcome with a warning attached usually means the policy direction is right and the pace is not. Operators should not change plans until the detail is public. Those with oversize work in NSW would be wise to note which routes and permits matter most to them. They can then test the announcement against their own jobs once it is released. Until then the 2028 date is the association's concern, not a confirmed rule."
+      },
+      "recommendation": {
+       "verdict": "research",
+       "reason": "The story rests on one headline in an industry body's member update, with no official source and no detail on what the NSW action is or what 2028 refers to.",
+       "research_needed": [
+        "Obtain the full 22 December release and confirm what the NSW action is.",
+        "Get an official NSW or regulator statement on the changes and the 2028 timing.",
+        "Confirm which routes, permits or vehicle classes are affected."
+       ],
+       "model_verdict": "research"
+      },
+      "checked": {
+       "removed": 1,
+       "copied": false
+      },
+      "at": "2026-12-24T08:11+00:00"
+     },
+     "auto_photo": {
+      "url": "https://www.lbrca.org.au/wp-content/uploads/2026/12/Minimalist-Newsletter-Email-Header-_2_.png",
+      "credit": "Livestock and Rural Carriers Association",
+      "alt": "Photo from Livestock and Rural Carriers Association's release: LBRCA Member Update \u2013 December 2026",
+      "caption": "",
+      "page": "https://www.lbrca.org.au/lbrca-member-update-december-2026/",
+      "kind": "release",
+      "license": "",
+      "license_url": "",
+      "what": "",
+      "source": "",
+      "auto": true
+     },
+     "source_links": [
+      {
+       "name": "Livestock and Rural Carriers Association",
+       "url": "https://www.lbrca.org.au/lbrca-member-update-december-2026/",
+       "kind": "original"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-24-cti-logistics-tips-20-profit-rise-for-half-year",
    "first_day": "2026-12-24",
    "updated_day": "2026-12-24",
@@ -2332,58 +2713,6 @@
       },
       "at": "2026-12-16T08:09+00:00"
      }
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority",
-   "first_day": "2026-12-16",
-   "updated_day": "2026-12-16",
-   "versions": [
-    {
-     "day": "2026-12-16",
-     "headline": "LBRCA renews calls for regional diesel reserves and priority fuel access",
-     "summary": "The Livestock, Bulk and Rural Carriers Association (LBRCA) is calling on the Australian Government to establish regional diesel storage facilities and guarantee priority fuel access for essential rural freight operators, warning that regional supply disruptions can have significant consequences for agricultural supply chains and rural communities.",
-     "who": "Rural and regional carriers",
-     "when": "",
-     "story": "The association has renewed its push following a competition regulator investigation that confirmed the impact of March's diesel supply disruptions on customers in regional areas.\n\nThe proposal centres on improving fuel security outside major metropolitan centres, where transport operators can have fewer alternative fuel sources and longer distances between supply points. For livestock, bulk and rural carriers, a disruption to diesel availability can affect the movement of agricultural commodities, livestock, fertiliser and other essential goods.\n\nThe LBRCA wants government-funded regional diesel storage to provide a greater buffer against future supply interruptions. It is also seeking guaranteed priority access to fuel for essential rural freight, recognising the role road transport plays in maintaining agricultural production and regional supply chains.\n\nThe renewed diesel reserve campaign comes amid a broader push by the association to protect the industry's operating costs and taxation arrangements.\n\nOn 14 December, the LBRCA said fuel tax credits had survived the Federal Government's mid-year budget update, while calling for a longer-term guarantee in the May Budget.\n\nOn 7 December, it welcomed the decision to freeze the road user charge and urged the Treasurer to rule out changes to fuel tax credits.\n\nThe association has also been running its Don't Tax Our Truckies campaign since 26 November, highlighting the financial pressures facing freight operators.",
-     "impact": "Regional freight operators are particularly exposed to fuel supply disruptions. The LBRCA's proposal raises questions about how Australia protects essential freight supply chains during future fuel shortages, particularly in rural and remote communities.",
-     "topic": "Fuel and costs",
-     "outlets": 4,
-     "verified": true,
-     "sources": [
-      "Livestock and Rural Carriers Association"
-     ],
-     "ids": [
-      "news-5642587019"
-     ],
-     "edited": true,
-     "sourced": true,
-     "auto_photo": {
-      "url": "https://www.lbrca.org.au/wp-content/uploads/2026/09/Minimalist-Newsletter-Email-Header-_20_.png",
-      "credit": "Livestock and Rural Carriers Association",
-      "alt": "Photo from Livestock and Rural Carriers Association's release: RURAL CARRIERS CALL FOR REGIONAL DIESEL RESERVES AFTER ACCC INVESTIGATION",
-      "caption": "",
-      "page": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
-      "kind": "release",
-      "license": "",
-      "license_url": "",
-      "what": "",
-      "source": "",
-      "auto": true
-     },
-     "source_links": [
-      {
-       "name": "Livestock and Rural Carriers Association",
-       "url": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
-       "kind": "original"
-      },
-      {
-       "name": "Prime Mover",
-       "url": "https://primemovermag.com.au/lbrca-calls-for-regional-diesel-reserves/",
-       "kind": "report"
-      }
-     ]
     }
    ]
   },
