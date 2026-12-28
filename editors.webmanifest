@@ -1,7 +1,7 @@
 {
   "name": "FREIGHTIX Editors",
   "short_name": "FIX Editors",
-  "description": "Review the Daily FIX and the Weekly FIX.",
+  "description": "Review the Early FIX and the Weekly FIX.",
   "start_url": "./editors",
   "scope": "./",
   "display": "standalone",
