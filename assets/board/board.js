@@ -48,10 +48,10 @@ const hint = (el, h) => { tip.innerHTML = h; tip.hidden = false; const b = el.ge
   tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, b.left + b.width / 2 - w / 2)) + 'px'; tip.style.top = (t < 80 ? b.bottom + 8 : t) + 'px'; };
 const unhint = () => { tip.hidden = true; };
 
-/* ---------- the list beside the map: worst first, one leg, or one place ---------- */
+/* ---------- the list beside the map: worst first with long closures (level 4) last, one leg, or one place ---------- */
 const list = $('#bd-list'), from = $('#bd-from'), dest = $('#bd-dest');
 let sel = null, only = null, spot = null, all = false;                           // the leg picked, the level picked, the sign picked, and "show all" on a phone
-const onLegs = l => [...new Set((l ? [l] : D.legs).flatMap(x => x.it.map(y => y[0])))].sort((a, b) => D.items[b].lv - D.items[a].lv || (D.items[b].st || 0) - (D.items[a].st || 0) || a - b);
+const onLegs = l => [...new Set((l ? [l] : D.legs).flatMap(x => x.it.map(y => y[0])))].sort((a, b) => (D.items[a].lv === 4) - (D.items[b].lv === 4) || D.items[b].lv - D.items[a].lv || (D.items[b].st || 0) - (D.items[a].st || 0) || a - b);
 const shown = () => onLegs(sel).filter(n => only === null || D.items[n].lv === only);
 const row = n => { const i = D.items[n]; return `<li><button type="button" class="bd-row bd-v${i.lv}" data-inc="${n}">${sign(i.lv)}<span><b>${esc(i.t)}</b><small>${esc([i.w, i.s].filter(Boolean).join(', '))}${i.st ? ' · ' + ago(i.st) : ''}</small></span></button></li>`; };
 const rows = a => `<ul>${a.map(row).join('')}</ul>`;
