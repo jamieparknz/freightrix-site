@@ -48,7 +48,7 @@
   function chart(s, sel) {
     var end = ms(s[s.length - 1][0]), from = end - S.range * 864e5, pts = s.filter(function (p) { return ms(p[0]) >= from; });
     if (pts.length < 2) pts = s.slice(-2);
-    var W = Math.max($('dpChart').clientWidth, 280), H = W < 520 ? 240 : W < 760 ? 300 : 400, L = 44, Rt = 12, T = 18, B = 30, lo = Infinity, hi = -Infinity;
+    var W = Math.max($('dpChart').clientWidth, 280), H = W < 520 ? 240 : W < 760 ? 260 : 300,   /* kept close to the price card's height, so the two cards line up with no empty band */ L = 44, Rt = 12, T = 18, B = 30, lo = Infinity, hi = -Infinity;
     pts.forEach(function (p) { lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); });
     var pad = Math.max((hi - lo) * 0.12, 4); lo = Math.floor((lo - pad) / 10) * 10; hi = Math.ceil((hi + pad) / 10) * 10;
     var t0 = ms(pts[0][0]), t1 = ms(pts[pts.length - 1][0]) || t0 + 1;
