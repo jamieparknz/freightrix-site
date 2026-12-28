@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url><loc>https://freightix.co/about</loc></url>
 <url><loc>https://freightix.co/advertise</loc></url>
-<url><loc>https://freightix.co/brief</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://freightix.co/brief</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/charts</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-drw</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-mgb</loc><lastmod>2026-12-29</lastmod></url>
@@ -100,7 +100,9 @@
 <url><loc>https://freightix.co/news/2026-12-24-truckie-fined-53-250-after-working-up-to-19</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-25-afma-sets-out-why-fleets-need-to-rethink-safety</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-25-christmas-tractor-and-truck-convoy-raises-more-than-2</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/news/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freightix.co/news/2026-12-29-border-force-checks-196-truck-drivers-in-national-immigration</loc><lastmod>2026-12-29</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-29</news:publication_date><news:title>Border Force checks 196 truck drivers in national immigration and compliance crackdown</news:title></news:news></url>
+<url><loc>https://freightix.co/news/2026-12-29-outback-oilfield-tipped-to-strengthen-australia-s-fuel-security</loc><lastmod>2026-12-29</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-29</news:publication_date><news:title>Outback oilfield tipped to strengthen Australia&#x27;s fuel security as exploration gathers pace</news:title></news:news></url>
+<url><loc>https://freightix.co/news/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/privacy</loc></url>
 <url><loc>https://freightix.co/soon</loc></url>
 <url><loc>https://freightix.co/weekly</loc></url>
