@@ -44,29 +44,42 @@
     }).join('');
   }
 
+  /* One colour for each price, whichever is picked: pump is blue, terminal gate is orange (checked for colour blind readers).
+     The picked price is the heavy line with the tint under it; the other is the thin line, so the gap between them shows. */
+  var INK = { pump: '#1D4ED8', tgp: '#C2410C' }, NAME = { pump: 'Pump price', tgp: 'Terminal gate price' };
+  function other() { return S.mode === 'pump' ? 'tgp' : (RR && RR.weekly[S.city] ? 'pump' : null); }
+  function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  function short(i) { var d = new Date(ms(i)); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; }
+
   var geom = null;
   function chart(s, sel) {
     var end = ms(s[s.length - 1][0]), from = end - S.range * 864e5, pts = s.filter(function (p) { return ms(p[0]) >= from; });
     if (pts.length < 2) pts = s.slice(-2);
-    var W = Math.max($('dpChart').clientWidth, 280), H = W < 520 ? 240 : W < 760 ? 260 : 300,   /* kept close to the price card's height, so the two cards line up with no empty band */ L = 44, Rt = 12, T = 18, B = 30, lo = Infinity, hi = -Infinity;
-    pts.forEach(function (p) { lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); });
+    var W = Math.max($('dpChart').clientWidth, 280), H = W < 520 ? 250 : W < 700 ? 400 : 340, L = 40, Rt = 52, T = 14, B = 30, lo = Infinity, hi = -Infinity;
+    var t0 = ms(pts[0][0]), t1 = ms(pts[pts.length - 1][0]) || t0 + 1, om = other();
+    var two = om ? series(S.city, om).filter(function (p) { var t = ms(p[0]); return t >= t0 && t <= t1; }) : [];
+    if (two.length < 2) two = [];
+    pts.concat(two).forEach(function (p) { lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); });
     var pad = Math.max((hi - lo) * 0.12, 4); lo = Math.floor((lo - pad) / 10) * 10; hi = Math.ceil((hi + pad) / 10) * 10;
-    var t0 = ms(pts[0][0]), t1 = ms(pts[pts.length - 1][0]) || t0 + 1;
     var X = function (t) { return L + (t - t0) / (t1 - t0 || 1) * (W - L - Rt); }, Y = function (v) { return T + (hi - v) / (hi - lo || 1) * (H - T - B); };
     var step = (hi - lo) <= 40 ? 10 : (hi - lo) <= 100 ? 20 : 50, g = '', v;
     for (v = Math.ceil(lo / step) * step; v <= hi; v += step) g += '<line class="g" x1="' + L + '" x2="' + (W - Rt) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/><text class="a" x="' + (L - 8) + '" y="' + (Y(v) + 5).toFixed(1) + '" text-anchor="end">' + v + '</text>';
     var n = W < 520 ? 2 : S.range <= 365 ? 4 : 3, k, xl = '';
     for (k = 0; k <= n; k++) {
       var tt = t0 + (t1 - t0) * k / n, d = new Date(tt);
-      xl += '<text class="a" x="' + X(tt).toFixed(1) + '" y="' + (H - 10) + '" text-anchor="' + (k === 0 ? 'start' : k === n ? 'end' : 'middle') + '">' + (S.range <= 365 ? d.getUTCDate() + ' ' : '') + MON[d.getUTCMonth()] + ' ' + d.getUTCFullYear() + '</text>';
+      xl += '<text class="a" x="' + X(tt).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="' + (k === 0 ? 'start' : k === n ? 'end' : 'middle') + '">' + (S.range <= 365 && W >= 520 ? d.getUTCDate() + ' ' : '') + MON[d.getUTCMonth()] + ' ' + d.getUTCFullYear() + '</text>';
     }
-    var path = 'M' + pts.map(function (p) { return X(ms(p[0])).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join('L');
-    var area = path + 'L' + X(t1).toFixed(1) + ',' + (H - B) + 'L' + X(t0).toFixed(1) + ',' + (H - B) + 'Z';
-    var dots = S.mode === 'pump' && pts.length <= 60 ? pts.map(function (p) { return '<circle class="d" cx="' + X(ms(p[0])).toFixed(1) + '" cy="' + Y(p[1]).toFixed(1) + '" r="3"/>'; }).join('') : '';
-    $('dpChart').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true"><defs><linearGradient id="dpg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00E5F0" stop-opacity=".32"/><stop offset="1" stop-color="#00E5F0" stop-opacity="0"/></linearGradient></defs>' +
-      g + xl + '<path d="' + area + '" fill="url(#dpg)"/><path class="l" d="' + path + '"/>' + dots +
-      '<g id="dpCur" style="display:none"><line class="c" y1="' + T + '" y2="' + (H - B) + '"/><circle class="p" r="7"/></g></svg><div class="dp-tip" id="dpTip" hidden></div>';
-    geom = { pts: pts, X: X, Y: Y, W: W, H: H, L: L, R: Rt };
+    var line = function (a) { return 'M' + a.map(function (p) { return X(ms(p[0])).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join('L'); };
+    var path = line(pts), area = path + 'L' + X(t1).toFixed(1) + ',' + (H - B) + 'L' + X(t0).toFixed(1) + ',' + (H - B) + 'Z';
+    /* the newest figure is written at the end of each line; two labels that would touch are moved apart */
+    var e1 = pts[pts.length - 1], y1 = Y(e1[1]), e2 = two.length ? two[two.length - 1] : null, y2 = e2 ? Y(e2[1]) : 0, x2 = e2 ? X(ms(e2[0])) : 0;
+    if (e2 && Math.abs(y1 - y2) < 16) { var mid = (y1 + y2) / 2, up = y1 <= y2 ? -8 : 8; y1 = mid + up; y2 = mid - up; }
+    var ends = '<circle class="e" cx="' + X(t1).toFixed(1) + '" cy="' + Y(e1[1]).toFixed(1) + '" r="5" fill="' + INK[S.mode] + '"/><text class="v" x="' + (X(t1) + 9).toFixed(1) + '" y="' + (y1 + 5).toFixed(1) + '">' + e1[1].toFixed(1) + '</text>' +
+      (e2 ? '<circle class="e" cx="' + x2.toFixed(1) + '" cy="' + Y(e2[1]).toFixed(1) + '" r="4" fill="' + INK[om] + '"/><text class="v2" x="' + (X(t1) + 9).toFixed(1) + '" y="' + (y2 + 5).toFixed(1) + '">' + e2[1].toFixed(1) + '</text>' : '');
+    $('dpChart').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true"><defs><linearGradient id="dpg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="' + INK[S.mode] + '" stop-opacity=".16"/><stop offset="1" stop-color="' + INK[S.mode] + '" stop-opacity="0"/></linearGradient></defs>' +
+      g + xl + '<path d="' + area + '" fill="url(#dpg)"/>' + (two.length ? '<path class="l2" stroke="' + INK[om] + '" d="' + line(two) + '"/>' : '') + '<path class="l" stroke="' + INK[S.mode] + '" d="' + path + '"/>' + ends +
+      '<g id="dpCur" style="display:none"><line class="c" y1="' + T + '" y2="' + (H - B) + '"/><circle class="p" r="6" fill="' + INK[S.mode] + '"/></g></svg><div class="dp-tip" id="dpTip" hidden></div>';
+    geom = { pts: pts, two: two, om: om, X: X, Y: Y, W: W, H: H, L: L, R: Rt };
     cursor(sel);
   }
   function cursor(p) {
@@ -78,8 +91,10 @@
     var x = geom.X(ms(p[0])), y = geom.Y(p[1]);
     cur.style.display = ''; cur.querySelector('line').setAttribute('x1', x); cur.querySelector('line').setAttribute('x2', x);
     cur.querySelector('circle').setAttribute('cx', x); cur.querySelector('circle').setAttribute('cy', y);
-    tip.hidden = false; tip.innerHTML = '<b class="num">' + p[1].toFixed(1) + '</b> c/L<span>' + (S.mode === 'pump' ? 'Week ending ' : '') + au(p[0], S.mode !== 'pump') + '</span>';
-    var pc = x / geom.W * 100; tip.style.left = Math.min(Math.max(pc, 14), 86) + '%';
+    var o = geom.two.length ? geom.two[at(geom.two, p[0], geom.om)] : null;
+    tip.hidden = false; tip.innerHTML = '<span>' + (S.mode === 'pump' ? 'Week ending ' : '') + au(p[0], S.mode !== 'pump') + '</span><b class="num">' + p[1].toFixed(1) + ' c/L</b>' +
+      (o ? '<span>' + NAME[geom.om] + ' ' + o[1].toFixed(1) + '</span>' : '');
+    var pc = x / geom.W * 100; tip.style.left = Math.min(Math.max(pc, 16), 84) + '%';
   }
   function nearest(clientX) {
     var box = $('dpChart').getBoundingClientRect(), x = (clientX - box.left) / box.width * geom.W, best = 0, bd = Infinity;
@@ -91,7 +106,7 @@
     if (cities().indexOf(S.city) < 0) S.city = 'National';
     var s = series(S.city), last = s.length - 1;
     if (last < 0) return;
-    var i = S.pick ? at(s, S.pick) : last, p = s[i], pump = S.mode === 'pump';
+    var i = S.pick ? at(s, S.pick) : last, p = s[i], pump = S.mode === 'pump', nat = S.city === 'National';
     root.setAttribute('data-mode', S.mode);
     root.querySelectorAll('.dp-seg button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-mode') === S.mode)); });
     root.querySelectorAll('#dpRange button').forEach(function (b) {
@@ -99,17 +114,42 @@
       b.hidden = r > 400 && ms(s[last][0]) - ms(s[0][0]) < 420 * 864e5;        /* no three year button when we hold a year */
     });
     chips();
-    $('dpWhere').textContent = (S.city === 'National' ? 'National average' : S.city) + (pump ? ', pump price' : ', terminal gate price');
+    $('dpWhere').textContent = (nat ? 'National average' : S.city) + (pump ? ', pump price' : ', terminal gate price');
     $('dpPrice').textContent = p[1].toFixed(1);
     var late = S.pick && pump && S.pick > s[last][0];
     $('dpWhen').textContent = pump
       ? (S.pick ? 'On ' + au(S.pick, true) + ': ' + (late ? 'that week is not published yet. Showing the average' : 'average') + ' for the week ending ' + au(p[0]) : 'Average for the week ending ' + au(p[0]))
       : (S.pick && S.pick !== p[0] ? 'On ' + au(S.pick, true) + ': the last published price, ' + au(p[0], true) : (i === last ? 'Latest price, ' : 'Price on ') + au(p[0], true));
-    var st = [[pump ? 'On the week before' : 'On the day before', i > 0 ? p[1] - s[i - 1][1] : null], ['In a month', before(s, i, 30)], ['In a year', before(s, i, 365)]];
-    $('dpStats').innerHTML = st.map(function (x, n) {
-      var v = n === 0 ? x[1] : (x[1] >= 0 ? p[1] - s[x[1]][1] : null);
-      return v === null ? '' : '<div><span>' + x[0] + '</span><b class="' + cls(v) + '">' + move(v) + '</b></div>';
+    var per = pump ? 'on the week before' : 'on the day before', d1 = i > 0 ? p[1] - s[i - 1][1] : null, im = before(s, i, 30), iy = before(s, i, 365),
+      dm = im >= 0 ? p[1] - s[im][1] : null, dy = iy >= 0 ? p[1] - s[iy][1] : null;
+    /* the heading is the move, in words; the sentence under it carries the other figures */
+    $('dpHead').textContent = d1 === null ? 'First price we hold' : cap(move(d1)) + ' ' + (pump ? 'on the week' : per);
+    $('dpStats').innerHTML = [[cap(per), d1], ['In a month', dm], ['In a year', dy]].map(function (x) {
+      return x[1] === null ? '' : '<div><span>' + x[0] + '</span><b class="' + cls(x[1]) + '">' + cap(move(x[1])) + '</b></div>';
     }).join('');
+    var who = nat ? 'The national average' : 'The ' + S.city + ' average', say;
+    if (pump) say = who + ' pump price for the week ending ' + au(p[0]) + ' was <b>' + p[1].toFixed(1) + ' c/L</b>.';
+    else say = (nat ? 'The national average terminal gate price' : 'The terminal gate price in ' + S.city) + ' on ' + au(p[0], true) + ' was <b>' + p[1].toFixed(1) + ' c/L</b>.';
+    if (!nat) { var ns = series('National'), ni = ns.length ? at(ns, p[0]) : -1, nd = ni >= 0 ? p[1] - ns[ni][1] : 0;
+      if (ni >= 0) say += ' That is ' + (Math.abs(nd) < 0.05 ? 'the same as' : '<b>' + Math.abs(nd).toFixed(1) + ' c/L ' + (nd > 0 ? 'above' : 'below') + '</b>') + ' the national average.'; }
+    if (RR && RR.weekly[S.city] && F.daily[S.city]) {            /* the gap between the two prices, each with its own date */
+      var a = RR.weekly[S.city], b = F.daily[S.city], ia = pump ? i : at(a, p[0], 'pump'), ib = pump ? at(b, a[ia][0], 'tgp') : i, gp = a[ia][1] - b[ib][1];
+      say += pump ? ' The terminal gate price, the wholesale price behind it, was ' + b[ib][1].toFixed(1) + ' c/L on ' + au(b[ib][0], true) + ': <b>' + Math.abs(gp).toFixed(1) + ' c/L ' + (gp >= 0 ? 'below' : 'above') + '</b> the pump.'
+        : ' The pump price for the week ending ' + au(a[ia][0]) + ' was ' + a[ia][1].toFixed(1) + ' c/L: <b>' + Math.abs(gp).toFixed(1) + ' c/L ' + (gp >= 0 ? 'above' : 'below') + '</b> the terminal gate.';
+    }
+    $('dpSay').innerHTML = say;
+    /* the last seven prices, newest on the right; a press holds that day */
+    var st = s.slice(Math.max(0, last - 6)), off = last - st.length + 1;
+    $('dpStripH').textContent = (pump ? 'The last ' + st.length + ' weekly averages' : 'The last ' + st.length + ' published prices') + ', c/L, with the change on the one before';
+    $('dpStrip').innerHTML = st.map(function (x, k) {
+      var j = off + k, ch = j > 0 ? x[1] - s[j - 1][1] : null, on = j === i;
+      return '<button type="button" data-day="' + x[0] + '" aria-pressed="' + on + '"' + (j === last ? ' class="new"' : '') + '><span>' + (pump ? '' : DAY[new Date(ms(x[0])).getUTCDay()] + ' ') + short(x[0]) + '</span><b class="num">' + x[1].toFixed(1) + '</b>' +
+        '<i class="' + (ch === null ? 'flat' : cls(ch)) + '">' + (ch === null ? '' : move(ch).replace(' c/L', '').replace('no change', 'same')) + '</i></button>';
+    }).join('');
+    var sb = $('dpStrip'); sb.scrollLeft = sb.scrollWidth;
+    var om = other(), os = om ? series(S.city, om) : [], oi = os.length ? at(os, p[0], om) : -1;
+    var key = function (m, pt, heavy) { return '<span><i style="background:' + INK[m] + (heavy ? '' : ';height:2px') + '"></i>' + NAME[m] + (m === 'pump' ? ', week ending ' + au(pt[0]) : ', ' + au(pt[0], true)) + ': <b>' + pt[1].toFixed(1) + ' c/L</b></span>'; };
+    $('dpLegend').innerHTML = key(S.mode, p, true) + (oi >= 0 ? key(om, os[oi], false) : '');
     chart(s, S.pick ? p : null);
     var day = $('dpDay'); day.min = s[0][0]; day.max = iso(Date.now() + 10 * 36e5); day.value = S.pick || '';
     $('dpNow').hidden = !S.pick;
@@ -125,20 +165,21 @@
         (n === 0 ? '<em>Lowest</em>' : n === rows.length - 1 && rows.length > 2 ? '<em class="hi">Highest</em>' : '') + '</span><span class="t"><i style="width:' + ((r.v - base) / (max - base) * 100).toFixed(1) + '%"></i></span>' +
         '<b class="num">' + r.v.toFixed(1) + '</b><span class="m ' + cls(r.ch) + '">' + move(r.ch).replace(' c/L', '') + '</span></button>';
     }).join('');
-    var gap = '';
-    if (RR && RR.weekly[S.city] && F.daily[S.city]) {
-      var a = RR.weekly[S.city], b = F.daily[S.city], ia = S.pick ? at(a, S.pick, 'pump') : a.length - 1, ib = at(b, a[ia][0], 'tgp');
-      var g = a[ia][1] - b[ib][1];
-      gap = (S.city === 'National' ? 'Across Australia' : 'In ' + S.city) + ', the pump price for the week ending ' + au(a[ia][0]) + ' was <b>' + Math.abs(g).toFixed(1) + ' c/L ' + (g >= 0 ? 'above' : 'below') +
-        '</b> the terminal gate price on ' + au(b[ib][0]) + ' (' + a[ia][1].toFixed(1) + ' against ' + b[ib][1].toFixed(1) + ').';
+    /* the lowest capital, against the national average on the same day, and what that is on 1,000 litres */
+    var low = '', nsr = series('National'), nk = nsr.length && rows.length ? at(nsr, rows[0].d) : -1;
+    if (nk >= 0) {
+      var df = nsr[nk][1] - rows[0].v;
+      low = '<p class="k">Lowest capital' + (S.pick ? ' on that day' : ' now') + '</p><div><button type="button" data-city="' + esc(rows[0].c) + '">' + esc(rows[0].c) + '</button><b class="num">' + rows[0].v.toFixed(1) + '<small> c/L</small></b></div>' +
+        (df >= 0.05 ? '<p class="d"><b>' + df.toFixed(1) + ' c/L under the national average</b>, which is $' + Math.round(df * 10) + ' on 1,000 litres.</p>' : '');
     }
-    $('dpGap').innerHTML = gap;
+    $('dpLow').innerHTML = low;
   }
 
   root.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b || !root.contains(b)) return;
     if (b.hasAttribute('data-mode')) { S.mode = b.getAttribute('data-mode'); draw(); }
     else if (b.hasAttribute('data-city')) { S.city = b.getAttribute('data-city'); draw(); }
+    else if (b.hasAttribute('data-day')) { S.pick = b.getAttribute('aria-pressed') === 'true' && S.pick ? null : b.getAttribute('data-day'); draw(); }
     else if (b.hasAttribute('data-r')) { S.range = +b.getAttribute('data-r'); draw(); }
     else if (b.id === 'dpNow') { S.pick = null; draw(); }
   });
