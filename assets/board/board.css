@@ -28,10 +28,13 @@
 #bd :is(button){cursor:pointer;background:none;border:0;padding:0;text-align:left}
 #bd [hidden]{display:none!important}
 #bd :focus-visible,.bd-search:focus-visible,.bd-page .menubtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
-#bd .bd-in{max-width:1204px;margin:auto;padding:1px 12px 12px}
+#bd .bd-in{max-width:1208px;margin:auto;padding:1px 12px 12px}
 #bd #bd-find{display:block;width:100%;height:48px;margin-top:12px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
-#bd .bd-ttl{border-left:8px solid var(--lime);padding-left:12px;margin:16px 0 14px}
-#bd .bd-ttl h1{font-size:46px;line-height:1.05;font-weight:700}#bd .bd-ttl p{margin-top:4px;font-size:18px}#bd .bd-ttl small{display:block;margin-top:2px;color:var(--soft);font-size:14px}
+/* The page title is the site's own: a lime label, then the heading in the condensed face at the shared size (--h1 in build.py),
+   starting on the same line down the page as the logo. */
+#bd .bd-ttl{margin:28px 0 16px}#bd .bd-kick{font-weight:600;line-height:1.2;color:var(--lime);margin-bottom:12px}
+#bd .bd-ttl h1{font:800 var(--h1)/.95 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:-.01em;text-wrap:balance}#bd .bd-ttl h1+p{margin-top:8px;font-size:18px}
+@media(max-width:1239px){#bd .bd-ttl{padding-left:16px}}@media(max-width:600px){#bd .bd-ttl{padding-left:6px;margin-top:22px}}#bd .bd-ttl small{display:block;margin-top:2px;color:var(--soft);font-size:14px}
 
 /* the panel: the alert banner, the map, the list and the No data note are one piece */
 #bd .bd-panel{--sea:#081120;--glass:#0C1833;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--sea);margin-bottom:12px}
@@ -145,7 +148,7 @@
 
 /* ------------------------------------------------------------ the phone layout */
 @media(max-width:899px){
-#bd .bd-ttl h1{font-size:32px}#bd .bd-ttl p{font-size:16px}
+#bd .bd-ttl h1+p{font-size:16px}
 #bd .bd-ban{display:grid;grid-template-columns:24px 1fr;gap:4px 10px;padding:12px 14px}#bd .bd-blind{padding:11px 14px}#bd .bd-ban div{grid-column:2}#bd .bd-ban svg{margin:0}#bd .bd-ban div+div{border:0;margin:0;padding:0}
 #bd .bd-map{height:auto;display:flex;flex-direction:column}#bd .bd-stage{position:relative;inset:auto;height:clamp(390px,104vw,520px);flex:none}#bd .bd-panel{--dock:0px}
 #bd .bd-still{top:62px;height:calc(100% - 124px)}#bd .bd-more{display:none}#bd #bd-full{display:grid}#bd :is(#bd-in,#bd-out){display:none}
