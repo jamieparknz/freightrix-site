@@ -1,4 +1,4 @@
-/* Diesel Price Updates board (20 Dec 2026). The page carries two lines of data and this file draws the board from them:
+/* Diesel Fuel Updates board (20 Dec 2026). The page carries two lines of data and this file draws the board from them:
      F  terminal gate price (wholesale), each business day:  F.daily[city] = [[YYYY-MM-DD, c/L]...]
      R  pump price (retail), AIP weekly average:             R.weekly[city] = [[week ending YYYY-MM-DD, c/L]...]
    The reader picks a price, a city, a period and, if they want, one day. Nothing is fetched and nothing is stored.

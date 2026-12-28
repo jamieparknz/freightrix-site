@@ -1,5 +1,5 @@
 /* FREIGHTIX trip fuel check.
-   Pick a lane and a truck, see the fuel bill for the run at today's diesel price and at last year's.
+   Pick a lane and a truck, see the fuel bill for the run at today's diesel fuel price and at last year's.
    Uses the same price data as the levy calculator (global F, wholesale terminal gate prices, cents a litre inc GST). */
 (function () {
   if (typeof F === 'undefined' || !F.daily) return;

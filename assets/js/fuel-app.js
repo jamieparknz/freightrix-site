@@ -95,7 +95,7 @@
     $$('input[name=pt]').forEach(r => { r.checked = r.value === S.pt; });
     $('retailBox').hidden = !retail(); setVal('nowprice', S.np);
     $('baseOr').hidden = $('baseChips').hidden = retail();          /* the date shortcuts read the wholesale series */
-    $('bpLbl').textContent = retail() ? 'Retail diesel price in your rates, a litre' : 'Diesel price in your rates, a litre';
+    $('bpLbl').textContent = retail() ? 'Retail diesel fuel price in your rates, a litre' : 'Diesel fuel price in your rates, a litre';
     $('histBox').hidden = retail();
     $('freqWarn').hidden = +S.freq !== 91;
     $$('input[name=basis]').forEach(r => { r.checked = r.value === S.basis; });
@@ -183,7 +183,7 @@
 
     const rate = +S.rate;
     $('jobOut').innerHTML = rate > 0
-      ? (r.levy >= 0 ? 'add <b>' + money(rate * r.levy) + '</b> diesel price adjustment. Charge <b>' + money(rate * (1 + r.levy)) + '</b> in total, plus GST.'
+      ? (r.levy >= 0 ? 'add <b>' + money(rate * r.levy) + '</b> diesel fuel adjustment. Charge <b>' + money(rate * (1 + r.levy)) + '</b> in total, plus GST.'
         : 'take off <b>' + money(-rate * r.levy) + '</b>. Diesel is cheaper than when you set your rates.')
       : 'Type a job price to see the adjustment in dollars.';
     $('kmOut').innerHTML = r.cpk != null
@@ -196,7 +196,7 @@
       ['Diesel in your rates, ' + (r.manual ? 'your figure' : win + ' to ' + D(bd)) + ', ' + BASIS[S.basis], cpl(r.base)],
       ['Change', (r.diff >= 0 ? '+' : '') + r.diff.toFixed(1) + ' c/L, which is ' + (r.pct >= 0 ? '+' : '') + (r.pct * 100).toFixed(2) + '%'],
       ['Fuel share of your costs', (r.weight * 100).toFixed(1) + '%'],
-      ['Diesel price adjustment = ' + (r.pct * 100).toFixed(2) + '% × ' + (r.weight * 100).toFixed(1) + '%', txt]
+      ['Diesel fuel adjustment = ' + (r.pct * 100).toFixed(2) + '% × ' + (r.weight * 100).toFixed(1) + '%', txt]
     ];
     $('workings').innerHTML = rows.map((x, i) => '<li' + (i === rows.length - 1 ? ' class="total"' : '') + '><span>' + x[0] + '</span><b>' + x[1] + '</b></li>').join('');
     let note = retail() ? 'Prices are the retail (pump) prices you entered: the price in your rates and the price you pay now. Ex GST divides each price by 1.1.'
@@ -253,7 +253,7 @@
     const vals = s.map(p => p[1]), base = r ? r.baseInc : vals[vals.length - 1];      /* no answer yet: the price line alone */
     const lo = Math.min(...vals, base), hi = Math.max(...vals, base), pad = (hi - lo) * 0.08 || 5;
     plot($('chart'), {
-      h: 230, data: s, min: lo - pad, max: hi + pad, label: 'Diesel price, ' + CITY(S.city || 'National'),
+      h: 230, data: s, min: lo - pad, max: hi + pad, label: 'Diesel fuel price, ' + CITY(S.city || 'National'),
       tick: t => t.toFixed(0) + 'c', fmt: v => v.toFixed(1) + 'c a litre',
       marks: (x, y) => '<polyline fill="none" stroke="#0A8FA3" stroke-width="2.5" stroke-linejoin="round" points="' + s.map((p, i) => x(i).toFixed(1) + ',' + y(p[1]).toFixed(1)).join(' ') + '"/>' +
         (!r ? '' : '<line x1="40" x2="100%" y1="' + y(base) + '" y2="' + y(base) + '" stroke="#5A8F00" stroke-width="2" stroke-dasharray="6 4"/>' +
@@ -266,7 +266,7 @@
     const vals = h.map(p => p[1]);
     const lo = Math.min(0, ...vals), hi = Math.max(1, ...vals), pad = (hi - lo) * 0.08;
     plot($('hist'), {
-      h: 230, data: h, min: lo - (lo < 0 ? pad : 0), max: hi + pad, label: 'Your diesel price adjustment each week over the last year',
+      h: 230, data: h, min: lo - (lo < 0 ? pad : 0), max: hi + pad, label: 'Your diesel fuel adjustment each week over the last year',
       tick: t => t + '%', fmt: v => 'adjustment ' + v.toFixed(2) + '%',
       marks: (x, y, bw) => h.map((p, i) => { const y0 = y(0), y1 = y(p[1]), w = Math.max(bw - 2, 1.5);
         return '<rect x="' + (x(i) - w / 2).toFixed(1) + '" y="' + Math.min(y0, y1).toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + Math.max(Math.abs(y0 - y1), 0.5).toFixed(1) + '" rx="1.5" fill="' + (p[1] >= 0 ? '#00A6B4' : '#6CB300') + '"/>'; }).join('')
@@ -315,7 +315,7 @@
   /* ---------- send, copy, customer letter ---------- */
   function summary() {
     if (!last) return '';
-    return 'Diesel price adjustment ' + pct(last.levy) + '. Diesel ' + last.curInc.toFixed(1) + 'c/L now vs ' + last.baseInc.toFixed(1) + 'c/L in our rates (' +
+    return 'Diesel fuel adjustment ' + pct(last.levy) + '. Diesel ' + last.curInc.toFixed(1) + 'c/L now vs ' + last.baseInc.toFixed(1) + 'c/L in our rates (' +
       (retail() ? 'retail price, ' + FREQ[S.freq] + ' review' : CITY(S.city) + ' terminal gate price, ' + FREQ[S.freq] + ' review to ' + D(calcDate())) + '), fuel ' + (last.weight * 100).toFixed(0) + '% of costs.';
   }
   let tt; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2400); }
@@ -325,7 +325,7 @@
   }
   async function share() {
     track('Levy share');
-    const data = { title: 'Diesel price adjustment ' + (last ? pct(last.levy) : ''), text: summary() + ' Check the workings:', url: shareUrl() };
+    const data = { title: 'Diesel fuel adjustment ' + (last ? pct(last.levy) : ''), text: summary() + ' Check the workings:', url: shareUrl() };
     if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
     copy(summary() + ' Check the workings: ' + shareUrl(), 'Copied. Paste it into a text or email.');
   }
@@ -345,15 +345,15 @@
     if (!el) { el = document.createElement('div'); el.className = 'fl-notice'; document.body.appendChild(el); }
     const rows = $$('#workings li').map(li => '<tr><td>' + esc(li.children[0].textContent) + '</td><td>' + esc(li.children[1].textContent) + '</td></tr>').join('');
     el.innerHTML =
-      '<div class="nh"><div><h1>Diesel price adjustment notice</h1><div class="small">Issued ' + D(new Date().toISOString().slice(0, 10)) + '</div></div><div class="biz">' + esc(biz) + '</div></div>' +
+      '<div class="nh"><div><h1>Diesel fuel adjustment notice</h1><div class="small">Issued ' + D(new Date().toISOString().slice(0, 10)) + '</div></div><div class="biz">' + esc(biz) + '</div></div>' +
       (cust ? '<p>To: <b>' + esc(cust) + '</b></p>' : '') +
-      '<p>From <b>' + (from ? D(from) : 'the next invoice') + '</b> the diesel price adjustment on our base freight rates will be:</p>' +
+      '<p>From <b>' + (from ? D(from) : 'the next invoice') + '</b> the diesel fuel adjustment on our base freight rates will be:</p>' +
       '<div class="lv">' + pct(last.levy) + '</div>' +
       '<p>' + (last.levy >= 0 ? 'It is added to the base rate on each invoice as a separate line. On a $1,000 job that is ' + money(1000 * last.levy) + ' plus GST.' : 'Diesel is below the price in our rates, so this is applied as a discount.') + '</p>' +
       '<p><b>Why</b><br>Wholesale diesel is ' + last.curInc.toFixed(1) + ' cents a litre now, against ' + last.baseInc.toFixed(1) + ' cents a litre when our rates were set. Fuel is ' + (last.weight * 100).toFixed(0) + '% of our running costs, so the adjustment recovers that share of the change.</p>' +
       '<table>' + rows + '</table>' +
       '<p class="small">' + esc($('taxNote').textContent) + ' Area: ' + CITY(S.city) + '.</p>' +
-      '<p class="small">Worked out with the FREIGHTIX diesel price adjustment calculator. Check it yourself: ' + esc(shareUrl()) + '</p>';
+      '<p class="small">Worked out with the FREIGHTIX diesel fuel adjustment calculator. Check it yourself: ' + esc(shareUrl()) + '</p>';
   }
   $('doPrint').addEventListener('click', () => { buildNotice(); $('noticeDlg').close(); track('Levy notice'); setTimeout(() => window.print(), 50); });
   document.addEventListener('click', e => {
