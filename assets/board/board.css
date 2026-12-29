@@ -89,7 +89,7 @@
 #bd .bd-box>h2 .bd-pill{margin-left:auto}#bd .bd-box>h2 :is([aria-expanded=true] .bd-pill,.bd-pill.bd-v0,.bd-pill.bd-v2){visibility:hidden}
 #bd .bd-arr{width:14px;height:14px;flex:none;transition:transform .15s}#bd [aria-expanded=true]>.bd-arr{transform:rotate(180deg)}
 #bd .bd-pill{display:inline-flex;justify-content:center;align-items:center;min-width:88px;height:24px;border-radius:12px;background:var(--k);color:var(--t);font-weight:700;font-size:14px;line-height:1;padding:0 8px;white-space:nowrap}
-#bd .bd-pill.bd-v6{box-shadow:0 0 0 2px #fff}#bd .bd-pill.bd-v1{box-shadow:inset 0 0 0 1px #C7D3DE}
+#bd .bd-w{white-space:pre}#bd .bd-pill.bd-v6{box-shadow:0 0 0 2px #fff}#bd .bd-pill.bd-v1{box-shadow:inset 0 0 0 1px #C7D3DE}
 #bd .bd-to{font-size:0}#bd .bd-to::before{content:' \2013\00a0';content:' \2013\00a0' / '';font-size:16px;white-space:pre}
 #bd h4 .bd-to::before{font-size:18px}
 #bd .bd-org{display:grid;grid-template-columns:190px 1fr 48px;border-top:1px solid var(--line)}
