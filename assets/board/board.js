@@ -29,7 +29,10 @@ const inc = (n, l, k) => { const i = D.items[n];
 const strip = l => `<div class="bd-strip" aria-hidden="true">${l.runs.map(([a, b, v]) => `<i class="bd-v${v}" style="left:${a / l.len * 100}%;width:${(b - a) / l.len * 100 + .2}%"></i>`).join('')}` +
     [...l.it].reverse().filter(x => x[1] != null).map(([n, k]) => `<s class="bd-v${D.items[n].lv}" style="left:${k / l.len * 100}%">${sign(D.items[n].lv)}</s>`).join('') +
     `<em style="left:-8px">${esc(l.a)}</em><em style="right:-10px">${esc(l.b)}</em></div>`;
-const blind = a => a.length ? `<p class="bd-gap">The ${states(a)} road authority feed did not answer at this update, so an incident there may be missing.</p>` : '';
+// A state whose own feed did not answer: say so, and say what we do have when its closures reached us another way
+const part = D.partial || {}, blind = a => { const dark = a.filter(s => !part[s]);
+  return (dark.length ? `<p class="bd-gap">The ${states(dark)} road authority feed did not answer at this update, so an incident there may be missing.</p>` : '') +
+    a.filter(s => part[s]).map(s => `<p class="bd-gap">${D.states[s]}: ${esc(part[s])} only at this update, so a crash there may be missing.</p>`).join(''); };
 const detail = (l, n) => { const alt = l.alt && D.legs.find(x => x.ids[0] === l.alt[0] && x.ids.length === 1), rest = l.it.length - n;
   const extra = [rest > 0 ? `and ${rest} more, shown on the map` : '', l.more ? `${l.more} more on city or linked roads away from this route${l.shut ? `, ${l.shut} of them closed` : ''}` : '', l.plan ? `${many(l.plan, 'planned roadwork')} on this leg` : ''].filter(Boolean);
   return `<h4>${named(l.name)} ${pill(l.lv)}</h4><p class="bd-dim">Via ${esc(l.via)}</p>${l.fr ? `<p class="bd-dim">${l.st} · Main freight: ${esc(l.fr)}</p>` : ''}${strip(l)}<div class="bd-two">` +
@@ -37,7 +40,7 @@ const detail = (l, n) => { const alt = l.alt && D.legs.find(x => x.ids[0] === l.
     extra.map(t => `<p class="bd-dim bd-gap">${t}</p>`).join('') + (alt ? `<p class="bd-gap">Other way: ${esc(l.alt[1])} ${pill(alt.lv)}</p>` : '') +
     `<p class="bd-gap"><a class="bd-ln" href="corridor/${l.ids[0]}">Everything on this leg, and email alerts</a></p><button type="button" class="bd-btn" data-map="${l.n}">Show on map</button>`; };
 const cityHtml = c => `<h4>${esc(c.name)} ${pill(c.lv)}</h4><div class="bd-two">${c.it.map(n => inc(n)).join('') || (c.blind ? '' : '<p>No unplanned incidents on major roads at the last update.</p>')}</div>` +
-  (c.blind ? '<p class="bd-gap">The road authority feed for this city did not answer at this update, so an incident may be missing.</p>' : '');
+  (c.blind ? blind([c.st]) : '');
 
 /* ---------- the sheet (phone) and the preview (web) ---------- */
 const sheet = $('#bd-sheet'), tip = $('#bd-tip'), body = $('.bd-sin', sheet), mw = $('#bd-mw');
@@ -199,7 +202,7 @@ dest.addEventListener('change', () => { if (dest.value) focus(D.legs[+dest.value
 $('#bd-find').addEventListener('input', e => search(e.target.value));
 
 // Web only: a preview and the leg lit up on the map, from the mouse or the keyboard
-const peek = b => { const l = D.legs[b.dataset.leg], i = l.it[0] && D.items[l.it[0][0]]; light(l); hint(b, `<b>${named(l.name)}</b>${i ? esc(i.t) + (i.w ? '<br>' + esc(i.w) : '') : l.blind.length ? 'No information from ' + states(l.blind) : 'No unplanned incidents reported'}`); };
+const peek = b => { const l = D.legs[b.dataset.leg], i = l.it[0] && D.items[l.it[0][0]]; light(l); hint(b, `<b>${named(l.name)}</b>${i ? esc(i.t) + (i.w ? '<br>' + esc(i.w) : '') : l.blind.length ? (l.blind.every(s => part[s]) ? 'No crash information from ' : 'No information from ') + states(l.blind) : 'No unplanned incidents reported'}`); };
 const unpeek = () => { unhint(); light(sel); };
 $$('.bd-leg', root).forEach(b => { b.addEventListener('pointerenter', e => e.pointerType === 'mouse' && web() && peek(b)); b.addEventListener('pointerleave', () => web() && unpeek());
   b.addEventListener('focus', () => web() && b.matches(':focus-visible') && peek(b)); b.addEventListener('blur', () => web() && unpeek()); });

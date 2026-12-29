@@ -96,7 +96,10 @@
     $('retailBox').hidden = !retail(); setVal('nowprice', S.np);
     $('baseOr').hidden = $('baseChips').hidden = retail();          /* the date shortcuts read the wholesale series */
     $('bpLbl').textContent = retail() ? 'Retail diesel fuel price in your rates, a litre' : 'Diesel fuel price in your rates, a litre';
-    $('histBox').hidden = retail();
+    /* The weekly history needs an answer and the wholesale series. With neither, its card is put away and the price
+       chart takes the full width, so a first visit never shows an empty box. */
+    const noHist = retail() || !last;
+    $('histBox').hidden = noHist; $('histBox').parentNode.classList.toggle('one', noHist);
     $('freqWarn').hidden = +S.freq !== 91;
     $$('input[name=basis]').forEach(r => { r.checked = r.value === S.basis; });
     $$('input[name=win]').forEach(r => { r.checked = r.value === S.win; });
@@ -212,22 +215,32 @@
   }
 
   /* ---------- charts: SVG drawn at the box's real width, with a touch/mouse scrubber ---------- */
-  function niceTicks(lo, hi, n) {
-    const raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(x => x * mag).find(x => x >= raw);
-    const t = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) t.push(+v.toFixed(6)); return t;
+  /* The axis starts and ends on a labelled line, whatever the numbers are: the step is the first of 1, 2, 5, 10 (and 2.5
+     where halves read well) times a power of ten that covers the figures in six gaps, seven once the ends are opened out. */
+  function niceStep(lo, hi, steps) {
+    const raw = Math.max(hi - lo, 1e-9) / 6, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    return (steps || [1, 2, 2.5, 5, 10]).map(x => x * mag).find(x => x >= raw - 1e-9);
   }
+  const INK = { tgp: '#C2410C', pump: '#1D4ED8' };      /* the same two colours as the price board at the top of the page */
   function plot(el, cfg) {
-    const W = Math.max(el.clientWidth, 260), H = cfg.h, padL = 40, padB = 22, padT = 8, iw = W - padL - 4, ih = H - padB - padT;
+    const W = Math.max(el.clientWidth, 260), H = cfg.h, padL = 46, padB = 26, padT = 10, iw = W - padL - 6, ih = H - padB - padT;
     const pts = cfg.data, n = pts.length;
+    const step = niceStep(cfg.min, cfg.max, cfg.steps), lo = Math.floor(cfg.min / step + 1e-9) * step, hi = Math.max(Math.ceil(cfg.max / step - 1e-9) * step, lo + step);
     const x = i => padL + (n === 1 ? iw / 2 : i / (n - 1) * iw);
-    const y = v => padT + ih - (v - cfg.min) / ((cfg.max - cfg.min) || 1) * ih;
+    const y = v => padT + ih - (v - lo) / (hi - lo) * ih;
     let g = '<svg viewBox="0 0 ' + W + ' ' + H + '" height="' + H + '" role="img" aria-label="' + cfg.label + '">';
-    niceTicks(cfg.min, cfg.max, 4).forEach(t => {
-      g += '<line x1="' + padL + '" x2="' + (W - 4) + '" y1="' + y(t) + '" y2="' + y(t) + '" stroke="' + (t === 0 ? '#9AA9B5' : '#E4EAEE') + '"/>' +
-        '<text x="' + (padL - 6) + '" y="' + (y(t) + 4) + '" font-size="12" text-anchor="end" fill="#5E7180">' + cfg.tick(t) + '</text>';
-    });
-    g += cfg.marks(x, y, iw / Math.max(n, 1));
-    [0, n - 1].forEach((i, k) => { g += '<text x="' + x(i) + '" y="' + (H - 4) + '" font-size="12" fill="#5E7180" text-anchor="' + ['start', 'end'][k] + '">' + D(pts[i][0]) + '</text>'; });
+    for (let k = 0, t = lo; t <= hi + 1e-9; k++, t = +(lo + k * step).toFixed(6)) {
+      g += '<line x1="' + padL + '" x2="' + (W - 6) + '" y1="' + y(t).toFixed(1) + '" y2="' + y(t).toFixed(1) + '" stroke="' + (t === 0 ? '#9AA9B5' : '#E4EAEE') + '"/>' +
+        '<text class="yt" x="' + (padL - 7) + '" y="' + (y(t) + 5).toFixed(1) + '" font-size="14" text-anchor="end" fill="#5E7180">' + cfg.tick(t) + '</text>';
+    }
+    g += cfg.marks(x, y, iw / Math.max(n, 1), padL, W - 6);
+    /* dates along the bottom: three on a phone, five on a wide chart, evenly spaced. The two ends carry the day; the ones
+       between are a month and a year, so they never touch. */
+    const m = Math.min(W < 520 ? 2 : 4, n - 1);
+    for (let k = 0; k <= m && n; k++) {
+      const i = m ? Math.round(k / m * (n - 1)) : 0;
+      g += '<text class="xt" x="' + x(i).toFixed(1) + '" y="' + (H - 5) + '" font-size="14" fill="#5E7180" text-anchor="' + (k === 0 ? 'start' : k === m ? 'end' : 'middle') + '">' + (k === 0 || k === m ? D(pts[i][0]) : monthYear(pts[i][0])) + '</text>';
+    }
     g += '<line class="g" x1="0" x2="0" y1="' + padT + '" y2="' + (padT + ih) + '" stroke="#0A1630" stroke-dasharray="3 3" opacity="0"/><circle class="d" r="5" fill="#0A1630" stroke="#fff" stroke-width="2" opacity="0"/></svg><div class="fl-tip"></div>';
     el.innerHTML = g;
     const svg = el.querySelector('svg'), gl = svg.querySelector('.g'), dot = svg.querySelector('.d'), tip = el.querySelector('.fl-tip');
@@ -237,8 +250,8 @@
       const p = pts[i], cx = x(i), cy = y(p[1]);
       gl.setAttribute('x1', cx); gl.setAttribute('x2', cx); gl.setAttribute('opacity', 1);
       dot.setAttribute('cx', cx); dot.setAttribute('cy', cy); dot.setAttribute('opacity', 1);
-      tip.innerHTML = D(p[0]) + '<br><b>' + cfg.fmt(p[1]) + '</b>';
-      tip.style.left = Math.max(56, Math.min(r.width - 56, cx * r.width / W)) + 'px';
+      tip.innerHTML = (cfg.when || '') + D(p[0]) + '<br><b>' + cfg.fmt(p[1]) + '</b>';
+      tip.style.left = Math.max(70, Math.min(r.width - 70, cx * r.width / W)) + 'px';
       tip.classList.add('on');
     }
     const off = () => { gl.setAttribute('opacity', 0); dot.setAttribute('opacity', 0); tip.classList.remove('on'); };
@@ -247,29 +260,52 @@
     el.onpointerleave = off;
     el.onpointerup = e => { if (e.pointerType !== 'mouse') setTimeout(off, 2000); };
   }
+  /* The pump price series for the chosen place, where the page holds one (const R, drawn by diesel-app.js too): a daily
+     average where a state feed is on, otherwise AIP's weekly average. Darwin and Hobart may have none. */
+  function pumpSeries() {
+    if (typeof R === 'undefined' || !R || !R.cities) return null;
+    const c = S.city || 'National', now = (R.now || R.latest || {})[c] || {};
+    if (now.kind === 'daily' && R.daily && R.daily[c] && R.daily[c].length > 1) return { s: R.daily[c], weekly: false };
+    const w = c === 'National' && now.method === 'weighted' && R.national_weekly ? R.national_weekly : R.weekly && R.weekly[c];
+    return w && w.length > 1 ? { s: w, weekly: true } : null;
+  }
+  /* The price chart never mixes the two prices. Terminal gate answers: the terminal gate series and the base price.
+     Retail answers: the pump series and the reader's retail base. Where no pump series is held for the place, the
+     terminal gate series is shown for reference with no base line across it, and the caption says so. */
   function drawPrice(r) {
-    let s = series();
-    if (S.range > 0) { const from = L.addMonths(latest(), -S.range); s = s.filter(p => p[0] >= from); }
-    const vals = s.map(p => p[1]), base = r ? r.baseInc : vals[vals.length - 1];      /* no answer yet: the price line alone */
-    const lo = Math.min(...vals, base), hi = Math.max(...vals, base), pad = (hi - lo) * 0.08 || 5;
+    const pump = retail() ? pumpSeries() : null, cityName = CITY(S.city || 'National');
+    let s = pump ? pump.s : series();
+    if (S.range > 0) { const from = L.addMonths(s[s.length - 1][0], -S.range); s = s.filter(p => p[0] >= from); }
+    const baseOn = !!r && (!retail() || !!pump);
+    const vals = s.map(p => p[1]), base = baseOn ? r.baseInc : vals[vals.length - 1];      /* no base line: the price line alone */
+    const lo = Math.min(...vals, base), hi = Math.max(...vals, base);      /* plot() opens the axis out to the next labelled line */
+    /* the words on the base line sit at whichever end the price line is further from it, so they are not drawn over it */
+    const q = Math.max(1, Math.round(vals.length / 4)), far = a => a.reduce((t, v) => t + Math.abs(v - base), 0) / a.length, left = far(vals.slice(0, q)) >= far(vals.slice(-q));
+    const what = pump ? 'Pump price' : 'Terminal gate price';
+    $('chartH').textContent = what + ', ';
+    $('chartHint').textContent = pump && pump.weekly ? 'Touch or hover the chart to read any week.' : 'Touch or hover the chart to read any day.';
+    $('chartSrc').textContent = (pump
+      ? 'Pump price (retail diesel), ' + (pump.weekly ? 'the average for the week ending on each date' : 'the average for each day') + ', cents a litre inc GST.'
+      : 'Terminal gate price (wholesale diesel, AIP), cents a litre inc GST' + (retail() ? ', shown for reference: no pump price series is held for ' + cityName + '. Your retail figures are not on this chart.' : '.')) +
+      (baseOn ? ' The dashed line is the price in your rates.' : '');
     plot($('chart'), {
-      h: 230, data: s, min: lo - pad, max: hi + pad, label: 'Diesel fuel price, ' + CITY(S.city || 'National'),
-      tick: t => t.toFixed(0) + 'c', fmt: v => v.toFixed(1) + 'c a litre',
-      marks: (x, y) => '<polyline fill="none" stroke="#0A8FA3" stroke-width="2.5" stroke-linejoin="round" points="' + s.map((p, i) => x(i).toFixed(1) + ',' + y(p[1]).toFixed(1)).join(' ') + '"/>' +
-        (!r ? '' : '<line x1="40" x2="100%" y1="' + y(base) + '" y2="' + y(base) + '" stroke="#5A8F00" stroke-width="2" stroke-dasharray="6 4"/>' +
-        '<text x="46" y="' + (y(base) - 7) + '" font-size="12.5" font-weight="700" fill="#3E6B00">in your rates: ' + base.toFixed(1) + 'c</text>')
+      h: $('chart').clientWidth > 700 ? 300 : 240, data: s, min: lo, max: hi, steps: [1, 2, 5, 10], label: what + ' of diesel, ' + cityName,
+      tick: t => t.toFixed(0) + 'c', fmt: v => v.toFixed(1) + 'c a litre', when: pump && pump.weekly ? 'Week ending ' : '',
+      marks: (x, y, bw, x0, x1) => '<polyline fill="none" stroke="' + INK[pump ? 'pump' : 'tgp'] + '" stroke-width="2.5" stroke-linejoin="round" points="' + s.map((p, i) => x(i).toFixed(1) + ',' + y(p[1]).toFixed(1)).join(' ') + '"/>' +
+        (!baseOn ? '' : '<line class="base" x1="' + x0 + '" x2="' + x1 + '" y1="' + y(base).toFixed(1) + '" y2="' + y(base).toFixed(1) + '" stroke="#5A8F00" stroke-width="2" stroke-dasharray="6 4"/>' +
+        '<text x="' + (left ? x0 + 6 : x1 - 6) + '" y="' + (y(base) - 7).toFixed(1) + '" text-anchor="' + (left ? 'start' : 'end') + '" font-size="14" font-weight="700" fill="#3E6B00" stroke="#fff" stroke-width="4" paint-order="stroke">In your rates: ' + base.toFixed(1) + 'c</text>')
     });
   }
   function drawHist() {
-    const h = L.history(inputs(), 52);
+    const h = retail() ? [] : L.history(inputs(), 52);
     if (!h.length) { $('hist').innerHTML = ''; return; }
     const vals = h.map(p => p[1]);
-    const lo = Math.min(0, ...vals), hi = Math.max(1, ...vals), pad = (hi - lo) * 0.08;
+    const lo = Math.min(0, ...vals), hi = Math.max(1, ...vals);
     plot($('hist'), {
-      h: 230, data: h, min: lo - (lo < 0 ? pad : 0), max: hi + pad, label: 'Your diesel fuel adjustment each week over the last year',
+      h: 240, data: h, min: lo, max: hi, label: 'Your diesel fuel adjustment each week over the last year',
       tick: t => t + '%', fmt: v => 'adjustment ' + v.toFixed(2) + '%',
       marks: (x, y, bw) => h.map((p, i) => { const y0 = y(0), y1 = y(p[1]), w = Math.max(bw - 2, 1.5);
-        return '<rect x="' + (x(i) - w / 2).toFixed(1) + '" y="' + Math.min(y0, y1).toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + Math.max(Math.abs(y0 - y1), 0.5).toFixed(1) + '" rx="1.5" fill="' + (p[1] >= 0 ? '#00A6B4' : '#6CB300') + '"/>'; }).join('')
+        return '<rect x="' + (x(i) - w / 2).toFixed(1) + '" y="' + Math.min(y0, y1).toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + Math.max(Math.abs(y0 - y1), 0.5).toFixed(1) + '" rx="1.5" fill="' + (p[1] >= 0 ? '#0A1630' : '#6CB300') + '"/>'; }).join('')
     });
   }
 

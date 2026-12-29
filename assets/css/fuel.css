@@ -100,16 +100,17 @@
 /* ---------- charts ---------- */
 .fl-charts{display:grid;gap:16px}
 .fl-chart{background:#fff;border-radius:12px;padding:18px 18px 12px;position:relative}
+.fl-chart[hidden]{display:none}
 .fl-chart h3{font-size:var(--hcard);margin-bottom:2px}
 .fl-chart .src{margin:8px 0 0}
 .fl-chart-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px}
-.fl-chart .fl-chips button{min-height:36px;padding:0 12px;font-size:13.5px}
+.fl-chart .fl-chips button{min-height:44px;padding:0 12px;font-size:14px}
 .fl-plot{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .fl-plot svg{display:block;width:100%;overflow:visible}
-.fl-tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;line-height:1.3;padding:6px 9px;border-radius:6px;white-space:nowrap;transform:translateX(-50%);opacity:0;transition:opacity .12s}
+.fl-tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:#fff;font-size:14px;line-height:1.3;padding:6px 9px;border-radius:6px;white-space:nowrap;transform:translateX(-50%);opacity:0;transition:opacity .12s}
 .fl-tip b{color:var(--lime);font-family:var(--cond);font-size:17px}
 .fl-tip.on{opacity:1}
-.fl-scrubhint{font-size:12.5px;color:var(--mute);margin:4px 0 0}
+.fl-scrubhint{font-size:14px;color:var(--mute);margin:4px 0 0}
 
 /* ---------- sticky mobile bar ---------- */
 .fl-bar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(10,22,48,.97);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;transform:translateY(110%);transition:transform .25s}
@@ -147,6 +148,10 @@ body.fl-page{padding-bottom:76px}
   .fl-top{grid-template-columns:400px minmax(0,1fr);grid-template-areas:"setup answer";gap:24px;align-items:start}
   .fl-answer{position:sticky;top:88px}
   .fl-charts{grid-template-columns:1fr 1fr;gap:24px}
+  /* One chart on its own (no answer yet, or retail answers) takes the full width. Two charts share three rows,
+     heading, plot and caption, so the two plots start and end on the same lines whatever the words around them. */
+  .fl-charts.one{grid-template-columns:1fr}
+  @supports (grid-template-rows:subgrid){.fl-charts:not(.one){grid-template-rows:auto auto auto}.fl-charts:not(.one)>.fl-chart{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}}
 }
 @media (prefers-reduced-motion:reduce){.fl-big.flash{animation:none}.fl-bar,.fl-toast{transition:none}}
 
@@ -375,7 +380,7 @@ body.fl-page{padding-bottom:92px}
 .fl-actions .fl-btn{min-height:56px;padding:0 12px;white-space:nowrap}
 @media (min-width:601px){.fl-actions{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr)}}
 .fl-bar{gap:8px}.fl-bar .fl-btn{min-height:48px;padding:0 16px;font-size:15px}
-.fl-chart-head .fl-chips button{min-width:76px;min-height:40px;justify-content:center;text-align:center}
+.fl-chart-head .fl-chips button{min-width:76px;min-height:44px;justify-content:center;text-align:center}
 
 /* ---------- Diesel Fuel Updates board (redrawn 28 Dec 2026) ----------
    One light card in the site's card style (white on the paper, hairline edge, 16px corners, soft shadow), in place of the
@@ -467,7 +472,9 @@ body.fl-page{padding-bottom:92px}
 .dp-about p{margin:0 0 18px;font-size:15px;line-height:1.55;color:#22323E;max-width:92ch}.dp-about a{color:var(--cyan-d)}
 .dp-listbox{padding:18px}
 .dp-listbox h2{font:700 var(--hcard)/1.08 var(--cond);color:var(--ink);margin:0 0 10px}
+.dp-listnote{margin:-4px 0 10px;font-size:14px;line-height:1.4;color:var(--mute)}
 .dp-list{display:grid;gap:2px}
+.dp-row .n small{display:block;margin-top:2px;font-size:14px;font-weight:500;color:var(--mute)}
 .dp-row{display:grid;grid-template-columns:minmax(96px,170px) minmax(0,1fr) 62px 84px;gap:10px;align-items:center;min-height:48px;padding:4px 10px;border:0;border-radius:10px;background:transparent;color:var(--text);font:inherit;font-size:16px;text-align:left;cursor:pointer;width:100%;transition:background .15s}
 .dp-row.on{background:var(--dp-soft)}
 @media (hover:hover){.dp-row:hover{background:var(--dp-soft)}}

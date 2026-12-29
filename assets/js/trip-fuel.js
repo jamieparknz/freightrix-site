@@ -26,8 +26,8 @@
     if (c === 'National') o.selected = true;
     city.appendChild(o);
   });
-  try { // follow the city already chosen in the levy calculator
-    var saved = JSON.parse(localStorage.getItem('fx_levy_v2') || '{}');
+  try { // follow the city already chosen in the levy calculator (fuel-app.js keeps its answers under this name)
+    var saved = JSON.parse(localStorage.getItem('fx_levy_v3') || '{}');
     if (saved.city && F.daily[saved.city]) city.value = saved.city;
   } catch (e) {}
 
@@ -61,7 +61,7 @@
     var max = Math.max(costNow, costThen) || 1;
     $('tr-b1').style.width = (costThen / max * 100) + '%';
     $('tr-b2').style.width = (costNow / max * 100) + '%';
-    $('tr-date').textContent = now[0].split('-').reverse().join('/');
+    $('tr-date').textContent = window.Levy ? window.Levy.fmtDate(now[0]) : now[0].split('-').reverse().join('/');      // 25 Dec 2026, like the rest of the page
   }
 
   $('tr-lanes').addEventListener('click', function (e) {
