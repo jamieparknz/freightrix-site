@@ -2,6 +2,181 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
+   "slug": "2026-12-30-more-than-500-000-in-fines-as-fuel-price",
+   "first_day": "2026-12-30",
+   "updated_day": "2026-12-30",
+   "versions": [
+    {
+     "day": "2026-12-30",
+     "headline": "More Than $500,000 in Fines as Fuel Price Reporting Failures Exposed",
+     "summary": "Hundreds of Australian service stations have been penalised for displaying fuel prices that do not match what motorists are actually charged at the bowser, raising questions about the accuracy of fuel price reporting systems.",
+     "who": "",
+     "when": "",
+     "story": "More than 340 fines, totalling almost $500,000, have been issued to service stations across New South Wales in 2026 following a crackdown on inaccurate fuel price reporting.\n\nThe enforcement action targets retailers listing prices on the NSW Government\u2019s FuelCheck platform that differ from the prices motorists encounter at the pump.\n\nAccording to reporting by Nine, 212 penalties were issued following in-person compliance inspections, with the remaining fines triggered by consumer complaints through the state\u2019s Bowser Busters reporting system.\n\nTwo service stations in south-west Sydney were each fined $11,000 for repeat offences, prompting increased follow-up inspections by authorities.\n\nUnder NSW regulations, fuel retailers are required to report their prices in real time, ensuring advertised prices accurately reflect the cost at the bowser.\n\nThe crackdown follows growing scrutiny of fuel price transparency, with motorists increasingly relying on government platforms and fuel comparison apps to identify the cheapest places to refuel.\n\nA national issue for fuel transparency\n\nThe issue extends beyond New South Wales.\n\nIn April 2026, a compliance blitz in South Australia resulted in nine service stations receiving fines following more than 500 inspections. Authorities identified discrepancies involving incorrect fuel prices and fuel types being listed as available when they were not.\n\nMeanwhile, Queensland requires fuel retailers to report price changes within 30 minutes of a change at the bowser.\n\nThe Australian Competition and Consumer Commission (ACCC) has also identified selling fuel at a different price to the reported price as a common form of non-compliance across state and territory fuel reporting schemes.\n\nImplications for Australia\u2019s freight industry\n\nFor Australia\u2019s transport and logistics sector, inaccurate fuel price information has implications beyond motorists paying more than expected.\n\nDiesel prices are a critical input into freight operating costs, fuel levy calculations and transport contract pricing.\n\nFreight operators increasingly rely on fuel price information to monitor market movements, assess regional operating costs and calculate appropriate fuel adjustments.\n\nWhere published prices do not accurately reflect retail conditions, the reliability of fuel intelligence becomes increasingly important.\n\nThe latest enforcement action reinforces the need for accurate, timely and independently verifiable fuel price information across Australia\u2019s national fuel market.\n\nSources: Nine News reporting, NSW Fair Trading, South Australian Consumer and Business Services, Queensland Treasury and the ACCC.",
+     "impact": "",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-7554ca3f"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-30-diesel-prices-remain-above-2-20-l-as-fuel",
+   "first_day": "2026-12-30",
+   "updated_day": "2026-12-30",
+   "versions": [
+    {
+     "day": "2026-12-30",
+     "headline": "Diesel Prices Remain Above $2.20/L as Fuel Supply Concerns Persist",
+     "summary": "Australia\u2019s diesel wholesale prices remain elevated, with the national terminal gate price sitting around 220.7 cents per litre as fuel supply security continues to attract industry attention.",
+     "who": "Fuel buyers and carriers",
+     "when": "",
+     "story": "As at 29 December, Brisbane\u2019s diesel terminal gate price (TGP) was approximately 222.9c/L, compared with 230.7c/L in Darwin and 214.2c/L in Perth.\n\nBrisbane retail diesel was averaging approximately 241.2c/L, highlighting the gap between wholesale benchmarks and prices paid at the bowser.\n\nAustralian Government reporting indicated approximately 33 days of diesel coverage as at 15 December, with 3.3 billion litres of crude oil and refined fuels scheduled to arrive over the following four weeks.\n\nFor freight operators, elevated diesel prices continue to place pressure on fleet operating costs, with regional pricing differences and fuel availability remaining important considerations for procurement and fuel levy calculations.\n\nWith Australia heavily reliant on imported petroleum products, international supply conditions and domestic fuel availability will remain important market indicators as the industry enters 2027.",
+     "impact": "",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Yahoo News Australia"
+     ],
+     "ids": [
+      "news-7970213425"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Yahoo News Australia",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWEtV3NSUkRWbkdMbkhsX25SZUZtcXJ5a0VCRlc5OXExYjA1QVNIZWdiRGZEeWxiUzhPMGY4RkYteV9FRTVyaTRtX2tYZHp6NlJQQ1pMYUc3UmxwSWR5RDhfN29Ya1EyOTQxR3ZwQ3dLd0xXMTBqQk9YREV1UFdvTUQxeVpHUHo5a0xWS3ZyQ0dCbkl0NnRVQmNHZDFoSk5TNEpvdmMwZklpNGRER05EYjVtS012Zw?oc=5",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval",
+   "first_day": "2026-12-16",
+   "updated_day": "2026-12-30",
+   "versions": [
+    {
+     "day": "2026-12-16",
+     "headline": "Janus Electric secures conditional $26.1 million funding approval for battery swap network",
+     "summary": "Janus Electric has received conditional approval for up to $26.1 million in funding from the Australian Renewable Energy Agency (ARENA) to support the development of a commercial battery-swapping network for electric heavy vehicles.",
+     "who": "Linehaul fleets on the Melbourne to Newcastle corridor",
+     "when": "",
+     "story": "The proposed $60.4 million project would establish a network of battery-swapping facilities along the Melbourne\u2013Newcastle freight corridor, targeting one of the key challenges facing electric truck adoption: vehicle downtime associated with charging.\n\nThe technology is designed to allow compatible electric trucks to exchange depleted battery packs for fully charged units, rather than waiting for conventional charging. Reported swap times are as short as four minutes, potentially allowing operators to maintain schedules more comparable with conventional diesel vehicles.\n\nJanus Electric announced the conditional funding approval through an ASX announcement, with Big Rigs and other transport industry publications reporting the development.\n\nThe proposed network represents a further step towards commercialising battery-swapping technology in Australia's heavy vehicle sector. If delivered, it could provide an alternative to depot-based charging and help address range and turnaround-time concerns for operators undertaking longer-distance freight movements.\n\nHowever, the funding remains conditional, and construction commencement dates have not yet been announced. The project will depend on satisfying ARENA's funding requirements and progressing the necessary infrastructure development.",
+     "impact": "Battery swapping could change the economics of electric truck operations, particularly for high-utilisation fleets where vehicle downtime directly affects productivity. A commercial network connecting Melbourne and Newcastle would be an important test of whether the technology can operate at scale across Australia's freight network. The key questions for operators will be infrastructure availability, swap costs, vehicle compatibility and the commercial viability of transitioning fleets away from diesel.",
+     "topic": "Trucks and technology",
+     "outlets": 3,
+     "verified": true,
+     "sources": [
+      "Prime Mover"
+     ],
+     "ids": [
+      "news-1565771485"
+     ],
+     "edited": true,
+     "sourced": true,
+     "source_links": [
+      {
+       "name": "Prime Mover",
+       "url": "https://primemovermag.com.au/janus-electric-secures-conditional-26-1m-arena-backing/",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-30",
+     "headline": "Janus Electric Grounds Converted Trucks Nationwide Following Battery Fire at Sydney Charging Station",
+     "summary": "Janus Electric has instructed customers across Australia to stop operating its converted electric trucks following a battery fire at its Moorebank charging station in Sydney, raising fresh questions about fleet safety and the rollout of electric heavy vehicle infrastructure.",
+     "who": "Operators of Janus converted electric trucks, and users of its battery swap stations",
+     "when": "Now",
+     "story": "Janus Electric Holdings (ASX: JNS) announced a precautionary nationwide stand-down on Tuesday after a fire involving an early-generation battery pack at its Moorebank facility on Sunday, 27 December.\n\nThe incident also affected a truck parked alongside the charging station. Emergency services extinguished the fire, with no injuries reported.\n\nIn an announcement to the Australian Securities Exchange (ASX), Janus said the cause of the incident had not yet been established, although preliminary information pointed towards an older battery pack.\n\nThe company is appointing an independent expert to investigate the incident and has notified the relevant authorities.\n\nNationwide truck stand-down\n\nAs a precaution, Janus has instructed Australian customers to:\n\n* Stop operating Janus-converted electric trucks.\n\n* Suspend battery charging activities.\n\n* Stop swapping battery packs.\n\nThe restrictions will remain in place until all legacy Janus batteries have been replaced.\n\nJanus has ordered replacement batteries from Electrovaya, EVE and Microvast, with deliveries expected during the March quarter of 2027.\n\nThe older battery packs carry a book value of approximately $2 million. The company is assessing potential asset write-downs, replacement and clean-up expenses, customer arrangements and insurance implications.\n\nMarket reacts to safety announcement\n\nJanus shares experienced a significant decline following the announcement.\n\nAccording to Truck & Bus News, shares fell from 48 cents at the market open to 34 cents at the close, representing a decline of approximately 29 per cent.\n\nThe Daily Telegraph reported that approximately $28 million was wiped from the company\u2019s market value.\n\nQuestions over Australia\u2019s battery-swap corridor\n\nThe incident comes just days after the Australian Renewable Energy Agency (ARENA) conditionally approved $26.1 million in funding towards a proposed $60.4 million battery-swap corridor between Melbourne and Newcastle.\n\nThe approximately 1,030-kilometre project is intended to expand battery-swapping infrastructure for electric heavy vehicles, building on the existing Moorebank facility.\n\nHowever, ARENA has confirmed that no funding has yet been transferred, with payments dependent on the achievement of project milestones.\n\nAn ARENA spokesperson also confirmed that the battery involved in the Moorebank fire will not be used in the ARENA-funded project.\n\nThe incident has prompted calls from Opposition transport spokeswoman Bridget McKenzie for an immediate pause on the proposed funding.\n\nA spokesperson for Climate Change and Energy Minister Chris Bowen said the Government welcomed the independent investigation and supported ARENA\u2019s grant assessment processes.\n\nPrevious incidents and US expansion\n\nThe latest fire follows two previously reported incidents involving Janus electric trucks.\n\nTruck & Bus News reported that one incident destroyed a converted Kenworth hauling a concrete tanker near Melbourne\u2019s West Gate Bridge in November 2023. Another fire occurred at Janus\u2019 Berkeley Vale facility on the NSW Central Coast in March 2024.\n\nJanus told shareholders in August that it had converted 28 trucks.\n\nDespite the Australian stand-down, the company intends to continue its staged rollout in the United States following additional safety checks. Its US trucks use Electrovaya batteries rather than the older Janus-assembled battery packs involved in the Australian fleet.\n\nWhat it means for Australia\u2019s freight industry\n\nThe incident presents a significant challenge for the emerging electric heavy vehicle market, particularly as Australia looks to accelerate the transition towards lower-emission freight operations.\n\nFor fleet operators considering electric truck conversions, battery-swapping technology and alternative propulsion systems, vehicle availability, battery reliability and infrastructure safety remain critical commercial considerations.\n\nThe proposed Melbourne\u2013Newcastle corridor represents a substantial investment in Australia\u2019s future freight infrastructure. Its progression will now attract additional attention as the independent investigation determines the cause of the Moorebank fire.\n\nFor Janus, the immediate priority will be establishing the cause, replacing legacy battery packs and restoring customer confidence before its Australian fleet can return to service.",
+     "impact": "",
+     "topic": "Trucks and technology",
+     "outlets": 9,
+     "verified": true,
+     "sources": [
+      "Around Prague"
+     ],
+     "ids": [
+      "news-8838825961"
+     ],
+     "edited": true,
+     "sourced": true,
+     "source_links": [
+      {
+       "name": "Around Prague",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDd5QVV6M0h2R0pWZmRUN1VObFJPOVVJRHJjWnFvMmt5LTI4OC15MlpfWkl3d1VpaDdkLTZMNEFTMjVuVmM3WVNUV1AxUnZzaUJzTkJNZ2pjWTVzWEpLalVoeXRQNmZEYVJyeXRYdEVvWktsbzM3NFJEQVE2ckIwU1U2d0RWbU8tVU9UdkU4bGc4TVpaSTdWSXVOeXpsUnFqcjNTa3V2anpzUzFDOHNHb1JLVndIbzFfWWtLMVhB?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "Proactive financial news",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeVhGWFBEY2xtT1hKM2J6S3AtdEFoQWV0OXRXaHM0LWtRbTZ0WHZ2OVF3TWphNUtOdUFHX0Q3Q0NHVEg4clloYjJ1R2hhRVNoNllMelJoMGMyWlY3S2pjWlM2dmZseVdJR0pfZFhWY3d1amw5UWpST210V19YY0hYVkxrdFNBaV9mSTA1TnVYRjFGNFFtS3Q4eFlqdkUxRFBNUzFDYjlBMVVyb08tQi1DTGdJa3JWYW9hT3hSaWhULWl1WUJ6ZnVBRVF5LU1sTmdHZS1COGpiajB4SEJZdW50ZmF4OXFST29J?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "www.marketscreener.com",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVWM0MUJxdlIyNF9QOU53azVOXzJ1czZaOVdrb0xFR3Vic1d5d2REWVNXS3BCVnFUYU54MnJpWlZzVVlQWEFWS3VOTlVJTnJ5QlF1MEVlYW5CNHUxajJHV0JGSmhvejJXUG1BLUFBZkp3aS1pYkV6NG1WaFZWdXNLWG1MYmFQUEZBTFJVY0dtUV90dUdULXpyTzNIYmtOenV2MEc1OWxodDF4NDBjcFRUbW9IcU1BZV92NlNkNTY4VWNURnh3LXVMbHhwa0FEeXJ6U2VWMXMtdkg3eThBYTBTMA?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "Truck & Bus News",
+       "url": "https://www.truckandbus.net.au/youre-fired-again-electric-truck-maker-janus-in-the-wars-again-after-serious-fire-on-boxing-day/",
+       "kind": "report"
+      },
+      {
+       "name": "The Australian",
+       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPa20tM2d6cTk5U2VpV0Nud0lNemgzcmJ2Y3RPWXRjRUVsUU4tLXpPUXZtQ201Qm5odWJ1Y3BXTHNXWmtLZTVDLXp1WE9BR2dhdWxzYkJnUWVzdEFKXzdQSEY3R080YVdJbEdVSkxIMTNGeDFVMmVxMG5YU21kekNtVnJWekNnYnk2OVV1bEwxMW8xOS1ER0x1RHVNTFNmZVBSTzd0ZDZHenpFZHI3N1F5SmNldGZfQWJjdF9YYU9iZ0JIUmFfczB0R2dlbzB2dWh4eHhpWVdhZ3RiR29JX2tzekZnbXFDQzdHTUxmelR2ZnVXU2RiX3dUTWdxREhhc2dWeVpEOElpaUlIdkRnMTJkZWw1VC1GcVpyTzJlWFZDcy1VMEZNMVpvemJDYXE?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "The Daily Telegraph",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOVZmSGUzNWphakF4bWpia05fQURrZVAtNm9KaGJFWUdjcjIwYk1jOUZKOHZvRkdqRjNCWFY4Xy1jdm9fZjlOOXFOX2VaM0ZVM0cta01CbUdZU1oyZWtJbTFOd2paQTl5b3pBNXdTZDhIU2FLZlVfUVFXS0ZXS1N5OXJlc2o5TWFqcF9oQnRORzN2OHFWZVp1OXZyRXZTdmZQMjktcUo4NU9yQjRQNm5rb0xCUDgxb2MxcE42Zl9jcXFhSEE0VGxIcWg5UXFxREJrdkJURFFNVGxuMXNwSF9ISmFmTzhhS3NMOHlrR2FyTDdFdw?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "Australian Financial Review",
+       "url": "https://www.afr.com/companies/transport/ev-company-janus-pulls-trucks-off-the-road-after-thermal-event-20261229-p61p89",
+       "kind": "report"
+      },
+      {
+       "name": "swikblog.com",
+       "url": "https://swikblog.com/janus-electric-battery-fire-australia/",
+       "kind": "report"
+      },
+      {
+       "name": "aroundprague.cz",
+       "url": "https://aroundprague.cz/en/news/technology/janus-electric-parks-its-converted-trucks-after-a-sydney-charging-station-fire",
+       "kind": "report"
+      },
+      {
+       "name": "au.finance.yahoo.com",
+       "url": "https://au.finance.yahoo.com/news/janus-electric-stands-down-australian-233700451.html",
+       "kind": "report"
+      },
+      {
+       "name": "kalkine.com.au",
+       "url": "https://kalkine.com.au/news/announcements/janus-electric-stands-down-australian-trucks-after-moorebank-thermal-event-and-fire",
+       "kind": "report"
+      },
+      {
+       "name": "themercury.com.au",
+       "url": "https://www.themercury.com.au/business/battery-blaze-grounds-ev-truck-fleet-28m-wiped-off-shares/news-story/b703b17f229459f07620501dcaa841d2",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "2026-12-29-outback-oilfield-tipped-to-strengthen-australia-s-fuel-security",
    "first_day": "2026-12-29",
    "updated_day": "2026-12-29",
@@ -2773,40 +2948,6 @@
       },
       "at": "2026-12-16T08:09+00:00"
      }
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval",
-   "first_day": "2026-12-16",
-   "updated_day": "2026-12-16",
-   "versions": [
-    {
-     "day": "2026-12-16",
-     "headline": "Janus Electric secures conditional $26.1 million funding approval for battery swap network",
-     "summary": "Janus Electric has received conditional approval for up to $26.1 million in funding from the Australian Renewable Energy Agency (ARENA) to support the development of a commercial battery-swapping network for electric heavy vehicles.",
-     "who": "Linehaul fleets on the Melbourne to Newcastle corridor",
-     "when": "",
-     "story": "The proposed $60.4 million project would establish a network of battery-swapping facilities along the Melbourne\u2013Newcastle freight corridor, targeting one of the key challenges facing electric truck adoption: vehicle downtime associated with charging.\n\nThe technology is designed to allow compatible electric trucks to exchange depleted battery packs for fully charged units, rather than waiting for conventional charging. Reported swap times are as short as four minutes, potentially allowing operators to maintain schedules more comparable with conventional diesel vehicles.\n\nJanus Electric announced the conditional funding approval through an ASX announcement, with Big Rigs and other transport industry publications reporting the development.\n\nThe proposed network represents a further step towards commercialising battery-swapping technology in Australia's heavy vehicle sector. If delivered, it could provide an alternative to depot-based charging and help address range and turnaround-time concerns for operators undertaking longer-distance freight movements.\n\nHowever, the funding remains conditional, and construction commencement dates have not yet been announced. The project will depend on satisfying ARENA's funding requirements and progressing the necessary infrastructure development.",
-     "impact": "Battery swapping could change the economics of electric truck operations, particularly for high-utilisation fleets where vehicle downtime directly affects productivity. A commercial network connecting Melbourne and Newcastle would be an important test of whether the technology can operate at scale across Australia's freight network. The key questions for operators will be infrastructure availability, swap costs, vehicle compatibility and the commercial viability of transitioning fleets away from diesel.",
-     "topic": "Trucks and technology",
-     "outlets": 3,
-     "verified": true,
-     "sources": [
-      "Prime Mover"
-     ],
-     "ids": [
-      "news-1565771485"
-     ],
-     "edited": true,
-     "sourced": true,
-     "source_links": [
-      {
-       "name": "Prime Mover",
-       "url": "https://primemovermag.com.au/janus-electric-secures-conditional-26-1m-arena-backing/",
-       "kind": "report"
-      }
-     ]
     }
    ]
   },

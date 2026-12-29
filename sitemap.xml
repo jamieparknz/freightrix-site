@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url><loc>https://freightix.co/about</loc></url>
 <url><loc>https://freightix.co/advertise</loc></url>
-<url><loc>https://freightix.co/brief</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/brief</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/charts</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-drw</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-mgb</loc><lastmod>2026-12-30</lastmod></url>
@@ -33,17 +33,17 @@
 <url><loc>https://freightix.co/corridor/tas</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/credits</loc></url>
 <url><loc>https://freightix.co/data</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://freightix.co/diesel/adelaide</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/diesel/brisbane</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/diesel/darwin</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/diesel/hobart</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/diesel/melbourne</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/diesel/perth</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://freightix.co/diesel/sydney</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freightix.co/diesel/adelaide</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/diesel/brisbane</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/diesel/darwin</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/diesel/hobart</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/diesel/melbourne</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/diesel/perth</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/diesel/sydney</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/downloads</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/esg</loc></url>
 <url><loc>https://freightix.co/feedback</loc></url>
-<url><loc>https://freightix.co/fuel</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://freightix.co/fuel</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/incidents</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/linehaul</loc><lastmod>2026-12-30</lastmod></url>
@@ -77,7 +77,7 @@
 <url><loc>https://freightix.co/news/2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-15-hvia-wants-employer-views-on-automotive-manufacturing-training</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-15-woolworths-counts-180m-sales-hit-as-freight-disruption-threatens</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://freightix.co/news/2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://freightix.co/news/2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-16-maitland-westbound-overpass-moves-to-contractor-search</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-16-melbourne-truckies-warned-of-90-minute-west-gate-bridge</loc><lastmod>2026-12-16</lastmod></url>
@@ -102,7 +102,9 @@
 <url><loc>https://freightix.co/news/2026-12-25-christmas-tractor-and-truck-convoy-raises-more-than-2</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-29-border-force-checks-196-truck-drivers-in-national-immigration</loc><lastmod>2026-12-29</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-29</news:publication_date><news:title>Border Force checks 196 truck drivers in national immigration and compliance crackdown</news:title></news:news></url>
 <url><loc>https://freightix.co/news/2026-12-29-outback-oilfield-tipped-to-strengthen-australia-s-fuel-security</loc><lastmod>2026-12-29</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-29</news:publication_date><news:title>Outback oilfield tipped to strengthen Australia&#x27;s fuel security as exploration gathers pace</news:title></news:news></url>
-<url><loc>https://freightix.co/news/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://freightix.co/news/2026-12-30-diesel-prices-remain-above-2-20-l-as-fuel</loc><lastmod>2026-12-30</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-30</news:publication_date><news:title>Diesel Prices Remain Above $2.20/L as Fuel Supply Concerns Persist</news:title></news:news></url>
+<url><loc>https://freightix.co/news/2026-12-30-more-than-500-000-in-fines-as-fuel-price</loc><lastmod>2026-12-30</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-30</news:publication_date><news:title>More Than $500,000 in Fines as Fuel Price Reporting Failures Exposed</news:title></news:news></url>
+<url><loc>https://freightix.co/news/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://freightix.co/privacy</loc></url>
 <url><loc>https://freightix.co/soon</loc></url>
 <url><loc>https://freightix.co/weekly</loc></url>
