@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url><loc>https://freightix.co/about</loc></url>
 <url><loc>https://freightix.co/advertise</loc></url>
-<url><loc>https://freightix.co/brief</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://freightix.co/brief</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://freightix.co/charts</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-drw</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-mgb</loc><lastmod>2026-12-31</lastmod></url>
@@ -67,7 +67,7 @@
 <url><loc>https://freightix.co/news/2026-12-10-5-2-million-for-13-heavy-vehicle-safety-projects</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-10-nhvr-urges-operators-to-prepare-for-storms-floods-and</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-10-singleton-bypass-open-old-permits-cover-the-new-england</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://freightix.co/news/2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://freightix.co/news/2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-11-natroad-tells-inquiry-road-freight-needs-help-to-adopt</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-11-woolworths-cyber-outage-creates-wider-pressure-across-grocery-supply</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-14-accc-closes-diesel-supply-probe-but-keeps-watching-the</loc><lastmod>2026-12-14</lastmod></url>
@@ -77,7 +77,7 @@
 <url><loc>https://freightix.co/news/2026-12-15-abercrombie-bridge-restricted-to-23-tonnes-forcing-heavy-vehicle</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-15-hvia-wants-employer-views-on-automotive-manufacturing-training</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-15-woolworths-counts-180m-sales-hit-as-freight-disruption-threatens</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://freightix.co/news/2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://freightix.co/news/2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-16-lbrca-renews-calls-for-regional-diesel-reserves-and-priority</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-16-maitland-westbound-overpass-moves-to-contractor-search</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-16-melbourne-truckies-warned-of-90-minute-west-gate-bridge</loc><lastmod>2026-12-16</lastmod></url>
@@ -104,7 +104,9 @@
 <url><loc>https://freightix.co/news/2026-12-29-outback-oilfield-tipped-to-strengthen-australia-s-fuel-security</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://freightix.co/news/2026-12-30-diesel-prices-remain-above-2-20-l-as-fuel</loc><lastmod>2026-12-30</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-30</news:publication_date><news:title>Diesel Prices Remain Above $2.20/L as Fuel Supply Concerns Persist</news:title></news:news></url>
 <url><loc>https://freightix.co/news/2026-12-30-more-than-500-000-in-fines-as-fuel-price</loc><lastmod>2026-12-30</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-30</news:publication_date><news:title>More Than $500,000 in Fines as Fuel Price Reporting Failures Exposed</news:title></news:news></url>
-<url><loc>https://freightix.co/news/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://freightix.co/news/2026-12-31-australasian-railway-association-reviews-2026-for-the-rail-industry</loc><lastmod>2026-12-31</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-31</news:publication_date><news:title>Australasian Railway Association reviews 2026 for the rail industry</news:title></news:news></url>
+<url><loc>https://freightix.co/news/2026-12-31-volvo-explains-how-electric-truck-safety-systems-can-cut</loc><lastmod>2026-12-31</lastmod><news:news><news:publication><news:name>FREIGHTIX</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-31</news:publication_date><news:title>Volvo explains how electric truck safety systems can cut drive power</news:title></news:news></url>
+<url><loc>https://freightix.co/news/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://freightix.co/privacy</loc></url>
 <url><loc>https://freightix.co/soon</loc></url>
 <url><loc>https://freightix.co/weekly</loc></url>

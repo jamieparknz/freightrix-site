@@ -2,58 +2,58 @@
  "about": "FREIGHTIX story archive. Written by website-v4/build.py; read by network-watch/stories.py.",
  "stories": [
   {
-   "slug": "2026-12-30-more-than-500-000-in-fines-as-fuel-price",
-   "first_day": "2026-12-30",
-   "updated_day": "2026-12-30",
+   "slug": "2026-12-31-volvo-explains-how-electric-truck-safety-systems-can-cut",
+   "first_day": "2026-12-31",
+   "updated_day": "2026-12-31",
    "versions": [
     {
-     "day": "2026-12-30",
-     "headline": "More Than $500,000 in Fines as Fuel Price Reporting Failures Exposed",
-     "summary": "Hundreds of Australian service stations have been penalised for displaying fuel prices that do not match what motorists are actually charged at the bowser, raising questions about the accuracy of fuel price reporting systems.",
+     "day": "2026-12-31",
+     "headline": "Volvo explains how electric truck safety systems can cut drive power",
+     "summary": "Volvo Group Australia has outlined how electrical protection systems on its electric trucks can automatically disconnect traction power when a fault is detected, leaving the vehicle unable to continue under its own power.",
      "who": "",
      "when": "",
-     "story": "More than 340 fines, totalling almost $500,000, have been issued to service stations across New South Wales in 2026 following a crackdown on inaccurate fuel price reporting.\n\nThe enforcement action targets retailers listing prices on the NSW Government\u2019s FuelCheck platform that differ from the prices motorists encounter at the pump.\n\nAccording to reporting by Nine, 212 penalties were issued following in-person compliance inspections, with the remaining fines triggered by consumer complaints through the state\u2019s Bowser Busters reporting system.\n\nTwo service stations in south-west Sydney were each fined $11,000 for repeat offences, prompting increased follow-up inspections by authorities.\n\nUnder NSW regulations, fuel retailers are required to report their prices in real time, ensuring advertised prices accurately reflect the cost at the bowser.\n\nThe crackdown follows growing scrutiny of fuel price transparency, with motorists increasingly relying on government platforms and fuel comparison apps to identify the cheapest places to refuel.\n\nA national issue for fuel transparency\n\nThe issue extends beyond New South Wales.\n\nIn April 2026, a compliance blitz in South Australia resulted in nine service stations receiving fines following more than 500 inspections. Authorities identified discrepancies involving incorrect fuel prices and fuel types being listed as available when they were not.\n\nMeanwhile, Queensland requires fuel retailers to report price changes within 30 minutes of a change at the bowser.\n\nThe Australian Competition and Consumer Commission (ACCC) has also identified selling fuel at a different price to the reported price as a common form of non-compliance across state and territory fuel reporting schemes.\n\nImplications for Australia\u2019s freight industry\n\nFor Australia\u2019s transport and logistics sector, inaccurate fuel price information has implications beyond motorists paying more than expected.\n\nDiesel prices are a critical input into freight operating costs, fuel levy calculations and transport contract pricing.\n\nFreight operators increasingly rely on fuel price information to monitor market movements, assess regional operating costs and calculate appropriate fuel adjustments.\n\nWhere published prices do not accurately reflect retail conditions, the reliability of fuel intelligence becomes increasingly important.\n\nThe latest enforcement action reinforces the need for accurate, timely and independently verifiable fuel price information across Australia\u2019s national fuel market.\n\nSources: Nine News reporting, NSW Fair Trading, South Australian Consumer and Business Services, Queensland Treasury and the ACCC.",
+     "story": "Speaking at the Australian Trucking Association's Technology and Maintenance Conference in October 2026, Volvo Group Australia's Customer Support Manager, Michael Gomersall, explained two systems designed to identify potential electrical faults.\n\nThe first monitors the high-voltage circuit connections. If a connector begins to separate, the system detects the change and triggers a shutdown of the drive motors.\n\nThe second monitors electrical resistance between the high-voltage system and the vehicle chassis. A reduction in resistance can indicate damaged insulation or an electrical fault.\n\nWhile both systems protect the vehicle, identifying the underlying problem can present challenges for technicians, particularly when faults occur intermittently.\n\nGomersall highlighted the example of a truck shutting down after operating in wet conditions. Once the affected area dries, electrical readings may return to normal, making the fault difficult to reproduce during workshop inspections.\n\nHe stressed the importance of driver feedback in the diagnostic process, with dashboard warnings, weather conditions, vehicle activity and the timing of the fault all helping technicians identify the cause.\n\nThe explanation comes amid increased attention on electric truck safety in Australia.\n\nFreightIX yesterday reported on Janus Electric's nationwide stand-down of its converted electric truck fleet following a battery fire at its Moorebank charging facility.\n\nThe incident highlighted the importance of electrical protection, battery monitoring and fault detection as electric heavy vehicles become more established in Australia's freight industry.\n\nWhile the Volvo and Janus situations involve different technologies and circumstances, both demonstrate the importance of managing electrical risks in the transition to electric heavy vehicles.",
      "impact": "",
-     "topic": "Fuel and costs",
+     "topic": "Trucks and technology",
      "outlets": 1,
      "verified": true,
      "sources": [
       "Industry report"
      ],
      "ids": [
-      "editor-7554ca3f"
+      "news-9557155768"
      ],
      "edited": true
     }
    ]
   },
   {
-   "slug": "2026-12-30-diesel-prices-remain-above-2-20-l-as-fuel",
-   "first_day": "2026-12-30",
-   "updated_day": "2026-12-30",
+   "slug": "2026-12-31-australasian-railway-association-reviews-2026-for-the-rail-industry",
+   "first_day": "2026-12-31",
+   "updated_day": "2026-12-31",
    "versions": [
     {
-     "day": "2026-12-30",
-     "headline": "Diesel Prices Remain Above $2.20/L as Fuel Supply Concerns Persist",
-     "summary": "Australia\u2019s diesel wholesale prices remain elevated, with the national terminal gate price sitting around 220.7 cents per litre as fuel supply security continues to attract industry attention.",
-     "who": "Fuel buyers and carriers",
+     "day": "2026-12-31",
+     "headline": "Australasian Railway Association reviews 2026 for the rail industry",
+     "summary": "The Australasian Railway Association (ARA) has highlighted a year of major infrastructure investment, freight reforms and industry development across Australia and New Zealand, while identifying key priorities for 2027.",
+     "who": "Rail industry",
      "when": "",
-     "story": "As at 29 December, Brisbane\u2019s diesel terminal gate price (TGP) was approximately 222.9c/L, compared with 230.7c/L in Darwin and 214.2c/L in Perth.\n\nBrisbane retail diesel was averaging approximately 241.2c/L, highlighting the gap between wholesale benchmarks and prices paid at the bowser.\n\nAustralian Government reporting indicated approximately 33 days of diesel coverage as at 15 December, with 3.3 billion litres of crude oil and refined fuels scheduled to arrive over the following four weeks.\n\nFor freight operators, elevated diesel prices continue to place pressure on fleet operating costs, with regional pricing differences and fuel availability remaining important considerations for procurement and fuel levy calculations.\n\nWith Australia heavily reliant on imported petroleum products, international supply conditions and domestic fuel availability will remain important market indicators as the industry enters 2027.",
+     "story": "In a year-end review published by Rail Express, ARA Chief Executive Caroline Wilkie pointed to major project milestones, including the opening of Auckland\u2019s City Rail Link and Sydney Metro Southwest, alongside continued progress on Queensland\u2019s Cross River Rail and Melbourne\u2019s Suburban Rail Loop East.\n\nRail freight also featured prominently, with the Federal Government committing an additional $1.8 billion to the Australian Rail Track Corporation and launching the $55 million Transport Resilience and Capacity Kickstart (TRACK) program.\n\nQueensland\u2019s Freight Delivery Plan and Victoria\u2019s Rail Freight Plan were also identified as important steps towards improving freight efficiency and encouraging greater use of rail.\n\nThe ARA said maintaining investment, improving national rail standards, strengthening freight networks and addressing workforce capability will remain critical priorities as the industry moves into 2027.",
      "impact": "",
-     "topic": "Fuel and costs",
+     "topic": "Rules and regulation",
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Yahoo News Australia"
+      "Rail Express"
      ],
      "ids": [
-      "news-7970213425"
+      "news-6150503225"
      ],
      "edited": true,
      "source_links": [
       {
-       "name": "Yahoo News Australia",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWEtV3NSUkRWbkdMbkhsX25SZUZtcXJ5a0VCRlc5OXExYjA1QVNIZWdiRGZEeWxiUzhPMGY4RkYteV9FRTVyaTRtX2tYZHp6NlJQQ1pMYUc3UmxwSWR5RDhfN29Ya1EyOTQxR3ZwQ3dLd0xXMTBqQk9YREV1UFdvTUQxeVpHUHo5a0xWS3ZyQ0dCbkl0NnRVQmNHZDFoSk5TNEpvdmMwZklpNGRER05EYjVtS012Zw?oc=5",
+       "name": "Rail Express",
+       "url": "https://www.railexpress.com.au/a-year-of-progress-for-the-rail-industry/",
        "kind": "report"
       }
      ]
@@ -63,7 +63,7 @@
   {
    "slug": "2026-12-16-janus-electric-secures-conditional-26-1-million-funding-approval",
    "first_day": "2026-12-16",
-   "updated_day": "2026-12-30",
+   "updated_day": "2026-12-31",
    "versions": [
     {
      "day": "2026-12-16",
@@ -170,6 +170,182 @@
       {
        "name": "themercury.com.au",
        "url": "https://www.themercury.com.au/business/battery-blaze-grounds-ev-truck-fleet-28m-wiped-off-shares/news-story/b703b17f229459f07620501dcaa841d2",
+       "kind": "report"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-31",
+     "headline": "Janus Electric stands down all Australian electric trucks after Moorebank fire",
+     "summary": "Janus Electric\u2019s Australian operations could remain suspended for several months, with the company confirming all legacy battery packs must be replaced before its electric trucks and charging stations can return to service.",
+     "who": "Janus Electric customers and operators of its converted electric trucks",
+     "when": "Now",
+     "story": "Replacement batteries are expected from Electrovaya, EVE and Microvast, with deliveries reportedly scheduled for January to March 2027.\n\nThe company says older-generation batteries represent a small proportion of its Australian fleet, carrying an estimated book value of approximately $2 million.\n\nThe development also raises questions around Janus\u2019s proposed Melbourne-to-Newcastle battery-swapping corridor, which has received conditional Australian Renewable Energy Agency (ARENA) funding approval of up to $26.1 million. ARENA has confirmed no funding has yet been transferred.\n\nOpposition transport spokeswoman Bridget McKenzie has called for funding to be paused until the technology\u2019s safety is independently verified.\n\nJanus shares fell 28.72 per cent on Tuesday to 33.5 cents before recovering 7.46 per cent on Wednesday to close at 36 cents.\n\nThe company is yet to quantify the financial impact of battery replacements, clean-up costs, customer arrangements and insurance.\n\nThe latest update follows FreightIX\u2019s report yesterday on the Moorebank battery fire, with attention now shifting to replacement timelines, fleet availability and the future of Janus\u2019s Australian battery-swapping network.",
+     "impact": "",
+     "topic": "Trucks and technology",
+     "outlets": 4,
+     "verified": true,
+     "sources": [
+      "ABC News"
+     ],
+     "ids": [
+      "news-9973221620"
+     ],
+     "edited": true,
+     "sourced": true,
+     "source_links": [
+      {
+       "name": "ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWZJUUctaGc4ZVlYSnp0Qm9EVm1fNnA3VF85bGpQY2MyTm02c3gwUW5Pc2lTVDJEM1kxekN5eFJRR2xFQXoxTDR4TmhqeUZzLWtuR19aRkVSM0hody03RFpwX0I1S04zaWN6dTNQLVMxT0t0SmxGZHZfRGZpOUlLMkdmVy0weVJLQm02UTRsWFdQazlZM2FtdnphUVpXZUl6NG8ydFc5QWFlQQ?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "Kalkine",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYUtWaG9VWGFTVVJUWEVtNmhoWTJaMjU2UkF0M1haalFmS0JwMjNEa0Z0Y1FIUFpxX2UwcnRGN2R1ZTZWT2lGeTJKMXhGaVJnbDdxcGlPQTc4azJmZlhwV09TTkpGdVpyanlZWDM3MUgyZHY0ZlpXVi1XVDVEX3d3MzBYS3dmVFQydldYeUotVzZCSjBjOTRCMi1vSnBscnNDa0E?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "Fleet EV News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHhoWFlsOGw5dDVWdk9Hcno0MHctZ2V3cUZweVZXTGpoeTVzRlQzbkRwLTVqWFFmaV84a2lCaDZJQnoxSzlsbTMwYk9oTDRmYlJydnJxOXF4UlI3ODh4MmhuSzQ1WWMybU9JMHBjTXozLXhwbHlZdWlaeXl6NnFnV1h4UkJ5ODJIdE5PMlJOZ2RTQVBUSlZ6MFZJZy1Ndw?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "Truck & Bus News",
+       "url": "https://www.truckandbus.net.au/youre-fired-again-electric-truck-maker-janus-in-the-wars-again-after-serious-fire-on-boxing-day/",
+       "kind": "report"
+      },
+      {
+       "name": "The Australian",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZnJKSThkdXQ3NkwyTTBNZU94VVMyR0pXUFNQWGNfYXVmaGh0TTZFODFlQnVXVV83M05VU1p0M3lSS2Z3SWNxSmgxOU5pNE9mNVAzNlFmYWRWc0VJVmN5RDUtLWphSnFsQkk2LXZPSzQyZXNxNHM5X3psU2lVdkx5XzV6a2Z6Vk1XYktGdHdnRWdsSGJvR2U1TEZRdlNfd216U1BKOFZsTk9xZGpYRHZwaXQwSkRqOXFjRlRQYzNhc2NITndVT3o2dHEydGducjRrWkpsQ2daQ2lFbXNLNlpCQkdsYXhPd1hNZGlQXzNONFdtY1FTdjJYb1hxbF9XZ29WTmI4bF9OLUMwdw?oc=5",
+       "kind": "report"
+      },
+      {
+       "name": "swikblog.com",
+       "url": "https://swikblog.com/janus-electric-battery-fire-australia/",
+       "kind": "report"
+      },
+      {
+       "name": "au.finance.yahoo.com",
+       "url": "https://au.finance.yahoo.com/news/janus-electric-stands-down-australian-233700451.html",
+       "kind": "report"
+      },
+      {
+       "name": "news24.com.au",
+       "url": "https://www.news24.com.au/business/finance/janus-electric-forced-to-ground-entire-ev-fleet-after-truck-bursts-into-flames-weeks-after-albanese-governments-26-million-renewable-funding/news-story/eb305c763de7f463ed77ae4426425396",
+       "kind": "report"
+      },
+      {
+       "name": "stocksdownunder.com",
+       "url": "https://stocksdownunder.com/janus-electric-asxjns-moorebank-fire-stand-down/",
+       "kind": "report"
+      },
+      {
+       "name": "fleetevnews.com.au",
+       "url": "https://fleetevnews.com.au/janus-electric-stands-down-australian-trucks-following-moorebank-fire/",
+       "kind": "report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
+   "first_day": "2026-12-10",
+   "updated_day": "2026-12-31",
+   "versions": [
+    {
+     "day": "2026-12-10",
+     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
+     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
+     "who": "",
+     "when": "",
+     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
+     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
+     "topic": "Business",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-f9cdcdc1"
+     ],
+     "edited": true
+    },
+    {
+     "day": "2026-12-31",
+     "headline": "MilkRun leads Woolworths' slow return online after cyberattack",
+     "summary": "Woolworths has begun restoring its online delivery operations through MilkRun, with the rapid-delivery business becoming the first major part of the group's online services to return following December's cyberattack.",
+     "who": "",
+     "when": "",
+     "story": "According to the Australian Financial Review, MilkRun is providing an early indication of recovery for the supermarket group, which has faced significant disruption to its digital operations.\n\nWoolworths acquired MilkRun in 2023 for a reported $10 million after the rapid-grocery startup encountered financial difficulties.\n\nThe business, which offers grocery deliveries in under an hour, is now being used to progressively restore online customer access while Woolworths works to bring its broader digital services back online. \ufffc\n\nThe cyberattack forced Woolworths to suspend online shopping and Everyday Rewards services across Australia and New Zealand, affecting Woolworths Supermarkets, BIG W and MilkRun. \ufffc\n\nMilkRun's return is being rolled out progressively, with availability initially limited to selected locations as Woolworths works to ensure systems are safe and reliable. \ufffc\n\nThe recovery remains significant for the wider retail supply chain, with the cyberattack disrupting online ordering and delivery operations during the critical Christmas trading period.",
+     "impact": "",
+     "topic": "Business",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "news-3012573050"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-30-more-than-500-000-in-fines-as-fuel-price",
+   "first_day": "2026-12-30",
+   "updated_day": "2026-12-30",
+   "versions": [
+    {
+     "day": "2026-12-30",
+     "headline": "More Than $500,000 in Fines as Fuel Price Reporting Failures Exposed",
+     "summary": "Hundreds of Australian service stations have been penalised for displaying fuel prices that do not match what motorists are actually charged at the bowser, raising questions about the accuracy of fuel price reporting systems.",
+     "who": "",
+     "when": "",
+     "story": "More than 340 fines, totalling almost $500,000, have been issued to service stations across New South Wales in 2026 following a crackdown on inaccurate fuel price reporting.\n\nThe enforcement action targets retailers listing prices on the NSW Government\u2019s FuelCheck platform that differ from the prices motorists encounter at the pump.\n\nAccording to reporting by Nine, 212 penalties were issued following in-person compliance inspections, with the remaining fines triggered by consumer complaints through the state\u2019s Bowser Busters reporting system.\n\nTwo service stations in south-west Sydney were each fined $11,000 for repeat offences, prompting increased follow-up inspections by authorities.\n\nUnder NSW regulations, fuel retailers are required to report their prices in real time, ensuring advertised prices accurately reflect the cost at the bowser.\n\nThe crackdown follows growing scrutiny of fuel price transparency, with motorists increasingly relying on government platforms and fuel comparison apps to identify the cheapest places to refuel.\n\nA national issue for fuel transparency\n\nThe issue extends beyond New South Wales.\n\nIn April 2026, a compliance blitz in South Australia resulted in nine service stations receiving fines following more than 500 inspections. Authorities identified discrepancies involving incorrect fuel prices and fuel types being listed as available when they were not.\n\nMeanwhile, Queensland requires fuel retailers to report price changes within 30 minutes of a change at the bowser.\n\nThe Australian Competition and Consumer Commission (ACCC) has also identified selling fuel at a different price to the reported price as a common form of non-compliance across state and territory fuel reporting schemes.\n\nImplications for Australia\u2019s freight industry\n\nFor Australia\u2019s transport and logistics sector, inaccurate fuel price information has implications beyond motorists paying more than expected.\n\nDiesel prices are a critical input into freight operating costs, fuel levy calculations and transport contract pricing.\n\nFreight operators increasingly rely on fuel price information to monitor market movements, assess regional operating costs and calculate appropriate fuel adjustments.\n\nWhere published prices do not accurately reflect retail conditions, the reliability of fuel intelligence becomes increasingly important.\n\nThe latest enforcement action reinforces the need for accurate, timely and independently verifiable fuel price information across Australia\u2019s national fuel market.\n\nSources: Nine News reporting, NSW Fair Trading, South Australian Consumer and Business Services, Queensland Treasury and the ACCC.",
+     "impact": "",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Industry report"
+     ],
+     "ids": [
+      "editor-7554ca3f"
+     ],
+     "edited": true
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-30-diesel-prices-remain-above-2-20-l-as-fuel",
+   "first_day": "2026-12-30",
+   "updated_day": "2026-12-30",
+   "versions": [
+    {
+     "day": "2026-12-30",
+     "headline": "Diesel Prices Remain Above $2.20/L as Fuel Supply Concerns Persist",
+     "summary": "Australia\u2019s diesel wholesale prices remain elevated, with the national terminal gate price sitting around 220.7 cents per litre as fuel supply security continues to attract industry attention.",
+     "who": "Fuel buyers and carriers",
+     "when": "",
+     "story": "As at 29 December, Brisbane\u2019s diesel terminal gate price (TGP) was approximately 222.9c/L, compared with 230.7c/L in Darwin and 214.2c/L in Perth.\n\nBrisbane retail diesel was averaging approximately 241.2c/L, highlighting the gap between wholesale benchmarks and prices paid at the bowser.\n\nAustralian Government reporting indicated approximately 33 days of diesel coverage as at 15 December, with 3.3 billion litres of crude oil and refined fuels scheduled to arrive over the following four weeks.\n\nFor freight operators, elevated diesel prices continue to place pressure on fleet operating costs, with regional pricing differences and fuel availability remaining important considerations for procurement and fuel levy calculations.\n\nWith Australia heavily reliant on imported petroleum products, international supply conditions and domestic fuel availability will remain important market indicators as the industry enters 2027.",
+     "impact": "",
+     "topic": "Fuel and costs",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "Yahoo News Australia"
+     ],
+     "ids": [
+      "news-7970213425"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "Yahoo News Australia",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWEtV3NSUkRWbkdMbkhsX25SZUZtcXJ5a0VCRlc5OXExYjA1QVNIZWdiRGZEeWxiUzhPMGY4RkYteV9FRTVyaTRtX2tYZHp6NlJQQ1pMYUc3UmxwSWR5RDhfN29Ya1EyOTQxR3ZwQ3dLd0xXMTBqQk9YREV1UFdvTUQxeVpHUHo5a0xWS3ZyQ0dCbkl0NnRVQmNHZDFoSk5TNEpvdmMwZklpNGRER05EYjVtS012Zw?oc=5",
        "kind": "report"
       }
      ]
@@ -4438,32 +4614,6 @@
        "kind": "original"
       }
      ]
-    }
-   ]
-  },
-  {
-   "slug": "2026-12-10-woolworths-cyberattack-puts-pressure-on-australia-s-freight-and",
-   "first_day": "2026-12-10",
-   "updated_day": "2026-12-10",
-   "versions": [
-    {
-     "day": "2026-12-10",
-     "headline": "Woolworths cyberattack puts pressure on Australia's freight and distribution network",
-     "summary": "Woolworths' cyberattack is disrupting distribution operations across Australia, with warehouse management systems affected, manual order processing underway and suppliers asked to delay deliveries to six distribution centres across NSW, Victoria and Queensland.",
-     "who": "",
-     "when": "",
-     "story": "The disruption follows a cyber incident that has forced Woolworths to isolate affected technology systems, including those supporting its online retail operations. The company has temporarily suspended online shopping for Woolworths supermarkets, BIG W and Milkrun, while its stores remain open.\n\nThe Transport Workers' Union (TWU) says major distribution centres in Victoria and NSW have reverted to manual order processing after automated warehouse systems were shut down. This includes manually recording consignments and handling orders that would ordinarily be processed through automated systems.\n\nThe Australian Financial Review reported on 9 December that Woolworths had requested suppliers to delay deliveries to six distribution centres, warning that the disruption could extend until the end of the week.\n\nThe scale of the network highlights the potential consequences. According to the TWU, Woolworths operates 26 distribution centres nationally, handling approximately 4,000 loads each day to more than 1,500 stores.\n\nThe TWU has been in discussions with Woolworths and transport companies operating within its supply chain, including Toll, Linfox and regional carrier Ron Finemore Transport.\n\nTWU National Secretary Michael Kaine said drivers were continuing to report for work, although the union was still assessing the extent to which normal transport operations had been affected.\n\nThe union said no worker stand-downs had been reported at the time of its update but has called on Woolworths to ensure affected transport workers are offered alternative work and are not financially disadvantaged.\n\nThe disruption creates several potential challenges for carriers:\n\nReduced loading efficiency: Manual order processing can increase the time required to pick, stage and release freight.\n\nDelivery rescheduling: Requests to delay inbound deliveries can disrupt planned transport schedules and vehicle utilisation.\n\nDriver productivity: Longer waiting times and changes to delivery windows can affect driver hours, vehicle turnaround and subsequent bookings.\n\nFleet utilisation: Delayed freight may leave vehicles and trailers waiting, requiring operators to rearrange equipment and driver allocations.\n\nSubcontractor exposure: Smaller operators could face lost revenue or additional costs if scheduled work is cancelled or postponed.\n\nWoolworths has not provided a detailed breakdown of the operational impact on individual carriers.\n\nChristmas supply chain pressure\n\nThe timing adds another layer of complexity, with retailers and transport operators entering one of the busiest trading periods of the year.\n\nCyber Security Minister Tony Burke said stores remained open, shelves were stocked and supply lines remained operational, while acknowledging the disruption to online services.\n\nWoolworths has apologised to customers, suppliers and partners and says it is working with government agencies and external cybersecurity specialists to restore affected systems.",
-     "impact": "This incident demonstrates how dependent Australia's freight network has become on integrated warehouse management, inventory and transport systems. A cyberattack on a major retailer can quickly become a transport productivity issue. When warehouse systems stop working, the consequences extend beyond the distribution centre, potentially affecting delivery schedules, vehicle utilisation, driver hours and subcontractor revenue. For carriers, the immediate challenge is managing operational uncertainty without absorbing costs they cannot control. Transport contracts and customer arrangements will be important in determining who carries the financial impact of delayed loading, cancelled bookings and additional waiting time.",
-     "topic": "Business",
-     "outlets": 1,
-     "verified": true,
-     "sources": [
-      "Industry report"
-     ],
-     "ids": [
-      "editor-f9cdcdc1"
-     ],
-     "edited": true
     }
    ]
   },
