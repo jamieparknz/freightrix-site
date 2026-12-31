@@ -404,6 +404,13 @@ a.card:active{box-shadow:var(--lift)}
 .gocard h2{color:#fff;font-size:var(--hsub);line-height:1.08;margin:0 0 10px}.gocard p{margin:0;font-size:16px;color:#B9C9D5;max-width:62ch}
 .gocard .wkk{font:800 14px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--lime);margin:0 0 10px}
 .goact{display:flex;flex-direction:column;gap:12px;align-items:flex-start}.golink{color:#fff;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+/* Listen With Leesa (31 Dec 2026): the presenter's picture, today's episode and one button that plays it in the audio bar. */
+.lwl{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);background:var(--ink);color:#E6EEF3;border-radius:20px;overflow:hidden}
+.lwl-pic{position:relative;min-height:320px;background:var(--steel)}.lwl-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.lwl-t{padding:32px 40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.lwl .wkk{font:800 14px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--lime);margin:0 0 10px}
+.lwl h2{color:#fff;font-size:var(--hsub);line-height:1.08;margin:0 0 10px}.lwl p{margin:0;font-size:16px;color:#B9C9D5;max-width:52ch}
+.lwl-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:22px}.lwl .btn.go svg{width:20px;height:20px;margin-right:10px;flex:none}
 .who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .whoc{padding:24px;background:#fff;border:1px solid var(--edge);border-radius:16px}.whoc h3{font-size:24px;line-height:1.05;margin-bottom:8px}.whoc p{margin:0;font-size:16px;line-height:1.5;color:#33434F}
 .who.five{grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -437,7 +444,8 @@ a.card:active{box-shadow:var(--lift)}
 @media (hover:hover) and (pointer:fine){.bbs:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.bbd button:hover i{background:#DCE6EE}.bbd .on:hover i{background:var(--lime)}.bbp:hover{color:#fff}}
 @media (prefers-reduced-motion:reduce){.bbs,.bbi,.bbs.on .bbi,.bbt,.bbs.on .bbt,.bbd button,.bbd i{transition:none}}
 @media (max-width:1000px){.gocard,.mv{grid-template-columns:1fr}.heads{grid-template-columns:1fr 1fr}.hl1{grid-column:1/-1}.who,.who.five{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.heads{grid-template-columns:1fr}.who,.who.five{grid-template-columns:1fr}.gocard{padding:22px 18px;border-radius:18px}.btn.go{width:100%;justify-content:center;padding:16px 12px}}
+@media (max-width:600px){.heads{grid-template-columns:1fr}.who,.who.five{grid-template-columns:1fr}.gocard{padding:22px 18px;border-radius:18px}.btn.go{width:100%;justify-content:center;padding:16px 12px}
+.lwl{grid-template-columns:1fr;border-radius:18px}.lwl-pic{min-height:0;aspect-ratio:1/1}.lwl-t{padding:22px 18px;align-items:stretch}.lwl-a{align-items:stretch;flex-direction:column}}
 .hl .sv svg,.srow .sv svg{width:16px;height:16px;flex:none}.hl .sv,.srow .sv{display:inline-flex;align-items:center;gap:5px}
 /* Fuel Updates card on the home page */
 .dc{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:0;background:var(--ink);color:#fff;border:0;border-radius:20px;overflow:hidden}
@@ -622,7 +630,7 @@ body:has(.fhero) .top{background:#0A1630;border-bottom-color:transparent;backdro
 @media (max-width:600px){.rv-btn{flex:1 1 auto}.rv-bar b.big{font-size:32px}.rv-card h3{font-size:22px}}
 </style></main>
 <footer><div class="wrap cols"><div><img class="brandfoot" src="assets/brand/freightix-primary-web.svg" alt="FREIGHTIX: Get your FIX!" width="1142" height="232" loading="lazy"><p>The independent Australian freight intelligence platform. Major linehaul delays, industry news and diesel fuel updates, by 5am daily.</p>
-<p class="sm">Editions are compiled automatically from official public sources. Stories marked FREIGHTIX Verified were read and approved by a FREIGHTIX editor. Closures link to the official notice. Data last updated Thu 31 Dec 2026, 6:53pm AEDT.</p></div>
+<p class="sm">Editions are compiled automatically from official public sources. Stories marked FREIGHTIX Verified were read and approved by a FREIGHTIX editor. Closures link to the official notice. Data last updated Thu 31 Dec 2026, 7:17pm AEDT.</p></div>
 <div><p><b style="color:#fff">Read And Listen</b></p><p><a href="brief">Today's Early FIX</a><br><a href="news/">Industry News</a><br><a href="listen">Listen: FIX On Air</a><br><a href="weekly">Weekly FIX</a><br><a href="soon">Coming Soon: FREIGHTIX Platinum</a></p></div>
 <div><p><b style="color:#fff">Tools And More</b></p><p><a href="linehaul">Linehaul Board</a><br><a href="incidents">Incidents By State</a><br><a href="downloads">Incident Library (Excel)</a><br><a href="fuel">Fuel Updates</a><br><a href="charts">Freight Charts</a><br><a href="data">Data Desk</a><br><a href="esg">ESG Watch: Emissions Calculator</a><br><a href="about">About FREIGHTIX</a><br><a href="feedback">Feedback</a><br><a href="advertise">Advertise</a><br><a href="credits">Credits And Data Sources</a><br><a href="privacy">Privacy</a></p></div></div><div class="wrap"><div class="flinks"><p><b style="color:#fff">Highway closures today</b><br><a href="corridor/syd-mel">Hume Highway</a><a href="corridor/syd-bne-coast">Pacific Highway</a><a href="corridor/mel-bne">Newell Highway</a><a href="corridor/syd-bne-inland">New England Highway</a><a href="corridor/bne-cns">Bruce Highway</a><a href="corridor/mel-adl">Western Highway</a><a href="corridor/syd-adl">Sturt Highway</a><a href="corridor/adl-per">Eyre Highway</a><a href="corridor/adl-drw">Stuart Highway</a><a href="corridor/per-drw">Great Northern Highway</a></p><p><b style="color:#fff">Diesel fuel price by city</b><br><a href="diesel/sydney">Sydney</a><a href="diesel/melbourne">Melbourne</a><a href="diesel/brisbane">Brisbane</a><a href="diesel/adelaide">Adelaide</a><a href="diesel/perth">Perth</a><a href="diesel/darwin">Darwin</a><a href="diesel/hobart">Hobart</a></p></div></div></footer>
 <script>

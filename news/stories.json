@@ -23,7 +23,22 @@
      "ids": [
       "news-9557155768"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/REE_Automotive_P7-C_class_4_electric_truck_with_Knapheide_vocational_body_Work_Truck_Week_2024_facing_left.jpg/1920px-REE_Automotive_P7-C_class_4_electric_truck_with_Knapheide_vocational_body_Work_Truck_Week_2024_facing_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MJofLakeland1",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:REE_Automotive_P7-C_class_4_electric_truck_with_Knapheide_vocational_body_Work_Truck_Week_2024_facing_left.jpg",
+      "what": "REE Automotive P7-C class 4 electric truck with Knapheide vocational body Work Truck Week 2024 facing left",
+      "alt": "REE Automotive P7-C class 4 electric truck with Knapheide vocational body shown at Work Truck Week 2024",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "battery electric truck",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -56,7 +71,22 @@
        "url": "https://www.railexpress.com.au/a-year-of-progress-for-the-rail-industry/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/B_double_logging_truck_in_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Fir0002 at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:B_double_logging_truck_in_Australia.jpg",
+      "what": "B double logging truck in Australia",
+      "alt": "A logging truck",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -315,7 +345,24 @@
      "ids": [
       "editor-7554ca3f"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Court_House%2C_1872%2C_Rylstone%2C_NSW%2C_Australia_%28angle%29.jpg/1920px-Court_House%2C_1872%2C_Rylstone%2C_NSW%2C_Australia_%28angle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Cabrils",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Court_House,_1872,_Rylstone,_NSW,_Australia_(angle).jpg",
+      "what": "Court House, 1872, Rylstone, NSW, Australia (angle)",
+      "alt": "Court House, 1872, Rylstone, NSW, Australia",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "court house Australia",
+      "auto": true,
+      "states": [
+       "NSW"
+      ]
+     }
     }
    ]
   },
@@ -348,7 +395,22 @@
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWEtV3NSUkRWbkdMbkhsX25SZUZtcXJ5a0VCRlc5OXExYjA1QVNIZWdiRGZEeWxiUzhPMGY4RkYteV9FRTVyaTRtX2tYZHp6NlJQQ1pMYUc3UmxwSWR5RDhfN29Ya1EyOTQxR3ZwQ3dLd0xXMTBqQk9YREV1UFdvTUQxeVpHUHo5a0xWS3ZyQ0dCbkl0NnRVQmNHZDFoSk5TNEpvdmMwZklpNGRER05EYjVtS012Zw?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Shell_Fuel_Tanker_%2826554861513%29.jpg/1920px-Shell_Fuel_Tanker_%2826554861513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "FotoSleuth",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shell_Fuel_Tanker_(26554861513).jpg",
+      "what": "Shell Fuel Tanker (26554861513)",
+      "alt": "Shell Fuel Tanker",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "fuel tanker truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -374,7 +436,22 @@
      "ids": [
       "news-5168905259"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Shell_Service_Station_Gympie_Rd_Aspley_P1110232.jpg/1920px-Shell_Service_Station_Gympie_Rd_Aspley_P1110232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "John Robert McPherson",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Shell_Service_Station_Gympie_Rd_Aspley_P1110232.jpg",
+      "what": "Shell Service Station Gympie Rd Aspley P1110232",
+      "alt": "Shell Service Station Gympie Road, Aspley.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "service station Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -408,7 +485,22 @@
        "url": "https://bigrigs.com.au/2026/12/28/heavy-vehicle-operation-targets-visa-non-compliance-and-employer-breaches/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/B_double_yass_truck_stop.JPG/1920px-B_double_yass_truck_stop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "John Hewat from Canberra Australia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:B_double_yass_truck_stop.JPG",
+      "what": "B double yass truck stop",
+      "alt": "b double semi trailer at Yass truck stop on the Hume Valley",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -567,7 +659,25 @@
        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QLW15QVRIUm9UcHJWMFFOZmY5dWkyWU1tT21tRlQ3VnVtak96c0RFWW9URUJXeFlVUG1GUjNqcHZFTHFRTWRvTVJXdGc2d2JVMnEyT0x4NUJjV202SVdJUFNCZFpCbDJScm96YXc4UVoxTC14dlJkNzRLR2ZtUQ?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Red_B-double_truck_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "ScottDavis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_B-double_truck_(cropped).jpg",
+      "what": "Red B-double truck (cropped)",
+      "alt": "A red B-Double truck on the Sturt Highway at the Victoria - South Australia border",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": [
+       "SA",
+       "VIC"
+      ]
+     }
     }
    ]
   },
@@ -951,7 +1061,24 @@
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnRTVWVVVG9JWW4wclgxdVhMdENWX2s0blFXVjhlU0VNbFhwSnJyYmNyY1p0MUxMTTF5Uk5sOVYwb21WSEszWDBZSDl5SXhzaFlOR0ZWY2EyUmtWOXlVd1FsNVBVZ2tJS0djYkljZFYzeTA2RXBQbmpjWUYxcmNuWENEcUpsRW1pdmFjakdGdXZWZ1luX2NDeXZkek1GMkJQZ1I4ZUd3LS1RZw?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Qantas_Distribution_Centre%2C_Mascot%2C_NSW%2C_2022%2C_01.jpg/1920px-Qantas_Distribution_Centre%2C_Mascot%2C_NSW%2C_2022%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Qantas_Distribution_Centre,_Mascot,_NSW,_2022,_01.jpg",
+      "what": "Qantas Distribution Centre, Mascot, NSW, 2022, 01",
+      "alt": "Qantas Distribution Centre, Mascot, NSW, 2022",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "distribution centre Australia",
+      "auto": true,
+      "states": [
+       "NSW"
+      ]
+     }
     }
    ]
   },
@@ -1174,26 +1301,28 @@
       },
       "at": "2026-12-23T08:13+00:00"
      },
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Aerial_view_of_Crookwell%2C_New_South_Wales.jpg/1920px-Aerial_view_of_Crookwell%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Bidgee",
-      "alt": "Aerial view of Crookwell, New South Wales .",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Crookwell,_New_South_Wales.jpg",
-      "kind": "file",
-      "license": "CC BY-SA 3.0 au",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
-      "what": "Aerial view of Crookwell, New South Wales",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
      "source_links": [
       {
        "name": "Heavy vehicle regulator (NHVR)",
        "url": "https://www.nhvr.gov.au/news/2026/12/23/heavy-vehicle-travel-update-abercrombie-bridge-load-limit-reduction-and-detour",
        "kind": "original"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Constant_traffic_of_B-Double_road_trains_on_Jerilderie_Street%2C_Jerilderie%2C_2023%2C_08.jpg/1920px-Constant_traffic_of_B-Double_road_trains_on_Jerilderie_Street%2C_Jerilderie%2C_2023%2C_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Constant_traffic_of_B-Double_road_trains_on_Jerilderie_Street,_Jerilderie,_2023,_08.jpg",
+      "what": "Constant traffic of B-Double road trains on Jerilderie Street, Jerilderie, 2023, 08",
+      "alt": "Constant traffic of B-Double road trains on Jerilderie Street, Jerilderie, 2023",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -1226,7 +1355,24 @@
        "url": "https://bigrigs.com.au/2026/12/23/truckie-fined-53250-after-working-up-to-19-hours-a-day/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Court_House%2C_1872%2C_Rylstone%2C_NSW%2C_Australia_%28front%29.jpg/1920px-Court_House%2C_1872%2C_Rylstone%2C_NSW%2C_Australia_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Cabrils",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Court_House,_1872,_Rylstone,_NSW,_Australia_(front).jpg",
+      "what": "Court House, 1872, Rylstone, NSW, Australia (front)",
+      "alt": "Court House, 1872, Rylstone, NSW, Australia",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "court house Australia",
+      "auto": true,
+      "states": [
+       "NSW"
+      ]
+     }
     }
    ]
   },
@@ -3553,19 +3699,6 @@
       "news-4406142339"
      ],
      "edited": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Woolworths_Limited_Headquarters.jpg/1920px-Woolworths_Limited_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Coolcaesar at English Wikipedia",
-      "alt": "Woolworths Limited headquarters in the Norwest Business Park , Bella Vista , Australia . Photographed on November 29, 2009 by user Coolcaesar.",
-      "caption": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Limited_Headquarters.jpg",
-      "kind": "file",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "what": "Woolworths Limited Headquarters",
-      "source": "Wikimedia Commons",
-      "auto": true
-     },
      "source_links": [
       {
        "name": "Big Rigs",
