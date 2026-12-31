@@ -278,7 +278,24 @@
        "url": "https://fleetevnews.com.au/janus-electric-stands-down-australian-trucks-following-moorebank-fire/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/BLK_Auto_electric_truck%2C_example_on_display_in_Canberra%2C_August_2022.jpg/1920px-BLK_Auto_electric_truck%2C_example_on_display_in_Canberra%2C_August_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BLK_Auto_electric_truck,_example_on_display_in_Canberra,_August_2022.jpg",
+      "what": "BLK Auto electric truck, example on display in Canberra, August 2022",
+      "alt": "BLK Auto electric truck, example on display in Canberra, August 2022 (at Australian Electric Vehicle Association EV Expo)",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "electric truck Australia",
+      "auto": true,
+      "states": [
+       "ACT"
+      ]
+     }
     }
    ]
   },
@@ -1768,7 +1785,22 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzVfMjQwajRNM1lZdS1aM3Q5ZUZZRE42WE5PejdCZFdoZmd1bmtoa28xcGxaSVVXaTZEOXhzQ29Jb2VaSzlqVUprMy1pb0xJeDBuZ0NpSE14MnUtRlZ2QWRGZENSN0ZoakNkZ184UnJOeFBaRWlua2U2Mm1CTno3UXZ2X2txamN2NnhqalFtVWZDbWZPZTN2bjJn?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/V8_Supercars_truck%2C_30_November_2011.jpg/1920px-V8_Supercars_truck%2C_30_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "vijay chennupati from sydney, australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:V8_Supercars_truck,_30_November_2011.jpg",
+      "what": "V8 Supercars truck, 30 November 2011",
+      "alt": "V8 Supercars truck, 30 November 2011",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -4941,7 +4973,24 @@
        "url": "https://www.nhvr.gov.au/news/2026/12/09/singleton-bypass-authorisation-notices",
        "kind": "original"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Drive_along_the_eucalypts_on_New_England_Highway_%2849394183252%29.jpg/1920px-Drive_along_the_eucalypts_on_New_England_Highway_%2849394183252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tatters \u273e from Brisbane, Australia",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Drive_along_the_eucalypts_on_New_England_Highway_(49394183252).jpg",
+      "what": "Drive along the eucalypts on New England Highway (49394183252)",
+      "alt": "New England Highway, New South Wales, Australia.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "New England Highway",
+      "auto": true,
+      "states": [
+       "NSW"
+      ]
+     }
     }
    ]
   },
