@@ -474,7 +474,22 @@
        "url": "https://bigrigs.com.au/2026/12/28/heavy-vehicle-operation-targets-visa-non-compliance-and-employer-breaches/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/B_double_yass_truck_stop.JPG/1920px-B_double_yass_truck_stop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "John Hewat from Canberra Australia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:B_double_yass_truck_stop.JPG",
+      "what": "B double yass truck stop",
+      "alt": "b double semi trailer at Yass truck stop on the Hume Valley",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -1368,7 +1383,22 @@
      ],
      "ids": [
       "news-1957081911"
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Constant_traffic_of_B-Double_road_trains_on_Jerilderie_Street%2C_Jerilderie%2C_2023%2C_08.jpg/1920px-Constant_traffic_of_B-Double_road_trains_on_Jerilderie_Street%2C_Jerilderie%2C_2023%2C_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Constant_traffic_of_B-Double_road_trains_on_Jerilderie_Street,_Jerilderie,_2023,_08.jpg",
+      "what": "Constant traffic of B-Double road trains on Jerilderie Street, Jerilderie, 2023, 08",
+      "alt": "Constant traffic of B-Double road trains on Jerilderie Street, Jerilderie, 2023",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -2116,7 +2146,24 @@
        "url": "https://www.truckandbus.net.au/give-me-a-brake-new-pbs-braking-standard-to-make-trucks-safer-and-more-stable/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Long_vehicle_warning_sign_on_b_double.JPG/1920px-Long_vehicle_warning_sign_on_b_double.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "John Hewat from Canberra Australia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Long_vehicle_warning_sign_on_b_double.JPG",
+      "what": "Long vehicle warning sign on b double",
+      "alt": "long vehicle warning sign b double semi trailer at Yass truck stop on the Hume Valley",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": [
+       "VIC"
+      ]
+     }
     }
    ]
   },
@@ -2195,7 +2242,24 @@
      "ids": [
       "editor-a87837dc"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Christmas_parcels_delivery_van_in_Brisbane%2C_Australia%2C_2023.jpg/1920px-Christmas_parcels_delivery_van_in_Brisbane%2C_Australia%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_parcels_delivery_van_in_Brisbane,_Australia,_2023.jpg",
+      "what": "Christmas parcels delivery van in Brisbane, Australia, 2023",
+      "alt": "Christmas parcels delivery van in Brisbane, Australia, 2023",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "delivery van Australia",
+      "auto": true,
+      "states": [
+       "QLD"
+      ]
+     }
     }
    ]
   },
@@ -2970,7 +3034,25 @@
        "url": "https://primemovermag.com.au/sct-logistics-appoints-new-ceo/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/SCT012_at_Forrestfield_24th_September_2018.jpg/1920px-SCT012_at_Forrestfield_24th_September_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "JarrahTree",
+      "license": "CC BY 2.5 au",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/au/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:SCT012_at_Forrestfield_24th_September_2018.jpg",
+      "what": "SCT012 at Forrestfield 24th September 2018",
+      "alt": "24th_September_2018_Forrestfield_Railway_yard - SCT 012 and 001 arriving after journey from Melbourne",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "SCT Logistics",
+      "auto": true,
+      "states": [
+       "VIC",
+       "WA"
+      ]
+     }
     }
    ]
   },

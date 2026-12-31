@@ -1,0 +1,278 @@
+/* The FREIGHTIX design system (31 Dec 2026). Loaded last on every page, so what is written here is what a reader sees.
+   The guide in plain English is DESIGN-SYSTEM.md; tests/system.e2e.js measures every page against it.
+
+   Tokens live in :root in build.py:
+     type     14 notes, 16 interface, 18 reading, --hcard 24, --h2 (24 to 32), --story (30 to 46), --h1 (32 to 64)
+     corners  --r 10 for anything you press or type in, --r2 16 for surfaces, a full round only for status and dots
+     size     --ctl 48: every button and every field is this tall
+     colour   --ink words and dark surfaces, --paper the page, white a surface, --lime the one main action,
+              --mute quiet words. Red and amber are road status and nothing else.
+     motion   --ease, 160ms, and a press that gives a little */
+
+/* 1. The page: one left edge, one top, one bottom */
+.wrap{max-width:1240px;padding-left:28px;padding-right:28px}
+.pg{padding-top:48px;padding-bottom:80px}
+.bd-end{padding-top:0}.bd-end .joinb{margin-top:32px}
+.pghead{margin:0 0 32px}
+.pghead h1{margin:0;color:var(--ink);max-width:20ch}
+.pghead h1.story{font-size:var(--story);line-height:1.05;max-width:24ch}
+.pghead .lede{margin:14px 0 0;color:var(--soft);max-width:60ch}
+.pghead .meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:14px 0 0;font:600 14px/1.4 var(--body);color:var(--mute)}
+.zone,:where(.pg) section{padding:0;margin:0}
+.zone{margin-top:64px}
+.pghead+.zone,.home>.zone:first-child{margin-top:0}
+h2.h3{font-size:var(--hcard);line-height:1.1}
+.read{max-width:760px}
+.cols{display:grid;grid-template-columns:minmax(0,760px) minmax(0,340px);justify-content:space-between;gap:48px;align-items:start}
+.cols>aside{position:sticky;top:104px;display:grid;gap:24px}
+.cols.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr);justify-content:initial}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+
+/* 2. Headings and labels. A heading has no label above it unless the label is a fact (a date, a topic) */
+h2,.zh h2,.eh,.oa-h2{font-size:var(--h2);line-height:1.08}
+.zh{align-items:baseline;margin:0 0 20px;padding:0;border:0}
+.zh a,.morebrief a:not(.btn){font:600 16px/1.3 var(--body);color:var(--ink);text-underline-offset:4px}
+.zh .mute{font-size:14px}
+.kick,.fh-line{font:600 14px/1.3 var(--body);color:var(--mute);margin:0 0 12px}
+.kick a{color:inherit;text-underline-offset:3px}
+.dk2,.pk,.wkk,.dc-k,.sk,.cf>span,.abw,.chip,.lab,.srow .sk,.dcard .dk2,.partner .pk,.gocard .wkk,.mvc .wkk,.wk .wkk,.whoc .wkk{font:600 14px/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important;color:var(--mute)}
+.gocard .wkk,.lwl .wkk,.dc-k,.mvc.dk .wkk{color:var(--mute-d)!important}
+.chip{padding:0;background:none!important;border-radius:0}
+.chip.closed,.tag.t-closed{padding:5px 8px;border-radius:4px;background:var(--red)!important;color:var(--ink)!important}
+.tag{border-radius:4px;padding:5px 8px;font:700 14px/1.2 var(--body)}
+.eh{margin:48px 0 14px}
+.src,.dark .src{font-size:14px;line-height:1.5}
+
+/* 3. Buttons. Main (lime), second (outline), and a plain link. One height, one corner, one press */
+.btn,.btn.go,.dp-btn,.fl-btn,.ecalc .acts button,.dl,.brew form.sub .btn,.brew .fhero form.sub .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--ctl);height:auto;padding:0 20px;border:0;border-radius:var(--r);
+ font:700 16px/1.2 var(--body);letter-spacing:0;text-align:center;text-decoration:none;box-shadow:none;cursor:pointer;transition:background-color .16s var(--ease),box-shadow .16s var(--ease),transform .16s var(--ease)}
+.btn,.dp-btn.pri,.fl-btn.pri,.ecalc .acts button{background:var(--lime);color:var(--ink)}
+.btn.line,.dp-btn:not(.pri),.dl,.dl.k,.btn.line:hover{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.fl-btn.sec,.ecalc .acts button.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn:active,.dp-btn:active,.fl-btn:active,.dl:active,.fchip:active,.ecalc button:active{transform:scale(.97)}
+.btn:disabled{opacity:.6;cursor:progress}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pg>.acts,.read>.acts{margin-top:28px}
+@media (hover:hover) and (pointer:fine){.btn:not(.line):hover,.dp-btn.pri:hover,.fl-btn.pri:hover,.brew .fhero form.sub .btn:hover{background:#CBFA5E}
+ .btn.line:hover,.dp-btn:not(.pri):hover,.dl:hover,.dl.k:hover{background:rgba(10,22,48,.06)}.dark .btn.line:hover,.dark .dl:hover,.gocard .btn.line:hover{background:rgba(255,255,255,.1)}}
+
+/* 4. Choices: a filter, a truck, a period, a city. Pressed is navy, everywhere */
+.fchip,.ecalc .seg button,.ecalc.trip .seg button,.dp-cities button,.dp-range button,.fl-chart-head .fl-chips button{min-height:44px;height:auto;padding:0 16px;border:1px solid var(--field);border-radius:var(--r);background:#fff;color:var(--ink);font:600 16px/1.2 var(--body);box-shadow:none;transition:background-color .16s var(--ease),color .16s var(--ease),transform .16s var(--ease)}
+.fchip.on,.ecalc .seg button[aria-pressed=true],.dp-cities button[aria-pressed=true],.dp-range button[aria-pressed=true],.fl-chart-head .fl-chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:none}
+@media (hover:hover) and (pointer:fine){.fchip:not(.on):hover,.ecalc .seg button[aria-pressed=false]:hover,.dp-cities button[aria-pressed=false]:hover,.dp-range button[aria-pressed=false]:hover{border-color:var(--ink)}}
+
+/* 5. Fields. The label is always on the page, never only inside the box */
+.f{display:grid;gap:6px;font:600 14px/1.3 var(--body);color:var(--ink)}
+.f i{font-style:normal;font-weight:500;color:var(--mute)}
+.f input,.f select,.f textarea,.brew form.sub input[type=email],.brew .fhero form.sub input[type=email],.copyrow input{width:100%;min-width:0;min-height:var(--ctl);height:var(--ctl);margin:0;padding:0 14px;border:1px solid var(--field);border-radius:var(--r);background:#fff;color:var(--ink);font:500 16px/1.4 var(--body);box-shadow:none}
+.f textarea{height:auto;padding:12px 14px;resize:vertical}
+.f select{appearance:none;-webkit-appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A1630' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/20px}
+:is(.f,.copyrow) :is(input,select,textarea):focus,.brew form.sub input[type=email]:focus,.brew .fhero form.sub input[type=email]:focus,.ecalc .fld:focus-within,.fl-page :is(input,select,textarea):not([type=radio]):not([type=range]):focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px var(--lime)}
+.form{display:grid;gap:18px;max-width:560px}
+.form .btn{justify-self:start}
+.hp{position:absolute;left:-9999px}
+.ok{padding:12px 14px;border-radius:var(--r);font-size:16px;line-height:1.45;background:#fff;color:var(--ink);border:1px solid var(--edge)}
+.brew form.sub{gap:10px;max-width:560px}
+.brew form.sub .row,.brew .fhero form.sub .row{display:flex;flex-wrap:nowrap;gap:8px}
+.brew form.sub input[type=email]{flex:1 1 0}
+.fine,.brew .fine{font-size:14px;line-height:1.45;color:var(--mute)}
+.fhero .fine,.brew .fhero .fine{color:#E6EEF3}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.picks label,.brew .picks label{min-height:var(--ctl);border:1px solid var(--field);border-radius:var(--r);padding:8px 14px;font:600 16px/1.3 var(--body);color:var(--ink);background:#fff}
+.picks input{width:20px;height:20px;flex:none;accent-color:var(--ink)}
+.copyrow{display:flex;gap:8px}
+
+/* 6. Surfaces: white, a hairline, no shadow. A card you can open answers the pointer with its edge */
+.card,.dcard,.whoc,.mvc,.joinb,.panel,.chartbox,.fx-tip,.soon .sc,.lh li{background:#fff;border:1px solid var(--edge);border-radius:var(--r2);box-shadow:none}
+.pad{padding:24px}
+.whoc,.mvc,.dcard,.wk{padding:24px}
+.whoc h3{margin:0 0 8px}.whoc p,.dcard p{font-size:16px;line-height:1.5;color:var(--soft)}
+.mvc p{font:500 18px/1.5 var(--body)}
+.mvc.dk{background:#fff}.mvc.dk p{color:var(--ink)}.mvc.dk .wkk{color:var(--mute)!important}.mvc.dk .mvs{color:var(--soft)}
+.dcard .dn{color:var(--ink)}
+.dcard .dgo{font:600 16px/1.3 var(--body);text-underline-offset:4px}
+a.card,a.dcard{transition:border-color .16s var(--ease)}
+@media (hover:hover) and (pointer:fine){a.card:hover,a.dcard:hover,.ncard:hover{border-color:var(--ink);box-shadow:none}a.dcard:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}}
+.card h3,.dcard h3,.whoc h3{font-size:var(--hcard);line-height:1.1}
+.partner{border:1px solid var(--edge);border-radius:var(--r2);padding:12px 24px;margin-top:32px;background:none}
+
+/* 7. Rows: a plain list under hairlines, instead of a stack of cards */
+.list,.rowl{list-style:none;margin:0;padding:0;border-top:1px solid var(--edge)}
+.li,.rowl>li,.rowl>article{border-bottom:1px solid var(--edge);padding:18px 0}
+.rowl h3{margin:4px 0 6px}.rowl p{margin:0;font-size:16px;line-height:1.5;color:var(--soft);max-width:68ch}.rowl .src{margin-top:6px}
+.rowl.st>li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px}.rowl.st b{font:700 18px/1.4 var(--body)}
+.li.split2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 0}
+.li.split2 h3{font:600 16px/1.3 var(--body);letter-spacing:0}.li.split2 p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.dls{gap:8px}.li .dl{min-height:44px;padding:0 16px}
+
+/* 8. Reading that folds away: one heading a line, the words behind it */
+.acc{border-top:1px solid var(--edge)}
+.acc>details{border-bottom:1px solid var(--edge)}
+.acc summary,.acc>details>summary,.ctab summary,.more summary,.dp-about summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;min-height:56px;padding:12px 0;font:600 18px/1.3 var(--body);color:var(--ink)}
+.acc summary h2,.acc summary h3{font:inherit;letter-spacing:0}
+.acc summary .n{margin-left:auto;font:500 14px/1.3 var(--body);color:var(--mute)}
+.acc summary::-webkit-details-marker,.ctab summary::-webkit-details-marker,.more summary::-webkit-details-marker,.fold summary::-webkit-details-marker{display:none}
+.acc summary:after,.ctab summary:after,.more summary:after,.dp-about summary:after,.dp-about[open] summary:after,.fold summary:after{content:"";flex:none;width:9px;height:9px;margin:0 4px 0 auto;border:0;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .16s var(--ease)}
+.acc summary .n~*,.acc summary:has(.n):after{margin-left:0}
+.acc details[open]>summary:after,.ctab[open]>summary:after,.more[open]>summary:after,.dp-about[open]>summary:after,.fold[open]>summary:after{transform:translateY(2px) rotate(225deg)}
+.acc .in{padding:0 0 24px;max-width:760px}.acc .in>:last-child{margin-bottom:0}.acc .in p,.acc .in li{font-size:16px;line-height:1.6;color:var(--soft)}
+.acc .in.wide{max-width:none}.acc .in .list{border-top:0}
+.more summary{min-height:44px;padding:0;font-size:16px;gap:8px;justify-content:flex-start}.more summary:after{margin-left:0}
+
+/* 9. The sign-up, the same on every page */
+.joinb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:16px 48px;align-items:center;padding:32px;margin-top:64px}
+.joinb h2,.joinb h3{margin:0}.joinb p.mute{margin:8px 0 0;font-size:16px;max-width:46ch}
+aside .joinb{grid-template-columns:1fr;padding:24px;margin:0}
+aside form.sub .row{flex-direction:column}aside form.sub input[type=email]{flex:none!important}
+
+/* 10. Header and footer */
+.top .wrap{height:72px}
+footer{padding:56px 0 48px;font-size:16px;background:var(--ink)}
+.ft{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:32px 48px}
+.ft img.brandfoot{width:200px;height:auto;margin:0 0 16px}
+.ft p{max-width:36ch;margin:0;font-size:14px;line-height:1.5}
+.ft .fth{margin:0 0 8px;font:600 14px/1.3 var(--body);letter-spacing:0;color:var(--mute-d)}
+.ft ul,.fold ul{list-style:none;margin:0;padding:0}
+.ft a,.fold a{display:inline-flex;align-items:center;min-height:32px;color:#E6EEF3;text-decoration:none}
+.fold{margin-top:32px;border-top:1px solid rgba(255,255,255,.16)}
+.fold+.fold{margin-top:0}
+.fold summary{list-style:none;cursor:pointer;display:flex;align-items:center;min-height:52px;font:600 14px/1.3 var(--body);color:#E6EEF3}
+.fold ul{display:flex;flex-wrap:wrap;gap:0 24px;padding-bottom:16px;font-size:14px}
+@media (hover:hover) and (pointer:fine){.ft a:hover,.fold a:hover{text-decoration:underline;text-underline-offset:4px}}
+
+/* 11. One focus ring: navy on light, lime on navy */
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+:is(.dark,.top,footer,.fhero,.gocard,.dc,.abar,.player,.chaps,.eout,.fl-answer,.fl-bar) :focus-visible{outline-color:var(--lime)}
+
+/* ---- page parts that are used once ---- */
+/* small parts: a label with its figure, a table that scrolls inside itself, the share links, fieldsets */
+.kv{display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:16px}.rowl>li.kv{padding:8px 0;min-height:44px}
+.scrollx{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}.qa-t th,.qa-t td{white-space:nowrap}.qa-t tbody th{font-weight:600}
+.sharerow{display:flex;flex-wrap:wrap;gap:0 20px;margin:12px 0 0}.sharerow a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink)}
+fieldset{border:0;margin:0 0 32px;padding:0;min-width:0}legend{padding:0;margin:0 0 12px;font:700 var(--hcard)/1.1 var(--cond);color:var(--ink)}
+.danger{color:#A3161A}.ticks{padding-left:20px;margin:12px 0 16px}.card.pad h3,.card.pad h2{margin:0 0 8px}
+.li h3{font-size:18px;line-height:1.3;font-family:var(--body);font-weight:600;letter-spacing:0;margin:0}.li a{text-decoration-thickness:1px;text-underline-offset:4px;color:var(--ink)}.li p{margin:4px 0 0;font-size:16px;color:var(--soft)}
+.more.rest summary{min-height:56px;font:600 16px/1.3 var(--body)}
+.rowl.r2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.abnote{margin:0 0 24px;padding:12px 16px;border:1px solid var(--edge);border-left:4px solid var(--amber);background:#fff;border-radius:var(--r);font-size:16px}.abx{margin:0 0 20px;font-size:16px}
+.tr h2{margin:32px 0 10px}.tr p{max-width:68ch}.tr summary{min-height:56px;font-size:18px}
+.lane-map{padding:20px}
+/* home */
+.fhero .wrap{padding-top:56px}
+.fh-line{color:var(--lime)}
+.fh-lede{margin:16px 0 28px;max-width:44ch;font-size:18px;line-height:1.5}
+.fh-eds{gap:0;margin:0 0 24px}.fh-eds b{font-size:var(--hcard)}.fh-eds em{margin:0;font:500 16px/1.4 var(--body);color:#E6EEF3}
+.fh-eds li+li{border-left:1px solid rgba(255,255,255,.4)}
+.brew .fhero form.sub{max-width:520px}
+.fhero .ok{border:0}
+.gocard{border-radius:var(--r2);padding:32px}.gocard h2{margin:6px 0 0;max-width:30ch}
+.goact{flex-direction:row;flex-wrap:wrap;gap:12px}
+.gocard .btn.line{color:#fff}
+.slist h3,.srow h3{font-size:var(--hcard)}
+.dc{border-radius:var(--r2)}.dc-c{border-radius:var(--r)}.dc-c em{font:700 14px/1.4 var(--body);background:none;color:var(--lime);padding:0}
+.dc-m{margin-bottom:24px}
+.zh .proof{margin:6px 0 0}
+/* news */
+.nhead{max-width:none}.nfilter{margin:0 0 28px}.lh-h{font-size:var(--h2);margin:48px 0 20px}
+.art-meta{margin:0}.art-photo img{border-radius:var(--r2)}
+.artbody p{color:var(--ink)}
+.art-next{border-top:1px solid var(--edge)}.art-next li{border-bottom:1px solid var(--edge)}.art-next b{font:600 16px/1.35 var(--body);letter-spacing:0}
+.art3>div{box-shadow:none}
+/* early fix */
+.edhead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;margin-bottom:0}
+.edhead img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r2)}
+.edhead ol{margin:20px 0 0;padding-left:22px;font-size:18px;line-height:1.5}.edhead li{margin:0 0 8px}
+.minor{gap:0;margin:0;border-top:1px solid var(--edge)}.minor li{border:0;border-bottom:1px solid var(--edge);border-radius:0;background:none;padding:14px 0;color:var(--soft)}
+.minor li b{font:600 16px/1.4 var(--body);color:var(--ink)}
+.bstack{gap:0;border-top:1px solid var(--edge)}
+.bstack .card{background:none;border:0;border-bottom:1px solid var(--edge);border-radius:0;overflow:visible}.bstack .card .cb{padding:18px 0;gap:8px}
+.bstack .card p{max-width:68ch}
+.toc a{display:flex;align-items:center;min-height:44px;border-bottom:1px solid var(--edge);font:600 16px/1.3 var(--body);text-decoration:none;color:var(--ink)}.toc a:last-child{border:0}
+.mapbox{margin-top:48px;padding:32px;border-radius:var(--r2);background:var(--ink);color:#E6EEF3}.mapbox .zh a{color:#fff}.mapbox .ausmap{max-width:820px;margin:0 auto}
+/* listen */
+.oa{background:none;color:var(--ink);padding:0}.oa .wrap{max-width:1240px}
+.oa h1,.oa h1 em,.oa-h2{color:var(--ink)}.oa h1:after{display:none}
+.oa .lede{color:var(--soft)}.oa-note{color:var(--mute);font-size:14px}
+.oa-ep{margin:14px 0 0;color:var(--mute);font:600 14px/1.4 var(--body);gap:6px 12px}.oa-ep b{background:none;border:0;padding:0;font:inherit;color:inherit}
+.oa-with{background:none;border:0;padding:0;margin:0 0 8px;color:var(--mute);font:600 14px/1.3 var(--body);gap:4px}.oa-with b{background:none;color:inherit;padding:0;font:inherit}
+.oa-face .oa-with{background:rgba(10,22,48,.8);color:#fff;padding:8px 12px;border-radius:var(--r)}
+.oa .player,.oa .chaps{background:var(--ink);border:0;border-radius:var(--r2);color:#fff;max-width:820px}
+.oa .player{margin-top:32px}.oa-h2{margin:48px 0 16px}
+.oa .chaps button{border-radius:0}
+/* "What counts": a quiet note at the end of a heading, not a second red label */
+.fxb.crit{background:none;color:var(--ink);border:0;padding:0;min-height:44px;font-weight:600}.fxb.crit svg{color:var(--mute)}.zh .fxtip{left:auto;right:0}
+/* the fuel card inside a narrow column stacks, whatever the width of the screen */
+.edbody .dc{grid-template-columns:minmax(0,1fr)}
+.bstack .cb>div:empty{display:none}
+/* what a finger taps is 44 tall wherever a finger is likely: every width but a wide desk */
+.top nav a:not(.cta){display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:1200px),(pointer:coarse){.ft li a,.fold li a{min-height:44px}}
+/* the list of sections is for the side of a wide page: under the edition, where a narrow screen puts it, it leads nowhere new */
+@media (max-width:1000px){.edbody .toc{display:none}}
+/* Leesa's picture stands beside the heading, on the right: the heading keeps the left edge every page shares */
+.oa-top:not(.solo){grid-template-columns:minmax(0,1fr) minmax(0,240px);max-width:820px}.oa-top .oa-face{order:2}.oa-face .oa-with{gap:.3em}
+@media (max-width:700px){.oa-top:not(.solo){grid-template-columns:minmax(0,1fr) minmax(0,38%)}}
+.oa-top .oa-face .oa-with{left:8px;right:auto;bottom:8px;padding:6px 10px;gap:.3em}.oa-top .oa-face .oa-with b{padding:0}
+/* charts */
+.cfilters{margin:0 0 24px}.ch3{margin:0 0 14px}.cgrid{margin-top:16px}
+/* fuel, the emissions calculator and the trip check */
+.dp,.fl-calc-h{background:none;padding:0}.fl-main{background:none;padding:24px 0 0}
+.dp-ans{background:#fff}.dp-body{gap:0}
+.dp-head{font-size:var(--h2);line-height:1.05}
+.dp-row em,.dp-row em.hi{background:none;color:var(--mute);padding:0;font-weight:600}
+.dp-strip button{border-radius:var(--r)}
+.fl-setup>.fl-step,.fl-setup>.fl-more,.fl-chart{border:1px solid var(--edge)!important;border-radius:var(--r2);box-shadow:none}
+.fl-setup>.fl-step{padding:24px!important}
+.fl-page{--fl-field:#fff}
+.fl-page :is(.fl-setup,.fl-dlg) input:not([type=radio]),.fl-dollar input,.fl-sub2 input{height:var(--ctl);border:1px solid var(--field);background:#fff;border-radius:var(--r);font:600 16px/1.3 var(--body)}
+.fl-dollar input{padding-left:32px}
+.fl-step legend{font:600 18px/1.35 var(--body)}
+.fl-step .n{width:28px;height:28px;font:700 14px/1 var(--body);background:var(--ink);color:#fff}
+.fl-setup .fl-seg label,.fl-setup .fl-seg label:has(small),#bpBox .fl-seg label,.fl-setup .fl-chips button,.fl-setup .fl-chips.big button,.fl-answer #lpChips button{min-height:var(--ctl);border:1px solid var(--field);border-radius:var(--r);font:600 16px/1.2 var(--body);box-shadow:none!important}
+.fl-answer #lpChips button{border-color:rgba(255,255,255,.4)}
+.fl-setup .fl-seg small,.fl-setup .fl-chips button small{font:500 14px/1.25 var(--body)}
+.fl-hint,.fl-note,.fl-err{font-size:14px}
+.fl-actions .fl-btn,.fl-bar .fl-btn{min-height:var(--ctl)}
+.fl-bar{border-radius:var(--r2)}
+.ecalc{margin:0;border:1px solid var(--edge);border-radius:var(--r2)}.ecalc .ein,.ecalc .eout{padding:32px}
+.ecalc .fld{border:1px solid var(--field);background:#fff;border-radius:var(--r)}
+.ecalc .fld input,.ecalc .fld select{height:46px!important;font:600 16px/1 var(--body)!important}
+.ecalc label{font:600 14px/1.3 var(--body)}
+.ecalc .hint{font-size:16px}
+.ecalc .seg button,.ecalc.trip .seg button{flex:0 1 auto}
+.kgrid .num{display:block;font:800 46px/1 var(--cond);color:var(--ink)}.kgrid>div{border-top:1px solid var(--edge);padding-top:14px}.kgrid p{margin:8px 0 4px;font-size:16px;line-height:1.45;color:var(--soft)}.kgrid a{font-size:14px;color:var(--mute)}
+/* the weekly edition: the start of it, then the whole of it */
+.peek{position:relative;border:1px solid var(--edge);border-radius:var(--r2);overflow:hidden;background:#fff}
+.peek iframe{display:block;width:100%;height:720px;border:0}
+.peek.all:after{display:none}
+.peek:after{content:"";position:absolute;left:0;right:0;bottom:0;height:160px;background:linear-gradient(rgba(255,255,255,0),#fff);pointer-events:none}
+.credits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.credits .li{grid-template-columns:96px minmax(0,1fr);font-size:14px;line-height:1.45}.credits img{width:96px;height:60px;object-fit:cover;border-radius:4px}
+.statline{display:flex;flex-wrap:wrap;gap:8px 32px;margin:20px 0 0}.statline b{font:800 32px/1 var(--cond);margin-right:8px}
+.statline span{font-size:16px;color:var(--soft)}
+
+@media (max-width:1000px){
+ .cols,.cols.even,.edhead,.joinb{grid-template-columns:minmax(0,1fr)}.cols>aside{position:static}
+ .three{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ft{grid-template-columns:repeat(3,minmax(0,1fr))}.ft>:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+ .wrap{padding-left:18px;padding-right:18px}
+ .pg{padding-top:28px;padding-bottom:56px}.pghead{margin-bottom:24px}
+ .zone,.joinb{margin-top:48px}
+ .two,.three,.credits,.rowl.r2{grid-template-columns:minmax(0,1fr)}
+ .li.split2{grid-template-columns:minmax(0,1fr) auto}
+ .qa-t{font-size:14px;width:100%}.qa-t th,.qa-t td{padding:10px 6px}.qa-t tbody th,.qa-t th:first-child{white-space:normal}
+ .zh{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:16px}
+ .joinb,.gocard,.mapbox{padding:24px 20px}.pad,.whoc,.mvc,.dcard,.wk{padding:20px}
+ .brew form.sub .row,.brew .fhero form.sub .row,.copyrow{flex-direction:column}
+ .brew form.sub input[type=email],.brew .fhero form.sub input[type=email]{flex:none}
+ .brew form.sub .btn,.brew .fhero form.sub .btn,.form .btn{width:100%}
+ .goact,.goact .btn{width:100%}
+ .ft{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.ft a,.fold a{min-height:44px}footer{padding:40px 0 32px}
+ .ecalc .ein,.ecalc .eout,.fl-setup>.fl-step{padding:20px!important}
+ .peek iframe{height:560px}
+ .fh-eds em{font-size:14px}
+ .picks{grid-template-columns:minmax(0,1fr)}
+}
+@media (pointer:coarse){.ft a,.fold a{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.btn,.dp-btn,.fl-btn,.dl,.fchip,.card,.dcard,summary:after{transition:none!important}.btn:active,.fchip:active{transform:none}}

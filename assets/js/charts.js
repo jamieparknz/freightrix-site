@@ -84,7 +84,8 @@
     $('cperiod').textContent = auDate(C.days[p.from]) + ' to ' + auDate(C.days[C.days.length - 1]) + ' · ' + where;
     $('ctotal').textContent = p.total.toLocaleString('en-AU');
     $('ctotalw').textContent = 'new ' + KIND_WORD[st.kind] + (st.state === 'ALL' ? '' : ' in ' + where);
-    bars($('clanes'), st.kind === 'rail' ? [] : lanes, { href: function (r) { return 'corridor/' + r.id; }, title: function (r) { return r.name + ': ' + r.n + '. Open this lane.'; } });
+    // the busiest ten: a row of zeros tells a reader nothing, and the table under the charts lists every lane
+    bars($('clanes'), st.kind === 'rail' ? [] : lanes.filter(function (l) { return l.n; }).slice(0, 10), { href: function (r) { return 'corridor/' + r.id; }, title: function (r) { return r.name + ': ' + r.n + '. Open this lane.'; } });
     $('clanewrap').hidden = st.kind === 'rail';
     bars($('cstates'), states, { title: function (r) { return r.name + ': ' + r.n + '. Show only ' + r.name + '.'; } });
     $('cstates').querySelectorAll('button.crow').forEach(function (b) {
