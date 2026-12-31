@@ -261,7 +261,24 @@
        "url": "https://fleetevnews.com.au/janus-electric-stands-down-australian-trucks-following-moorebank-fire/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/BLK_Auto_electric_truck%2C_example_on_display_in_Canberra%2C_August_2022.jpg/1920px-BLK_Auto_electric_truck%2C_example_on_display_in_Canberra%2C_August_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BLK_Auto_electric_truck,_example_on_display_in_Canberra,_August_2022.jpg",
+      "what": "BLK Auto electric truck, example on display in Canberra, August 2022",
+      "alt": "BLK Auto electric truck, example on display in Canberra, August 2022 (at Australian Electric Vehicle Association EV Expo)",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "electric truck Australia",
+      "auto": true,
+      "states": [
+       "ACT"
+      ]
+     }
     }
    ]
   },
@@ -3443,7 +3460,25 @@
        "url": "https://www.truckandbus.net.au/albo-to-the-rescue-again-feds-feed-13-critical-transport-projects-in-hvsi-program/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Eyre_Highway%2C_South_Australia_%28near_Nullarbor_Roadhouse%29_01.jpg/1920px-Eyre_Highway%2C_South_Australia_%28near_Nullarbor_Roadhouse%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Eyre_Highway,_South_Australia_(near_Nullarbor_Roadhouse)_01.jpg",
+      "what": "Eyre Highway, South Australia (near Nullarbor Roadhouse) 01",
+      "alt": "Eyre Highway, South Australia (west of Nullarbor Roadhouse)",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "highway Australia",
+      "auto": true,
+      "states": [
+       "SA",
+       "WA"
+      ]
+     }
     }
    ]
   },
@@ -3741,7 +3776,24 @@
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2ZMbEw0ZXhtMU5waGEtZXlTckVna0JyUUVvLW1oR1VLb0FWVkU4YW90Vldrcl85YUVsV3lIdzRaRzdZZVpTN3p1MlViM1Rzb2d4UnZYTzczR3dqbG1vaHRvcG9aQXFMYWxZeHdGeVZSR1VjOXRwdzhTWk50TDJPajZjX0NxMFM4UHdhZDRKWXNRaV8wNy1TZzZUZW1ZMVRJ?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lincoln_Highway%2C_South_Australia_%28near_Cowell%29.jpg/1920px-Lincoln_Highway%2C_South_Australia_%28near_Cowell%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lincoln_Highway,_South_Australia_(near_Cowell).jpg",
+      "what": "Lincoln Highway, South Australia (near Cowell)",
+      "alt": "Lincoln Highway, South Australia (north of Cowell)",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "highway Australia",
+      "auto": true,
+      "states": [
+       "SA"
+      ]
+     }
     }
    ]
   },
@@ -4360,7 +4412,22 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDBYY1FGZ3FZOVhMSFBuWkFvVUpIaTZHYUFNRjJPWkdNUTFNNEFTMlNfOHBIT1psWjRJT2FhN3QtQkx0OXBEdGdfbEZSN1lsWWFDZTYyY3I4VjZlM0JEOEdmWFo1WVVJTUNwb1RKWHJXWEd2cDlUODVBU0NZU2ExU290RVpZVldQVFdKb0VJX1l2Rnp3WDhOUw?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2020-12-17_Pacific_Highway_%28Australia%29_1.jpg/1920px-2020-12-17_Pacific_Highway_%28Australia%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2020-12-17_Pacific_Highway_(Australia)_1.jpg",
+      "what": "2020-12-17 Pacific Highway (Australia) 1",
+      "alt": "Pacific Highway (Australia)",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "highway Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -4956,7 +5023,22 @@
        "url": "https://www.nhvr.gov.au/news/2026/12/09/singleton-bypass-authorisation-notices",
        "kind": "original"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Green_Freight_B-Double.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Bidgee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Green_Freight_B-Double.jpg",
+      "what": "Green Freight B-Double",
+      "alt": "Green Freight B-Double (Also known as B-Train).",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double highway Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -5099,7 +5181,24 @@
        "url": "https://primemovermag.com.au/heavy-vehicle-industry-urged-to-prepare-for-severe-weather-season/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Road_train_passing_through_Edward%27s_Creek%2C_Central_Australia%2C_on_way_to_Alice_Springs%2C_9_May_1934.jpg/1920px-Road_train_passing_through_Edward%27s_Creek%2C_Central_Australia%2C_on_way_to_Alice_Springs%2C_9_May_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Road_train_passing_through_Edward%27s_Creek,_Central_Australia,_on_way_to_Alice_Springs,_9_May_1934.jpg",
+      "what": "Road train passing through Edward's Creek, Central Australia, on way to Alice Springs, 9 May 1934",
+      "alt": "Government road train passing through Edward's Creek, Central Australia , on the way to Alice Springs , on 9 May 1934. From a hand-tinted print of a photograph taken by an Edward's Creek resident.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "road train outback Australia",
+      "auto": true,
+      "states": [
+       "NT"
+      ]
+     }
     }
    ]
   },
