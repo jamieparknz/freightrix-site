@@ -23,7 +23,24 @@
      "ids": [
       "news-9557155768"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Volvo_FM_Electric%2C_VCV_Australia%2C_Brisbane_South_Branch%2C_2023%2C_02.jpg/1920px-Volvo_FM_Electric%2C_VCV_Australia%2C_Brisbane_South_Branch%2C_2023%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Volvo_FM_Electric,_VCV_Australia,_Brisbane_South_Branch,_2023,_02.jpg",
+      "what": "Volvo FM Electric, VCV Australia, Brisbane South Branch, 2023, 02",
+      "alt": "Volvo FM Electric, VCV Australia, Brisbane South Branch, 2023",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "Volvo electric truck",
+      "auto": true,
+      "states": [
+       "QLD"
+      ]
+     }
     }
    ]
   },
@@ -56,7 +73,24 @@
        "url": "https://www.railexpress.com.au/a-year-of-progress-for-the-rail-industry/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/HL203_%2B_FL220_%2B_train_Fremantle%2C_2019_%2801%29.jpg/1920px-HL203_%2B_FL220_%2B_train_Fremantle%2C_2019_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HL203_%2B_FL220_%2B_train_Fremantle,_2019_(01).jpg",
+      "what": "HL203 + FL220 + train Fremantle, 2019 (01)",
+      "alt": "View of Watco Australia locomotives nos. HL203 and FL220 approaching Fremantle railway station with a train of intermodal wagons bound for the North Quay rail terminal at the Port of Fremantle , Weste",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "intermodal terminal Australia",
+      "auto": true,
+      "states": [
+       "WA"
+      ]
+     }
     }
    ]
   },
@@ -348,7 +382,24 @@
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWEtV3NSUkRWbkdMbkhsX25SZUZtcXJ5a0VCRlc5OXExYjA1QVNIZWdiRGZEeWxiUzhPMGY4RkYteV9FRTVyaTRtX2tYZHp6NlJQQ1pMYUc3UmxwSWR5RDhfN29Ya1EyOTQxR3ZwQ3dLd0xXMTBqQk9YREV1UFdvTUQxeVpHUHo5a0xWS3ZyQ0dCbkl0NnRVQmNHZDFoSk5TNEpvdmMwZklpNGRER05EYjVtS012Zw?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Service_station_in_Boddington%2C_Western_Australia%2C_2022.jpg/1920px-Service_station_in_Boddington%2C_Western_Australia%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Service_station_in_Boddington,_Western_Australia,_2022.jpg",
+      "what": "Service station in Boddington, Western Australia, 2022",
+      "alt": "Service station in Boddington, Western Australia, 2022",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "service station Australia",
+      "auto": true,
+      "states": [
+       "WA"
+      ]
+     }
     }
    ]
   },
@@ -376,17 +427,17 @@
      ],
      "edited": true,
      "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Shell_Fuel_Tanker_%2826554861513%29.jpg/1920px-Shell_Fuel_Tanker_%2826554861513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "FotoSleuth",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Shell_Fuel_Tanker_(26554861513).jpg",
-      "what": "Shell Fuel Tanker (26554861513)",
-      "alt": "Shell Fuel Tanker",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Shell_Service_Station_Gympie_Rd_Aspley_P1110232.jpg/1920px-Shell_Service_Station_Gympie_Rd_Aspley_P1110232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "John Robert McPherson",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Shell_Service_Station_Gympie_Rd_Aspley_P1110232.jpg",
+      "what": "Shell Service Station Gympie Rd Aspley P1110232",
+      "alt": "Shell Service Station Gympie Road, Aspley.",
       "caption": "",
       "kind": "file",
       "source": "Wikimedia Commons",
-      "subject": "fuel tanker truck Australia",
+      "subject": "service station Australia",
       "auto": true,
       "states": []
      }
@@ -425,19 +476,21 @@
       }
      ],
      "auto_photo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/B_double_logging_truck_in_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Fir0002 at en.wikipedia",
-      "license": "CC BY-SA 3.0",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "page": "https://commons.wikimedia.org/wiki/File:B_double_logging_truck_in_Australia.jpg",
-      "what": "B double logging truck in Australia",
-      "alt": "A logging truck",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/A-Triple_road_trains_in_Queensland%2C_Australia%2C_2024%2C_02.jpg/1920px-A-Triple_road_trains_in_Queensland%2C_Australia%2C_2024%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A-Triple_road_trains_in_Queensland,_Australia,_2024,_02.jpg",
+      "what": "A-Triple road trains in Queensland, Australia, 2024, 02",
+      "alt": "A-Triple road trains in Queensland, Australia, 2024",
       "caption": "",
       "kind": "file",
       "source": "Wikimedia Commons",
-      "subject": "B-double truck Australia",
+      "subject": "road train Australia",
       "auto": true,
-      "states": []
+      "states": [
+       "QLD"
+      ]
      }
     }
    ]
@@ -599,19 +652,21 @@
       }
      ],
      "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/B_double_yass_truck_stop.JPG/1920px-B_double_yass_truck_stop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "John Hewat from Canberra Australia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/00_4591_Road_train_-_Great_Northern_Highway_%28Western_Australia%29.jpg/1920px-00_4591_Road_train_-_Great_Northern_Highway_%28Western_Australia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "W. Bulach",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:B_double_yass_truck_stop.JPG",
-      "what": "B double yass truck stop",
-      "alt": "b double semi trailer at Yass truck stop on the Hume Valley",
+      "page": "https://commons.wikimedia.org/wiki/File:00_4591_Road_train_-_Great_Northern_Highway_(Western_Australia).jpg",
+      "what": "00 4591 Road train - Great Northern Highway (Western Australia)",
+      "alt": "Road Train mit insgesamt 16 Achsen, gesehen in Westaustralien, Great Northern Highway. In Australien ist eine Lastwagenkombination bis zu einer maximalen L\u00e4nge von 54 Metern zul\u00e4ssig.",
       "caption": "",
       "kind": "file",
       "source": "Wikimedia Commons",
-      "subject": "B-double truck Australia",
+      "subject": "road train Australia",
       "auto": true,
-      "states": []
+      "states": [
+       "WA"
+      ]
      }
     }
    ]
@@ -998,21 +1053,21 @@
       }
      ],
      "auto_photo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Red_B-double_truck_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "ScottDavis",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Red_B-double_truck_(cropped).jpg",
-      "what": "Red B-double truck (cropped)",
-      "alt": "A red B-Double truck on the Sturt Highway at the Victoria - South Australia border",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Berrimah_rail_maintenance_depot_and_freight_terminal_%28Darwin%2C_Northern_Territory%29_from_level_crossing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Bidgee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Berrimah_rail_maintenance_depot_and_freight_terminal_(Darwin,_Northern_Territory)_from_level_crossing.jpg",
+      "what": "Berrimah rail maintenance depot and freight terminal (Darwin, Northern Territory) from level crossing",
+      "alt": "View towards the Berrimah (Darwin) maintenance depot and freight terminal at the northern end of the Tarcoola\u2013Darwin railway line.",
       "caption": "",
       "kind": "file",
       "source": "Wikimedia Commons",
-      "subject": "B-double truck Australia",
+      "subject": "freight depot Australia",
       "auto": true,
       "states": [
-       "SA",
-       "VIC"
+       "NT",
+       "SA"
       ]
      }
     }
@@ -1243,22 +1298,7 @@
        "url": "https://www.nhvr.gov.au/news/2026/12/23/heavy-vehicle-travel-update-abercrombie-bridge-load-limit-reduction-and-detour",
        "kind": "original"
       }
-     ],
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Houghton_Highway.png/1920px-Houghton_Highway.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Mount isa resident",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Houghton_Highway.png",
-      "what": "Houghton Highway",
-      "alt": "Houghton Highway and Ted Smout Memorial Bridge taken from Brighton Park (2026)",
-      "caption": "",
-      "kind": "file",
-      "source": "Wikimedia Commons",
-      "subject": "highway bridge Australia",
-      "auto": true,
-      "states": []
-     }
+     ]
     }
    ]
   },
