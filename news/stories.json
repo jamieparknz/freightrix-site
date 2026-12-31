@@ -5133,7 +5133,22 @@
        "url": "https://primemovermag.com.au/heavy-vehicle-industry-urged-to-prepare-for-severe-weather-season/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Road_train_%2819754667713%29.jpg/1920px-Road_train_%2819754667713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "David Elliott from UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Road_train_(19754667713).jpg",
+      "what": "Road train (19754667713)",
+      "alt": "Outback Australia near Windorah",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "road train outback Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -5504,7 +5519,22 @@
        "url": "https://www.nhvr.gov.au/news/2026/12/08/heavy-vehicle-accreditation-hva-and-grain-access-notice-updates",
        "kind": "original"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Holden_race_truck%2C_30_November_2012.jpg/1920px-Holden_race_truck%2C_30_November_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "vijay chennupati from sydney, australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Holden_race_truck,_30_November_2012.jpg",
+      "what": "Holden race truck, 30 November 2012",
+      "alt": "Holden team truck",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -5537,7 +5567,24 @@
        "url": "https://primemovermag.com.au/medlog-develops-new-riverina-terminal/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Port_of_Melbourne_from_Flagstaff_Gardens-03.jpg/1920px-Port_of_Melbourne_from_Flagstaff_Gardens-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tangerineduel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Port_of_Melbourne_from_Flagstaff_Gardens-03.jpg",
+      "what": "Port of Melbourne from Flagstaff Gardens-03",
+      "alt": "Port of Melbourne seen from top of Flagstaff Gardens, 22nd November 2010.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "Port of Melbourne",
+      "auto": true,
+      "states": [
+       "VIC"
+      ]
+     }
     }
    ]
   },
@@ -5596,7 +5643,22 @@
      "ids": [
       "news-6148733860"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hino_Team_Sugawara_truck_part.jpg/1920px-Hino_Team_Sugawara_truck_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Syced",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Hino_Team_Sugawara_truck_part.jpg",
+      "what": "Hino Team Sugawara truck part",
+      "alt": "Dakar racing",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "Hino truck",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -5962,6 +6024,23 @@
        "copied": false
       },
       "at": "2026-12-07T08:08+00:00"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Abandoned_service_station_in_Norseman%2C_Western_Australia.jpg/1920px-Abandoned_service_station_in_Norseman%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Abandoned_service_station_in_Norseman,_Western_Australia.jpg",
+      "what": "Abandoned service station in Norseman, Western Australia",
+      "alt": "Abandoned service station in Norseman, Western Australia",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "service station Australia",
+      "auto": true,
+      "states": [
+       "WA"
+      ]
      }
     }
    ]
