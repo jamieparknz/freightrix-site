@@ -382,7 +382,24 @@
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWEtV3NSUkRWbkdMbkhsX25SZUZtcXJ5a0VCRlc5OXExYjA1QVNIZWdiRGZEeWxiUzhPMGY4RkYteV9FRTVyaTRtX2tYZHp6NlJQQ1pMYUc3UmxwSWR5RDhfN29Ya1EyOTQxR3ZwQ3dLd0xXMTBqQk9YREV1UFdvTUQxeVpHUHo5a0xWS3ZyQ0dCbkl0NnRVQmNHZDFoSk5TNEpvdmMwZklpNGRER05EYjVtS012Zw?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Service_station_in_Boddington%2C_Western_Australia%2C_2022.jpg/1920px-Service_station_in_Boddington%2C_Western_Australia%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Service_station_in_Boddington,_Western_Australia,_2022.jpg",
+      "what": "Service station in Boddington, Western Australia, 2022",
+      "alt": "Service station in Boddington, Western Australia, 2022",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "service station Australia",
+      "auto": true,
+      "states": [
+       "WA"
+      ]
+     }
     }
    ]
   },
@@ -616,7 +633,24 @@
        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QLW15QVRIUm9UcHJWMFFOZmY5dWkyWU1tT21tRlQ3VnVtak96c0RFWW9URUJXeFlVUG1GUjNqcHZFTHFRTWRvTVJXdGc2d2JVMnEyT0x4NUJjV202SVdJUFNCZFpCbDJScm96YXc4UVoxTC14dlJkNzRLR2ZtUQ?oc=5",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2023-08-17_Little_Billabong_Rest_Area-01.jpg/1920px-2023-08-17_Little_Billabong_Rest_Area-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tangerineduel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2023-08-17_Little_Billabong_Rest_Area-01.jpg",
+      "what": "2023-08-17 Little Billabong Rest Area-01",
+      "alt": "Little Billabong Rest Area, with part of a truck trailer in view.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "truck rest area Australia",
+      "auto": true,
+      "states": [
+       "NSW"
+      ]
+     }
     }
    ]
   },
@@ -2120,7 +2154,22 @@
        "url": "https://www.fullyloaded.com.au/nhvr-results-show-compliance-issues-on-alternate-routes/",
        "kind": "report"
       }
-     ]
+     ],
+     "auto_photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/B_double_logging_truck_in_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Fir0002 at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:B_double_logging_truck_in_Australia.jpg",
+      "what": "B double logging truck in Australia",
+      "alt": "A logging truck",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
