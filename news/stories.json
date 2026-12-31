@@ -6204,7 +6204,22 @@
      "ids": [
       "news-9833106356"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Hino_155_truck_facing_towards_Sustainability_Research_and_Engineering_building.jpg/1920px-Hino_155_truck_facing_towards_Sustainability_Research_and_Engineering_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Evan0512",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hino_155_truck_facing_towards_Sustainability_Research_and_Engineering_building.jpg",
+      "what": "Hino 155 truck facing towards Sustainability Research and Engineering building",
+      "alt": "Hino 155 truck facing towards Sustainability Research and Engineering building",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "Hino truck",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -6427,7 +6442,22 @@
      "ids": [
       "news-1415929194"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/First_Choice_of_Myrtleford_logging_truck.jpg/1920px-First_Choice_of_Myrtleford_logging_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "LukeRobinson1",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:First_Choice_of_Myrtleford_logging_truck.jpg",
+      "what": "First Choice of Myrtleford logging truck",
+      "alt": "First Choice Myrtleford's T908 hooked up to a double log skell it's a lovely beast all round",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   },
@@ -6453,7 +6483,22 @@
      "ids": [
       "news-1669577542"
      ],
-     "edited": true
+     "edited": true,
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jim_Beam_Racing_truck%2C_30_November_2012.jpg/1920px-Jim_Beam_Racing_truck%2C_30_November_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "vijay chennupati from sydney, australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jim_Beam_Racing_truck,_30_November_2012.jpg",
+      "what": "Jim Beam Racing truck, 30 November 2012",
+      "alt": "Jim Beam team truck",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": []
+     }
     }
    ]
   }
