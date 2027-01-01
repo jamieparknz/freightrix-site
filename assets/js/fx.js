@@ -20,12 +20,14 @@ const ICO={play:'<path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none"
 (()=>{if(!API||navigator.webdriver||ls('fx-editors'))return;const d=JSON.stringify({p:location.pathname,r:document.referrer.split('/').slice(0,3).join('/'),s:QS.get('utm_source')||''});
   try{if(!(navigator.sendBeacon&&navigator.sendBeacon(API+'/hit',d)))fetch(API+'/hit',{method:'POST',body:d,keepalive:true}).catch(()=>{})}catch{}})();
 
-/* ---- layers: the menu and search. Escape and Back both close them, and a link in one takes its place in the history */
-const layer=(open,close)=>{let on=false,due=0;const shut=()=>{if(!on)return;on=false;close()};
+/* ---- layers: the menu and search. Escape and Back both close them, and a link in one takes its place in the history.
+   One at a time: opening the second shuts the first and uses its place, so Back still takes one press */
+let layerOn=null;
+const layer=(open,close)=>{let on=false,due=0;const off=()=>{on=false;if(layerOn===me)layerOn=null;close()},shut=()=>{if(on)off()};
   addEventListener('popstate',()=>{if(due)due--;else shut()});
-  return{get on(){return on},open(){if(on)return;on=true;history.pushState({...history.state,layer:1},'');open()},close(){if(on){shut();due++;history.back()}},
-    go(e){const a=e.target.closest('a[href]');if(!a||!on||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();on=false;const u=new URL(a.href);close();
-      if(u.href.split('#')[0]===location.href.split('#')[0]){due++;history.back();if(u.hash)setTimeout(()=>{location.hash='';location.hash=u.hash},60);else scrollTo({top:0})}else location.replace(a.href)}}};
+  const me={get on(){return on},shut,open(){if(on)return;const was=layerOn;if(was)was.shut();else history.pushState({...history.state,layer:1},'');on=true;layerOn=me;open()},close(){if(on){off();due++;history.back()}},
+    go(e){const a=e.target.closest('a[href]');if(!a||!on||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();const u=new URL(a.href);off();
+      if(u.href.split('#')[0]===location.href.split('#')[0]){due++;history.back();if(u.hash)setTimeout(()=>{location.hash='';location.hash=u.hash},60);else scrollTo({top:0})}else location.replace(a.href)}};return me};
 (()=>{const m=$('#menu'),bs=$$('.mo');if(!m)return;let from;
   const L=layer(()=>{m.hidden=false;m.scrollTop=0;bs.forEach(b=>b.setAttribute('aria-expanded','true'))},()=>{m.hidden=true;bs.forEach(b=>b.setAttribute('aria-expanded','false'))});
   bs.forEach(b=>b.addEventListener('click',()=>{from=b;L.on?L.close():L.open()}));m.addEventListener('click',e=>L.go(e));
@@ -33,22 +35,38 @@ const layer=(open,close)=>{let on=false,due=0;const shut=()=>{if(!on)return;on=f
   addEventListener('keydown',e=>{if(e.key==='Escape'&&L.on){L.close();from?.focus()}});
   m.addEventListener('focusout',e=>{if(L.on&&e.relatedTarget&&!e.relatedTarget.closest('#menu,.mo'))L.close()})})();
 
-/* ---- search: stories, lanes, cities and pages from one box */
-(()=>{const d=$('#sd'),q=$('#sq'),res=$('#res'),none=$('#rn');if(!d||!d.showModal)return;let data=null,asked=null;
+/* ---- search: stories, lanes, cities and pages from the field in the header. It grows when it is pressed, and the results drop from it */
+(()=>{const d=$('#sd'),q=$('#sq'),p=$('#slist'),res=$('#res'),none=$('#rn'),head=$('#scount'),top=$('.top'),sb=$('.sb',d);if(!d)return;let data=null,asked=null,from=null;
   const note=t=>{none.textContent=t;none.hidden=!t};
+  const kind=u=>/^corridor|^linehaul|^incidents/.test(u)?'road':/^news|^brief|^weekly/.test(u)?'news':/^diesel|^fuel/.test(u)?'fuel':/^listen/.test(u)?'ear':'page';
+  /* the words typed, marked in a title. Each piece is made safe by itself, so nothing typed is ever run */
+  const lit=(t,w)=>w.length?t.split(new RegExp('('+w.map(v=>v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','i')).map((s,i)=>i%2?'<mark>'+esc(s)+'</mark>':esc(s)).join(''):esc(t);
   const draw=()=>{if(!data)return;const w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),hit=x=>w.every(v=>x.k.includes(v));
-    const rows=w.length?data.filter(hit).sort((a,b)=>w.every(v=>b.t.toLowerCase().includes(v))-w.every(v=>a.t.toLowerCase().includes(v))).slice(0,20):data.filter(x=>x.s);
-    res.innerHTML=rows.map(x=>`<li><a href="${esc(d.dataset.up+x.u)}"><b>${esc(x.t)}</b><span class="q s">${esc(x.n)}</span></a></li>`).join('');
+    const all=w.length?data.filter(hit).sort((a,b)=>w.every(v=>b.t.toLowerCase().includes(v))-w.every(v=>a.t.toLowerCase().includes(v))):data.filter(x=>x.s),rows=all.slice(0,20);
+    res.innerHTML=rows.map(x=>`<li><a href="${esc(d.dataset.up+x.u)}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${kind(x.u)}"/></svg><span><b>${lit(x.t,w)}</b><span class="q s">${lit(x.n,w)}</span></span></a></li>`).join('');
+    res.classList.toggle('typed',!!w.length);p.scrollTop=0;head.textContent=!rows.length?'':!w.length?'Go to':all.length>20?'First 20 of '+all.length+' results':all.length===1?'1 result':all.length+' results';
     note(rows.length?'':'Nothing found for "'+q.value.trim()+'". Try a city, a highway or a company.')};
   const load=()=>{if(data)return draw();note('Loading');asked=asked||fetch(d.dataset.src).then(r=>{if(!r.ok)throw 0;return r.json()});
     asked.then(j=>{data=j.map(x=>({...x,k:(x.t+' '+x.n+' '+(x.w||'')).toLowerCase()}));note('');draw()},()=>{asked=null;note('Search could not load. Check your connection and type again.')})};
-  const L=layer(()=>{d.showModal();q.select();load()},()=>d.close());
-  $$('.sb').forEach(b=>b.addEventListener('click',()=>L.open()));$('#sx').addEventListener('click',()=>L.close());
-  d.addEventListener('cancel',e=>{e.preventDefault();L.close()});d.addEventListener('click',e=>{if(e.target===d)L.close();else if(e.target.closest('#res'))L.go(e)});
-  q.addEventListener('input',()=>data?draw():load());
-  d.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();return L.close()}const a=$$('a',res),i=a.indexOf(document.activeElement);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=i+(e.key==='ArrowDown'?1:-1);(n<0?q:a[Math.min(n,a.length-1)])?.focus()}
-    if(e.key==='Enter'&&document.activeElement===q){e.preventDefault();a[0]?.click()}});
-  addEventListener('keydown',e=>{if(e.key==='/'&&!d.open&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)&&!e.target.isContentEditable){e.preventDefault();L.open()}})})();
+  const show=on=>{top.classList.toggle('seek',on);const h=document.documentElement;if(on)h.classList.toggle('bar',innerWidth>h.clientWidth);h.classList.toggle('still',on);p.hidden=!on;sb.setAttribute('aria-expanded',on);q.placeholder=on?'A lane, a city, a story':'Search'};
+  const L=layer(()=>{show(true);q.focus({preventScroll:true});load()},()=>{show(false);q.value='';res.innerHTML='';if(d.contains(document.activeElement))q.blur()});
+  const open=()=>{if(L.on)return;const a=document.activeElement;from=a&&a!==document.body&&a!==q?a:null;L.open()};
+  const leave=()=>{L.close();from?.focus({preventScroll:true})};
+  $$('.sb').forEach(b=>b.addEventListener('click',open));$('#sx').addEventListener('click',leave);
+  /* a Tab into the field only rings it: it opens for a press, a letter, Enter or the down arrow */
+  $('.fb',d).addEventListener('click',e=>{if(!e.target.closest('#sx')){open();q.focus()}});
+  q.addEventListener('input',()=>{open();data?draw():load()});res.addEventListener('click',e=>L.go(e));
+  /* a press outside shuts it. A link out there still goes where it says, and Back returns to this page */
+  document.addEventListener('click',e=>{if(!L.on||e.target.closest('#sd,.sb'))return;if(e.target.closest('a[href]'))L.go(e);else L.close()});
+  d.addEventListener('keydown',e=>{if(!L.on){if(e.target===q&&(e.key==='ArrowDown'||e.key==='Enter')){e.preventDefault();open()}return}
+    const a=$$('a',res),i=a.indexOf(document.activeElement);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=i+(e.key==='ArrowDown'?1:-1);(n<0?q:a[Math.min(n,a.length-1)])?.focus()}
+    else if(e.key==='Enter'&&e.target===q){e.preventDefault();if(q.value.trim())a[0]?.click()}
+    else if(e.key==='Tab')setTimeout(()=>{if(L.on&&!d.contains(document.activeElement))L.close()});
+    else if(i>=0&&e.key.length===1&&e.key!==' '&&!e.metaKey&&!e.ctrlKey&&!e.altKey)q.focus()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&L.on){e.preventDefault();leave()}
+    if(e.key==='/'&&!L.on&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)&&!e.target.isContentEditable){e.preventDefault();open()}});
+  /* the results stop above a phone's keyboard */
+  const vv=window.visualViewport;if(vv){const fit=()=>d.style.setProperty('--vh',vv.height+'px');vv.addEventListener('resize',fit);fit()}})();
 
 /* ---- the player. It remembers where it was, so the next page carries on. A browser that refuses to start sound by itself shows it paused */
 const player=(()=>{const p=$('#pl');if(!p)return null;const au=new Audio(),b=$('#pp'),k=$('#pk'),ps=$('#ps'),pt=$('#pt'),pr=$('#pr');au.preload='none';
@@ -106,15 +124,26 @@ const fold=(b,box,on)=>{b.setAttribute('aria-expanded',on);box.hidden=!on};
   $$('main details').forEach((d,i)=>{const k='d'+i;if(open.has(k))d.open=true;d.addEventListener('toggle',()=>{d.open?open.add(k):open.delete(k);note()})});
   $$('.gists button').forEach((b,i)=>{const k='g'+i,box=$('.gist',b.closest('li'));fold(b,box,open.has(k));b.addEventListener('click',()=>{const on=box.hidden;fold(b,box,on);on?open.add(k):open.delete(k);note()})})})();
 
-/* ---- lists that start short: data-step is how many lines to add, data-pick picks by topic */
-$$('[data-list]').forEach(box=>{const id=box.dataset.list,step=+box.dataset.step,rows=[...box.children],more=$('#'+id+'-more'),count=$('#'+id+'-count'),pick=$('#'+id+'-pick'),bs=pick?$$('button',pick):[];
+/* ---- the billboard: the next story every seven seconds. It waits for a pointer or the keyboard on it and for a hidden tab. A reader can pause it
+   or pick a story (WCAG 2.2.2), and the seven seconds start again after every change. It starts paused for a reader who asked for less motion */
+(()=>{const b=$('#bb'),p=b&&$('.bbp',b);if(!p)return;const s=$$('.bbs',b),d=$$('.bbn',b);let i=0,t,over=false,key=false,off=calm;
+  const show=n=>{i=n%s.length;s.forEach((x,k)=>x.classList.toggle('on',k===i));d.forEach((x,k)=>k===i?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'));clearInterval(t);t=setInterval(()=>{if(!off&&!over&&!key&&!document.hidden)show(i+1)},7000)};
+  const face=()=>{p.setAttribute('aria-label',off?'Play the billboard':'Pause the billboard');$('svg',p).innerHTML=off?ICO.play:ICO.pause},note=()=>keep('bb',off?i:null);
+  p.addEventListener('click',()=>{off=!off;face();if(!off)show(i+1);note()});d.forEach((x,n)=>x.addEventListener('click',()=>{off=true;face();show(n);note()}));
+  b.addEventListener('pointerenter',e=>over=e.pointerType==='mouse');b.addEventListener('pointerleave',()=>over=false);
+  b.addEventListener('focusin',e=>key=e.target!==p&&e.target.matches(':focus-visible'));b.addEventListener('focusout',()=>key=false);
+  const was=kept('bb');if(was!=null)off=true;face();show(was||0)})();
+
+/* ---- lists that start short: data-step is how many lines to add, data-pick picks by topic.
+   Where "more" is a link the list never grows: the link goes to the page with every line, on the topic picked */
+$$('[data-list]').forEach(box=>{const id=box.dataset.list,step=+box.dataset.step,rows=[...box.children],more=$('#'+id+'-more'),count=$('#'+id+'-count'),pick=$('#'+id+'-pick'),bs=pick?$$('button',pick):[],all=more.getAttribute('href');
   const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),hash=()=>bs.find(b=>b.dataset.v&&slug(b.dataset.v)===location.hash.slice(1))?.dataset.v||'';
-  let st=kept(id)||{v:'',n:step};if(box.dataset.hash!=null)st={v:hash(),n:st.v===hash()?st.n:step};
-  const hits=()=>rows.filter(r=>!st.v||r.dataset.v===st.v),draw=()=>{const h=hits();rows[0]?.parentElement.classList.add('on');rows.forEach(r=>r.hidden=true);h.slice(0,st.n).forEach(r=>r.hidden=false);more.hidden=h.length<=st.n;
+  let st=kept(id)||{v:'',n:step};if(all)st.n=step;if(box.dataset.hash!=null)st={v:hash(),n:st.v===hash()?st.n:step};
+  const hits=()=>rows.filter(r=>!st.v||r.dataset.v===st.v),draw=()=>{const h=hits();rows[0]?.parentElement.classList.add('on');rows.forEach(r=>r.hidden=true);h.slice(0,st.n).forEach(r=>r.hidden=false);if(all)more.href=all+(st.v?'#'+slug(st.v):'');else more.hidden=h.length<=st.n;
     if(count)count.textContent=Math.min(st.n,h.length)+' of '+h.length;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st.v))};
   const save=()=>{if(box.dataset.hash!=null)try{history.replaceState({...history.state,[id]:st},'',st.v?'#'+slug(st.v):location.pathname+location.search)}catch{}else keep(id,st)};
   bs.forEach(b=>b.addEventListener('click',()=>{st={v:b.dataset.v,n:step};draw();save();b.scrollIntoView({block:'nearest',inline:'center'})}));
-  more.addEventListener('click',()=>{const k=st.n;st={...st,n:box.dataset.all!=null?rows.length:k+step};draw();save();(hits()[k]?.matches('a,button')?hits()[k]:$('a,button',hits()[k]))?.focus()});
+  if(!all)more.addEventListener('click',()=>{const k=st.n;st={...st,n:box.dataset.all!=null?rows.length:k+step};draw();save();(hits()[k]?.matches('a,button')?hits()[k]:$('a,button',hits()[k]))?.focus()});
   if(box.dataset.hash!=null)addEventListener('hashchange',()=>{if(hash()!==st.v){st={v:hash(),n:step};draw()}});
   if(pick)pick.hidden=false;draw()});
 
@@ -153,9 +182,15 @@ function priceChart(el,s,o={}){const w=el.clientWidth;if(!w||!s.length)return;co
 const onWidth=(el,f)=>{let w=el.clientWidth;new ResizeObserver(()=>{if(el.clientWidth!==w){w=el.clientWidth;f()}}).observe(el)};
 /* a chart with period buttons above it: <div class="chart" data-chart="id"> and a <script type="application/json" id="id"> with the days */
 $$('[data-chart]').forEach(el=>{const s=JSON.parse($('#'+el.dataset.chart).textContent),seg=$('#'+el.dataset.chart+'-seg'),say=$('#'+el.dataset.chart+'-say'),name=el.dataset.name;let r=kept(el.dataset.chart)||+el.dataset.r||66;
-  const draw=()=>priceChart(el,s.slice(-r),{say,name});if(seg){seg.hidden=false;$$('button',seg).forEach(b=>{const on=()=>b.setAttribute('aria-pressed',+b.dataset.r===r);on();b.addEventListener('click',()=>{r=+b.dataset.r;keep(el.dataset.chart,r);$$('button',seg).forEach(x=>x.setAttribute('aria-pressed',x===b));draw()})})}
+  const before=el.dataset.before,draw=()=>priceChart(el,s.slice(-r),{say,name,...(before&&{note:p=>before+dmy(p[0])+': '+p[1].toFixed(1)+' cents a litre'})});if(seg){seg.hidden=false;$$('button',seg).forEach(b=>{const on=()=>b.setAttribute('aria-pressed',+b.dataset.r===r);on();b.addEventListener('click',()=>{r=+b.dataset.r;keep(el.dataset.chart,r);$$('button',seg).forEach(x=>x.setAttribute('aria-pressed',x===b));draw()})})}
   draw();onWidth(el,draw)});
 /* a pressed button in a group of them */
 const press=(box,b)=>$$('button',box).forEach(x=>x.setAttribute('aria-pressed',x===b));
 /* copy words, and say so on the button that was pressed */
 const copy=(b,text)=>{const was=b.dataset.w||(b.dataset.w=b.textContent),done=w=>{b.textContent=w;clearTimeout(b.t);b.t=setTimeout(()=>b.textContent=was,2500)};(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>done('Copied'),()=>done('Could not copy'))};
+/* ---- the home page's map: point at a delay in the list or at its pin, and both light up with their road. Both are plain links to the board */
+(()=>{const box=$('.nmap');if(!box)return;const tip=$('.tip',box),pins=$$('.pin',box),rows=$$('.roads li[data-i]');
+  const on=i=>{box.classList.toggle('on',i!=null);for(const e of[...pins,...rows])e.classList.toggle('sel',e.dataset.i===i);$$('[data-on]',box).forEach(e=>e.classList.toggle('sel',i!=null&&e.dataset.on.split(' ').includes(i)));
+    const r=rows.find(x=>x.dataset.i===i),p=pins.find(x=>x.dataset.i===i);tip.hidden=!(r&&p);if(tip.hidden)return;tip.innerHTML=`<b>${esc($('b',r).textContent)}</b>${esc($('em',r).textContent)}`;
+    const a=box.getBoundingClientRect(),b=$('.body',p).getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,top=b.top-a.top-h-10;tip.style.left=Math.max(8,Math.min(a.width-w-8,b.left+b.width/2-a.left-w/2))+'px';tip.style.top=(top>8?top:b.bottom-a.top+10)+'px'};
+  for(const e of[...pins,...rows]){e.addEventListener('pointerenter',v=>{if(v.pointerType==='mouse')on(e.dataset.i)});e.addEventListener('pointerleave',()=>on(null));e.addEventListener('focusin',()=>on(e.dataset.i));e.addEventListener('focusout',()=>on(null))}})();

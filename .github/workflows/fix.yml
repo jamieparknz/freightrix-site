@@ -139,6 +139,8 @@ jobs:
           EDITOR_KEY: ${{ secrets.EDITOR_KEY }}
           EDITOR_EMAILS: ${{ secrets.EDITOR_EMAILS || vars.EDITOR_EMAILS }}
           BEEHIIV_API_KEY: ${{ secrets.BEEHIIV_API_KEY }}
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}          # optional: a second source of story photos (photofinder.py)
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
           FROM_EMAIL: ${{ vars.FROM_EMAIL }}
           SITE_URL: ${{ vars.SITE_URL }}
           SENDER_IDENTITY: ${{ vars.SENDER_IDENTITY }}
@@ -152,6 +154,7 @@ jobs:
           BEEHIIV_PUBLICATION_ID: ${{ vars.BEEHIIV_PUBLICATION_ID }}
           BEEHIIV_CAN_POST: ${{ vars.BEEHIIV_CAN_POST }}
           LIVE_SENDS: ${{ vars.LIVE_SENDS }}
+          FREIGHTIX_RETAIL_WA: "1"       # Perth's daily retail diesel price, from WA FuelWatch. "0" turns it off
         run: bash code/network-watch/runner.sh "$JOB"
 
       # A publish is a push to main, which GitHub Pages picks up. This asks for the rebuild as well, in case a push made
