@@ -4426,7 +4426,7 @@
    ]
   },
   {
-   "slug": "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers",
+   "slug": "2026-12-07-strait-link-shipping-workers-cleared-to-vote-on-industrial-action",
    "first_day": "2026-12-07",
    "updated_day": "2026-12-07",
    "versions": [
@@ -4465,9 +4465,31 @@
       "on": "2027-01-01",
       "note": "An earlier version of this story said the vote could disrupt Bass Strait freight. None of our sources says that, so it has been removed.",
       "print": "bed5aeaddd721a29"
+     },
+     "checked": "2027-01-01",
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Coode_Island_Container_Docks_-_panoramio.jpg/1920px-Coode_Island_Container_Docks_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Stephen Digby",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Coode_Island_Container_Docks_-_panoramio.jpg",
+      "what": "Coode Island Container Docks - panoramio",
+      "alt": "Coode Island Container Docks",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "container ship Australia port",
+      "auto": true,
+      "states": [
+       "VIC"
+      ]
      }
     }
-   ]
+   ],
+   "aliases": [
+    "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers"
+   ],
+   "was": "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers"
   }
  ]
 }
