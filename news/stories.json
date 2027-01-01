@@ -75,12 +75,12 @@
      "when": "",
      "story": "In an end of year review published by Rail Express, ARA Chief Executive Caroline Wilkie pointed to major project milestones. They include the opening of Auckland\u2019s City Rail Link and Sydney Metro Southwest, alongside work on Queensland\u2019s Cross River Rail and Melbourne\u2019s Suburban Rail Loop East.\n\nThe review does not mention that the Victorian Government has since put the Suburban Rail Loop under review. It will sign no new contracts until that review ends.\n\nRail freight also featured. The Federal Government committed an additional $1.75 billion to the Australian Rail Track Corporation and launched the $55 million Transport Resilience and Capacity Kickstart (TRACK) pilot program for rail and sea freight.\n\nThe ARA also listed Queensland\u2019s Freight Delivery Plan and Victoria\u2019s Rail Freight Plan as steps towards more efficient freight and greater use of rail.\n\nFor 2027, the ARA\u2019s priorities are continued investment, better national rail standards, stronger freight networks and a workforce with the right skills.",
      "impact": "",
-     "topic": "Rules and regulation",
+     "topic": "Business",
      "outlets": 1,
      "verified": true,
      "sources": [
       "Caroline Wilkie, Australasian Railway Association, in Rail Express",
-      "Federal infrastructure minister",
+      "Department of Infrastructure",
       "Australian Developer"
      ],
      "ids": [
@@ -94,7 +94,7 @@
        "kind": "original"
       },
       {
-       "name": "Federal infrastructure minister",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/record-investment-freight-rail-network-and-consolidating-inland-rail",
        "kind": "original"
       },
@@ -251,11 +251,6 @@
        "name": "Yahoo Finance",
        "url": "https://au.finance.yahoo.com/news/janus-electric-stands-down-australian-233700451.html",
        "kind": "report"
-      },
-      {
-       "name": "Investing.com, share prices",
-       "url": "https://au.investing.com/equities/geodynamics-historical-data",
-       "kind": "report"
       }
      ],
      "corrected": {
@@ -318,11 +313,6 @@
       {
        "name": "Yahoo Finance",
        "url": "https://au.finance.yahoo.com/news/janus-electric-stands-down-australian-233700451.html",
-       "kind": "report"
-      },
-      {
-       "name": "Investing.com, share prices",
-       "url": "https://au.investing.com/equities/geodynamics-historical-data",
        "kind": "report"
       }
      ],
@@ -461,11 +451,6 @@
        "name": "Australian Government fuel statistics",
        "url": "https://fuelplan.gov.au/fuel-statistics",
        "kind": "original"
-      },
-      {
-       "name": "Yahoo News Australia",
-       "url": "https://au.news.yahoo.com/string-of-attacks-11000km-away-sparks-fuel-supply-fears-for-aussie-drivers-073000961.html",
-       "kind": "report"
       }
      ],
      "auto_photo": {
@@ -510,8 +495,8 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Queensland Government, 4 November 2026",
-      "Queensland Government, 8 April 2026",
+      "Queensland ministerial statements",
+      "Queensland ministerial statements",
       "ABC News, April 2026",
       "ABC News, July 2026",
       "AAP",
@@ -540,12 +525,12 @@
      },
      "source_links": [
       {
-       "name": "Queensland Government, 4 November 2026",
+       "name": "Queensland ministerial statements",
        "url": "https://statements.qld.gov.au/statements/106348",
        "kind": "original"
       },
       {
-       "name": "Queensland Government, 8 April 2026",
+       "name": "Queensland ministerial statements",
        "url": "https://statements.qld.gov.au/statements/104861",
        "kind": "original"
       },
@@ -772,10 +757,10 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Livestock, Bulk and Rural Carriers Association (LBRCA), oversize loads",
-      "LBRCA, diesel reserves",
-      "LBRCA, fuel tax credits",
-      "LBRCA, road user charge",
+      "Livestock and Rural Carriers Association",
+      "Livestock and Rural Carriers Association",
+      "Livestock and Rural Carriers Association",
+      "Livestock and Rural Carriers Association",
       "Prime Mover, oversize loads",
       "Prime Mover, fuel tax credits",
       "Region, ACCC investigation"
@@ -800,22 +785,22 @@
      },
      "source_links": [
       {
-       "name": "Livestock, Bulk and Rural Carriers Association (LBRCA), oversize loads",
+       "name": "Livestock and Rural Carriers Association",
        "url": "https://www.lbrca.org.au/lbrca-welcomes-nsw-action-on-osom-movements-but-warns-freight-cannot-wait-until-2028/",
        "kind": "original"
       },
       {
-       "name": "LBRCA, diesel reserves",
+       "name": "Livestock and Rural Carriers Association",
        "url": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
        "kind": "original"
       },
       {
-       "name": "LBRCA, fuel tax credits",
+       "name": "Livestock and Rural Carriers Association",
        "url": "https://www.lbrca.org.au/fuel-tax-credits-survive-myefo-truckies-call-for-may-budget-guarantee/",
        "kind": "original"
       },
       {
-       "name": "LBRCA, road user charge",
+       "name": "Livestock and Rural Carriers Association",
        "url": "https://www.lbrca.org.au/rural-carriers-welcome-road-user-charge-freeze-and-urges-treasurer-to-rule-out-fuel-tax-credit-changes/",
        "kind": "original"
       },
@@ -866,7 +851,7 @@
       "Small Caps",
       "Lindsay Australia FY2026 report",
       "The Motley Fool, on Aurizon",
-      "Mainfreight results"
+      "Mainfreight Australia"
      ],
      "ids": [
       "news-966401909"
@@ -899,7 +884,7 @@
        "kind": "report"
       },
       {
-       "name": "Mainfreight results",
+       "name": "Mainfreight Australia",
        "url": "https://www.mainfreight.com/getmedia/705a426f-0ad6-4709-bf27-ead49893969a/Mainfreight-Result-for-twelve-months-to-March-2026-Commentary.pdf?ext=.pdf",
        "kind": "original"
       }
@@ -1158,9 +1143,9 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "National Heavy Vehicle Regulator, court outcomes",
+      "NHVR",
       "Big Rigs",
-      "National Heavy Vehicle Regulator, 2020 case"
+      "NHVR"
      ],
      "ids": [
       "news-7194859254"
@@ -1168,7 +1153,7 @@
      "edited": true,
      "source_links": [
       {
-       "name": "National Heavy Vehicle Regulator, court outcomes",
+       "name": "NHVR",
        "url": "https://www.nhvr.gov.au/law-policies/court-outcomes",
        "kind": "original"
       },
@@ -1176,11 +1161,6 @@
        "name": "Big Rigs",
        "url": "https://bigrigs.com.au/2026/12/23/truckie-fined-53250-after-working-up-to-19-hours-a-day/",
        "kind": "report"
-      },
-      {
-       "name": "National Heavy Vehicle Regulator, 2020 case",
-       "url": "https://www.nhvr.gov.au/news/2020/08/25/queensland-company-found-guilty-of-breaching-safety-duty",
-       "kind": "original"
       }
      ],
      "corrected": {
@@ -1322,7 +1302,7 @@
       "Road Freight NSW, quoting Transport for NSW",
       "Owner Driver",
       "Big Rigs",
-      "Federal infrastructure minister, bypass opening"
+      "Department of Infrastructure"
      ],
      "ids": [
       "news-5608415432"
@@ -1345,7 +1325,7 @@
        "kind": "report"
       },
       {
-       "name": "Federal infrastructure minister, bypass opening",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/sydney-brisbane-historic-coffs-harbour-bypass-completes-pacific-highway-link",
        "kind": "original"
       }
@@ -1677,12 +1657,12 @@
      "when": "19 to 21 December 2026",
      "story": "The truck rolled over at about 4am on Saturday 19 December. It was carrying highly flammable liquids, corrosive substances and lithium ion batteries.\n\nTwo containers, each holding 1,000 litres, were damaged. Fire and Rescue NSW specialist crews were called in to remove about 2,000 litres of hazardous liquid.\n\nThe driver was taken to John Hunter Hospital and was reported to be in a stable condition.\n\nThe highway was closed in both directions for a second time on Sunday while crews worked at the scene. Traffic later moved in both directions under a contraflow on the southbound lanes. The ABC reported delays of between one and four hours.\n\nThe clean up was expected to run into Sunday night. The ABC reported on Monday that the highway had reopened north of Bulahdelah.",
      "impact": "",
-     "topic": "Safety and enforcement",
+     "topic": "Roads and infrastructure",
      "outlets": 1,
      "verified": true,
      "sources": [
       "ABC News",
-      "ABC Mid North Coast"
+      "ABC News"
      ],
      "ids": [
       "news-8874939551"
@@ -1702,7 +1682,7 @@
        "kind": "report"
       },
       {
-       "name": "ABC Mid North Coast",
+       "name": "ABC News",
        "url": "https://www.abc.net.au/news/2026-12-21/mid-north-coast-local-news-briefing/107522766",
        "kind": "report"
       }
@@ -1785,8 +1765,8 @@
      "outlets": 6,
      "verified": true,
      "sources": [
-      "Australian Government, bypass opening",
-      "Queensland Trucking Association, heavy vehicle access",
+      "Department of Infrastructure",
+      "QTA",
       "Prime Mover",
       "Big Rigs, dangerous goods update"
      ],
@@ -1809,12 +1789,12 @@
      },
      "source_links": [
       {
-       "name": "Australian Government, bypass opening",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/sydney-brisbane-historic-coffs-harbour-bypass-completes-pacific-highway-link",
        "kind": "original"
       },
       {
-       "name": "Queensland Trucking Association, heavy vehicle access",
+       "name": "QTA",
        "url": "https://www.qta.com.au/news/nsw-coffs-harbour-bypass-opening-soon-heavy-vehicle-access-arrangements",
        "kind": "report"
       },
@@ -2154,9 +2134,9 @@
      "outlets": 2,
      "verified": true,
      "sources": [
-      "NSW Government",
+      "NSW ministerial releases",
       "Transport for NSW",
-      "Australian Government"
+      "Department of Infrastructure"
      ],
      "ids": [
       "news-4602417205"
@@ -2165,7 +2145,7 @@
      "sourced": true,
      "source_links": [
       {
-       "name": "NSW Government",
+       "name": "NSW ministerial releases",
        "url": "https://www.nsw.gov.au/ministerial-releases/maitland-new-england-highway-overpass-progressing",
        "kind": "original"
       },
@@ -2175,7 +2155,7 @@
        "kind": "original"
       },
       {
-       "name": "Australian Government",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/westbound-overpass-new-england-highway-continuing-progress",
        "kind": "original"
       }
@@ -2198,7 +2178,7 @@
      "outlets": 4,
      "verified": true,
      "sources": [
-      "Australian Government and NSW Government joint media release"
+      "Department of Infrastructure"
      ],
      "ids": [
       "news-9673181876"
@@ -2207,7 +2187,7 @@
      "sourced": true,
      "source_links": [
       {
-       "name": "Australian Government and NSW Government joint media release",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/westbound-overpass-new-england-highway-continuing-progress",
        "kind": "original"
       }
@@ -2294,8 +2274,8 @@
      "outlets": 4,
      "verified": true,
      "sources": [
-      "Livestock, Bulk and Rural Carriers Association (LBRCA)",
-      "LBRCA, fuel tax credits",
+      "Livestock and Rural Carriers Association",
+      "Livestock and Rural Carriers Association",
       "Truck & Bus News"
      ],
      "ids": [
@@ -2318,12 +2298,12 @@
      },
      "source_links": [
       {
-       "name": "Livestock, Bulk and Rural Carriers Association (LBRCA)",
+       "name": "Livestock and Rural Carriers Association",
        "url": "https://www.lbrca.org.au/rural-carriers-call-for-regional-diesel-reserves-after-accc-investigation/",
        "kind": "original"
       },
       {
-       "name": "LBRCA, fuel tax credits",
+       "name": "Livestock and Rural Carriers Association",
        "url": "https://www.lbrca.org.au/fuel-tax-credits-survive-myefo-truckies-call-for-may-budget-guarantee/",
        "kind": "original"
       },
@@ -2358,7 +2338,7 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Transport Victoria",
+      "Victorian Department of Transport and Planning",
       "Owner Driver"
      ],
      "ids": [
@@ -2374,7 +2354,7 @@
      },
      "source_links": [
       {
-       "name": "Transport Victoria",
+       "name": "Victorian Department of Transport and Planning",
        "url": "https://transport.vic.gov.au/news-and-resources/news/west-gate-bridge-annual-maintenance-works",
        "kind": "original"
       },
@@ -2410,7 +2390,7 @@
      "verified": true,
      "sources": [
       "National Heavy Vehicle Regulator (NHVR)",
-      "Australian Government",
+      "Department of Infrastructure",
       "Big Rigs, full project list"
      ],
      "ids": [
@@ -2438,7 +2418,7 @@
        "kind": "original"
       },
       {
-       "name": "Australian Government",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/chisholm/media-release/more-funding-innovative-heavy-vehicle-safety-projects",
        "kind": "original"
       },
@@ -2467,7 +2447,7 @@
      "verified": true,
      "sources": [
       "Heavy Vehicle Industry Australia (HVIA)",
-      "Australian Government",
+      "Department of Infrastructure",
       "Big Rigs, full project list"
      ],
      "ids": [
@@ -2482,7 +2462,7 @@
        "kind": "original"
       },
       {
-       "name": "Australian Government",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/chisholm/media-release/more-funding-innovative-heavy-vehicle-safety-projects",
        "kind": "original"
       },
@@ -2510,7 +2490,7 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Australian Government",
+      "Department of Infrastructure",
       "Big Rigs",
       "Truck & Bus News"
      ],
@@ -2520,7 +2500,7 @@
      "edited": true,
      "source_links": [
       {
-       "name": "Australian Government",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/chisholm/media-release/more-funding-innovative-heavy-vehicle-safety-projects",
        "kind": "original"
       },
@@ -2725,7 +2705,7 @@
      "outlets": 2,
      "verified": true,
      "sources": [
-      "NSW Government"
+      "NSW ministerial releases"
      ],
      "ids": [
       "news-7464081046"
@@ -2747,7 +2727,7 @@
      },
      "source_links": [
       {
-       "name": "NSW Government",
+       "name": "NSW ministerial releases",
        "url": "https://www.nsw.gov.au/ministerial-releases/progress-on-parramatta-light-rail-stage-2",
        "kind": "original"
       }
@@ -2780,9 +2760,9 @@
       "Transport for NSW",
       "Transport for NSW consultation page",
       "Transport for NSW engagement report",
-      "NSW Budget 2026-27",
-      "NSW Government on the Gosford Bypass",
-      "NSW Government on bus services",
+      "NSW ministerial releases",
+      "NSW ministerial releases",
+      "NSW ministerial releases",
       "NSW Planning"
      ],
      "ids": [
@@ -2806,17 +2786,17 @@
        "kind": "original"
       },
       {
-       "name": "NSW Budget 2026-27",
+       "name": "NSW ministerial releases",
        "url": "https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers/regional-nsw/central-coast",
        "kind": "original"
       },
       {
-       "name": "NSW Government on the Gosford Bypass",
+       "name": "NSW ministerial releases",
        "url": "https://www.nsw.gov.au/ministerial-releases/busting-congestion-for-central-coast-work-commences-on-gosford-bypass-upgrade",
        "kind": "original"
       },
       {
-       "name": "NSW Government on bus services",
+       "name": "NSW ministerial releases",
        "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-delivers-bus-service-boost-for-central-coast-and-new-buses-for-newcastle",
        "kind": "original"
       },
@@ -2872,11 +2852,6 @@
        "kind": "original"
       },
       {
-       "name": "Australian Institute of Petroleum",
-       "url": "https://aip.com.au/resources/historical-ulp-and-diesel-tgp-data/",
-       "kind": "original"
-      },
-      {
        "name": "Daily Cargo News",
        "url": "https://www.thedcn.com.au/news/accc-closes-diesel-supply-probe-but-keeps-fuel-market-under-watch",
        "kind": "report"
@@ -2907,8 +2882,8 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Australian Government",
-      "Queensland Government",
+      "Department of Infrastructure",
+      "Queensland ministerial statements",
       "Big Rigs, reporting the Queensland Trucking Association"
      ],
      "ids": [
@@ -2917,12 +2892,12 @@
      "edited": true,
      "source_links": [
       {
-       "name": "Australian Government",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/taking-pressure-out-economy-focusing-infrastructure-investment-pipeline-what-australians-need",
        "kind": "original"
       },
       {
-       "name": "Queensland Government",
+       "name": "Queensland ministerial statements",
        "url": "https://statements.qld.gov.au/statements/106634",
        "kind": "original"
       },
@@ -3428,8 +3403,8 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Australian Government joint media release (Minister Catherine King)",
-      "Australian Government response to the scheme review"
+      "Department of Infrastructure",
+      "Department of Infrastructure"
      ],
      "ids": [
       "news-6273245806"
@@ -3437,12 +3412,12 @@
      "edited": true,
      "source_links": [
       {
-       "name": "Australian Government joint media release (Minister Catherine King)",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/extended-support-tasmanian-businesses",
        "kind": "original"
       },
       {
-       "name": "Australian Government response to the scheme review",
+       "name": "Department of Infrastructure",
        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/tfes-review-australian-government-response-final.pdf",
        "kind": "original"
       }
@@ -3485,16 +3460,6 @@
       {
        "name": "National Heavy Vehicle Regulator (NHVR)",
        "url": "https://www.nhvr.gov.au/news/2026/12/08/heavy-vehicle-accreditation-hva-and-grain-access-notice-updates",
-       "kind": "original"
-      },
-      {
-       "name": "South Australian grain notice 2026 (No.3)",
-       "url": "https://www.legislation.gov.au/C2026G00710/asmade/2026-10-30/text/original/pdf",
-       "kind": "original"
-      },
-      {
-       "name": "Queensland grain notice 2026 (No.1)",
-       "url": "https://www.legislation.gov.au/C2026G00505/asmade/2026-07-30/text/original/epub/OEBPS/document_1/document_1.html",
        "kind": "original"
       }
      ],
@@ -3601,7 +3566,7 @@
      "sources": [
       "Truck Industry Council sales data",
       "trucksales",
-      "Truck and Bus News",
+      "Truck & Bus News",
       "Prime Mover"
      ],
      "ids": [
@@ -3620,7 +3585,7 @@
        "kind": "report"
       },
       {
-       "name": "Truck and Bus News",
+       "name": "Truck & Bus News",
        "url": "https://www.truckandbus.net.au/spring-back-november-truck-sales-figures-continue-to-dwindle/",
        "kind": "report"
       },
@@ -3720,7 +3685,7 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Federal Infrastructure Minister media release",
+      "Department of Infrastructure",
       "Build Australia",
       "Big Rigs"
      ],
@@ -3730,7 +3695,7 @@
      "edited": true,
      "source_links": [
       {
-       "name": "Federal Infrastructure Minister media release",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/shovels-ground-deliver-190-million-horsley-drive-upgrade",
        "kind": "original"
       },
@@ -3771,7 +3736,7 @@
      "verified": true,
      "sources": [
       "NHVR and Queensland Rail media release, copy on Mirage News",
-      "Australian Transport Safety Bureau, Runcorn collision",
+      "ATSB",
       "Big Rigs"
      ],
      "ids": [
@@ -3785,7 +3750,7 @@
        "kind": "original"
       },
       {
-       "name": "Australian Transport Safety Bureau, Runcorn collision",
+       "name": "ATSB",
        "url": "https://www.atsb.gov.au/node/11238",
        "kind": "original"
       },
@@ -3820,7 +3785,7 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Minister for Infrastructure media release",
+      "Department of Infrastructure",
       "Department of Infrastructure",
       "business.gov.au"
      ],
@@ -3830,7 +3795,7 @@
      "edited": true,
      "source_links": [
       {
-       "name": "Minister for Infrastructure media release",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/grants-help-move-more-freight-road-rail-and-sea",
        "kind": "original"
       },
@@ -4067,7 +4032,7 @@
      "outlets": 1,
      "verified": true,
      "sources": [
-      "Australian Government and NSW Government joint media release",
+      "Department of Infrastructure",
       "Transport for NSW",
       "World Construction Network"
      ],
@@ -4077,7 +4042,7 @@
      "edited": true,
      "source_links": [
       {
-       "name": "Australian Government and NSW Government joint media release",
+       "name": "Department of Infrastructure",
        "url": "https://minister.infrastructure.gov.au/c-king/media-release/construction-begins-landmark-new-richmond-bridge",
        "kind": "original"
       },
