@@ -39,7 +39,7 @@ button:disabled{cursor:progress;opacity:.6}
 /* a link answers the pointer with a heavier line, a fold and a logo with a small change. Parts with a hover of their own set it below */
 @media(hover:hover){a:hover{text-decoration-thickness:2px}summary:hover{text-decoration:underline;text-underline-offset:4px}.logo:hover{opacity:.7}.t:hover img{opacity:.92}}
 /* without scripts, the controls that need one are not shown */
-html:not(.js) :is(.chs,#dpMode,.calc,#levycharts,#trip .give,.res .acts,[data-play]:not(a[href])){display:none}html:not(.js) .gists button{pointer-events:none}html:not(.js) .gists .ch{display:none}
+html:not(.js) :is(.chs,#dpMode,.calc,#levycharts,#trip .give,.res .acts,[data-play]:not(a[href]),.sf,.sb){display:none}html:not(.js) .gists button{pointer-events:none}html:not(.js) .gists .ch{display:none}
 /* with them, the rest of a long list is out of the way from the first paint, so its pictures are not fetched */
 .js [data-step="8"]:not(.on)>:nth-child(n+9),.js [data-step="12"]:not(.on)>:nth-child(n+13){display:none}
 
@@ -184,10 +184,28 @@ footer .acc{margin-top:36px}footer summary{min-height:52px;font-size:var(--t2);f
 .pl .a{display:flex;align-items:center;gap:10px}.pl .a>a{flex:1;display:grid;align-content:center;min-height:44px;color:#fff;text-decoration:none}.pl b{display:block;font-size:var(--t2);line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pl .s{display:block;color:#b4c0d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pl input{height:44px;margin-block:-8px -12px;accent-color:var(--lime);color-scheme:dark}.pl :focus-visible{outline-color:var(--lime);outline-offset:1px}
 #pr{font-weight:700}@media(hover:hover){.pl .ic:hover{background:var(--deeph)}}
 .has-pl footer{padding-bottom:140px}
+/* a pop-up (the fuel page has one) */
 dialog{width:min(720px,100% - 24px);max-height:82dvh;margin:72px auto auto;padding:0;overflow:auto;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 24px 70px rgba(10,22,48,.35)}dialog::backdrop{background:rgba(10,22,48,.5)}
-.sd .box{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:6px;padding:10px;border-bottom:1px solid var(--line);background:var(--bg)}.sd input{flex:1;min-height:48px;padding:0 10px;border:0;background:none;font-size:var(--t3);appearance:none}.sd input:focus-visible{outline-offset:-3px}
-.sd ul{padding:4px 20px 18px}.sd li{border-top:1px solid var(--line)}.sd li:first-child{border-top:0}.sd li a{display:block;padding:12px 0;text-decoration:none}.sd b{display:block;line-height:1.3}.sd .none{padding:18px 20px 24px}
-@media(hover:hover){.sd li a:hover b{text-decoration:underline}}
+/* search: a field in the header. Pressed, it grows to the left and the results drop from it, the same width, over a quiet page */
+.sf{position:relative;display:block;width:200px;height:44px}.sf .sb{display:none}
+/* the header is always in view, so a Tab to something in it must not scroll the page */
+.top *{scroll-margin:0}html:has(.top :focus){scroll-padding-top:0}
+.fb{position:absolute;right:0;top:0;display:flex;align-items:center;width:100%;height:44px;padding-left:12px;box-shadow:inset 0 0 0 1px var(--edge);border-radius:var(--r2);background:var(--wash);cursor:text;transition:width .22s var(--ease),box-shadow .16s}
+.fb>svg{flex:none;color:var(--soft)}.fb input{flex:1;width:0;height:100%;padding:0 10px;border:0;outline:0;background:none;font-size:var(--t2);appearance:none}.fb input::placeholder{color:var(--soft);opacity:1}.fb input::-webkit-search-cancel-button{display:none}
+.fb:has(input:focus-visible){outline:2px solid var(--brand);outline-offset:-1px}
+.fb kbd{flex:none;width:24px;margin-right:10px;border:1px solid var(--line);border-radius:6px;font:400 var(--t1)/22px var(--font);text-align:center;color:var(--soft)}.fb #sx{display:none}
+.seek .fb{width:440px}.seek .fb kbd{display:none}.seek .fb #sx{display:grid}
+.sp{position:absolute;right:0;top:calc(100% + 8px);width:440px;max-height:min(520px,var(--vh,100dvh) - var(--head) - 16px);overflow:auto;overscroll-behavior:contain;padding:8px;border:1px solid var(--line);border-radius:var(--r);background:var(--wash);box-shadow:0 24px 60px -12px rgba(0,0,0,.6);animation:drop .2s var(--ease)}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+#scount{padding:6px 10px}#scount:empty{display:none}.sp .none{padding:12px 10px 14px;font-size:var(--t2)}
+.sp a{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 10px;border-radius:8px;text-decoration:none}.sp a>svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.sp a:focus-visible{outline-offset:-3px}
+.sp b{display:block;font-size:var(--t2);line-height:1.3}.sp a .s{display:block}.sp mark{background:none;color:var(--brand)}
+/* the first result is the one Enter opens, so it is marked while words are being typed */
+.fb:has(input:focus)+.sp .typed li:first-child a{background:var(--deeph)}
+.seek::after{content:"";position:fixed;inset:var(--head) 0 0;z-index:-1;background:rgba(5,10,22,.6);animation:fade .2s}@keyframes fade{from{opacity:0}}
+.still{overflow:hidden}.still.bar{scrollbar-gutter:stable}
+@media(hover:hover){.fb:hover{box-shadow:inset 0 0 0 1px var(--ink)}.sp a:hover{background:var(--deeph)}}
+@media(hover:none){.fb kbd{display:none}}
 
 /* ---------------------------------------------------------------- 8. home */
 .now{border-bottom:1px solid var(--line)}.now .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -200,6 +218,21 @@ dialog{width:min(720px,100% - 24px);max-height:82dvh;margin:72px auto auto;paddi
 .lead img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:var(--wash)}
 .lead :is(h1,h2){margin-top:20px;font-size:var(--h1s);letter-spacing:-.035em;line-height:1.02}
 .lead .x{margin-top:12px;font-size:var(--t3);line-height:1.5;color:var(--soft);max-width:38em}
+/* the FREIGHTIX Billboard: a navy board with a white edge and a lime ledge, one story at a time. The ledge is the one hard shadow on the site.
+   The slides share one cell, so the board keeps its height. The old picture stays until the new one has arrived, and the old words leave first */
+.bb{margin-right:10px;padding:4px 20px;border:2px solid var(--ink);border-radius:var(--r);background:var(--deep);color:#fff;box-shadow:10px 10px 0 var(--lime)}
+.bbh,.bbf{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:var(--t2);line-height:1.2}.bbh span{color:var(--deepsoft);text-align:right}.bbh i{font-style:normal}
+.bbf{margin-top:16px;border-top:1px solid var(--deepline)}.bbf b{color:var(--lime)}.bbd{display:flex;align-items:center;margin-right:-10px}
+.bbn{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none}.bbn i{width:28px;height:5px;border-radius:3px;background:var(--edge);transition:background .16s var(--ease)}.bbn[aria-current] i{background:var(--lime)}
+.bbv{display:grid}.bbs{grid-area:1/1;display:flex;flex-direction:column;text-decoration:none;visibility:hidden;transition:visibility 0s .45s}.bbs.on{visibility:visible;z-index:1;transition:none}
+.bbi{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:var(--r2);background:var(--wash);opacity:0;transition:opacity 0s .45s}.on>.bbi{opacity:1;transition:opacity .45s var(--ease)}
+.lead .bbi img{width:100%;height:100%;margin:0;aspect-ratio:auto;border-radius:0}
+.bbt{opacity:0;transition:opacity .12s var(--ease)}.on>.bbt{opacity:1;transition:opacity .3s var(--ease) .18s}
+.lead .bbt :is(h1,h2){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;margin-top:16px;padding-bottom:.08em;font-size:var(--h2);line-height:1.06}
+.lead .bbt .x{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;color:var(--deepsoft)}
+.bbs:focus-visible{outline-offset:4px}
+html:not(.js) .bbd{display:none}html:not(.js) .bbv{gap:28px}html:not(.js) .bbs{grid-area:auto;visibility:visible}html:not(.js) :is(.bbi,.bbt){opacity:1}
+@media(hover:hover){.bbs:hover :is(h1,h2){text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.bbn:hover i{background:var(--deepsoft)}.bbn[aria-current]:hover i{background:var(--lime)}.bbp:hover{background:var(--deeph)}}
 .gists li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:0 8px;align-items:baseline;border-top:1px solid var(--line)}
 .gists li>i{align-self:start;padding-top:16px;line-height:1.25;font-style:normal;font-size:var(--t4);font-weight:700;color:var(--soft)}
 .gists h3{letter-spacing:-.012em}.gists button{width:100%;min-height:52px;padding:16px 0;border:0;background:none;text-align:left;font-size:var(--t4);font-weight:700;line-height:1.25}.gists .ch{align-self:center}
@@ -276,6 +309,8 @@ dialog{width:min(720px,100% - 24px);max-height:82dvh;margin:72px auto auto;paddi
 .credits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.credits li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:var(--t1);line-height:1.45}.credits img{width:96px;height:64px;object-fit:cover;border-radius:8px}
 
 /* ---------------------------------------------------------------- 12. smaller screens */
+/* the grown field needs the room of the main links here, so they step aside while it is open */
+@media(min-width:1001px) and (max-width:1320px){.sf{width:150px}.seek>.wrap>nav{visibility:hidden}}
 @media(max-width:1180px){.top .wrap{gap:16px}.top nav a,.top nav button{padding:0 9px}}
 @media(min-width:1001px) and (max-width:1180px){.front .map text{font-size:calc(38px/var(--z))}}
 @media(max-width:1000px){
@@ -297,13 +332,14 @@ dialog{width:min(720px,100% - 24px);max-height:82dvh;margin:72px auto auto;paddi
  .top .wrap{gap:10px}.top .r{gap:2px}.top .btn{margin-right:4px}.logo svg{height:17px}
  .mn{padding-block:20px 28px;max-height:calc(100dvh - 117px)}.mn .wrap{gap:18px 20px}
  .now .wrap{width:calc(100% - 28px);grid-template-columns:minmax(0,1fr) auto auto}.now a{min-height:60px;padding:9px 12px;gap:8px}.now b{font-size:var(--t2);white-space:nowrap}.now .pi{width:34px;height:34px}.now .hm,.now .xt{display:none}
- .front{padding-block:0 44px}.lead img{width:calc(100% + 36px);max-width:none;margin-inline:-18px;border-radius:0;aspect-ratio:3/2}.lead :is(h1,h2){margin-top:16px}.lead .x{font-size:var(--t3)}
+ .front{padding-block:16px 44px}.bb{padding-inline:14px}.bbh i{display:none}.lead .bbt .x{display:none}
  .band{padding-block:40px}.front .su{margin-inline:-18px;border-radius:0;padding:32px 18px}
  .fl,aside .fl{flex-direction:column}.fl input,aside .fl input{flex:none}.fl button{width:100%}
  .su{border-radius:18px;padding:26px 18px}.band-su{margin-top:44px}
  .li a{grid-template-columns:minmax(0,1fr) 104px;gap:14px;padding:16px 0}.li img{width:104px;height:76px}.li :is(h2,h3){text-wrap:pretty;font-size:var(--t3)}
  .tabs.one{flex-wrap:nowrap;margin-inline:-18px;padding-inline:18px;overflow-x:auto;scrollbar-width:none}.tabs.one::-webkit-scrollbar{display:none}
  .hear .wrap{grid-template-columns:minmax(0,1fr);gap:0;width:100%}.hear img{aspect-ratio:5/4;object-position:50% 12%}.hear .tx{padding:24px 18px 20px}.hear .chs{padding:0 18px 32px}.hear .btn{width:100%}
+ .sf{position:static;width:auto}.sf .sb{display:grid}.fb{display:none}.seek .fb{display:flex;inset:6px calc(var(--gut)/2) auto;width:auto;animation:fade .16s}.sp{inset:100% 0 auto;width:auto;max-height:calc(var(--vh,100dvh) - var(--head));padding:8px calc(var(--gut)/2 - 10px) 16px;border-width:0 0 1px;border-radius:0;background:var(--bg)}
  .tb{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset:auto 0 0;z-index:29;padding-bottom:env(safe-area-inset-bottom);border-top:1px solid var(--line);background:var(--bg)}.tb a{display:grid;justify-items:center;align-content:center;gap:2px;height:60px;font-size:var(--t1);color:var(--soft);text-decoration:none}.tb a[aria-current]{color:var(--ink);font-weight:700}.tb svg{width:24px;height:24px}
  .pl{bottom:calc(69px + env(safe-area-inset-bottom))}footer{padding-block:36px 32px}.ft{gap:24px 16px}
  .jump .tabs{width:100%;padding-inline:18px}.part{padding-block:32px;scroll-margin-top:calc(var(--head) + 62px)}.card4{grid-template-columns:minmax(0,1fr)}.card4 .ld h3{font-size:var(--t5)}.rows li{grid-template-columns:minmax(0,1fr)}.key li{grid-template-columns:30px minmax(0,1fr)}
