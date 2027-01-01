@@ -17,7 +17,8 @@ const ago = t => { const h = (Date.now() / 1000 - t) / 3600;
   return h < 1 ? Math.max(1, Math.round(h * 60)) + ' min ago' : h < 1.5 ? '1 hour ago' : h < 48 ? Math.round(h) + ' hours ago' : Math.round(h / 24).toLocaleString('en-AU') + ' days ago'; };
 const named = t => esc(t).replace(/ to (?=[A-Z])/, '<span class="bd-to"> to </span>');
 const sign = l => `<svg viewBox="0 0 24 24" aria-hidden="true">${D.signs[l]}</svg>`;
-const pill = l => `<span class="bd-pill bd-v${l}">${D.names[l]}</span>`;
+const word = x => x.lv === 1 && x.part ? D.pname : D.names[x.lv];                 // "Partial data" where the only gap is a feed with no crashes
+const pill = x => `<span class="bd-pill bd-v${x.lv}">${word(x)}</span>`;
 const many = (n, one) => n + ' ' + one + (n === 1 ? '' : 's');
 const states = a => a.map(s => D.states[s]).join(' and ');
 
@@ -32,14 +33,16 @@ const strip = l => `<div class="bd-strip" aria-hidden="true">${l.runs.map(([a, b
 // A state whose own feed did not answer: say so, and say what we do have when its closures reached us another way
 const part = D.partial || {}, blind = a => { const dark = a.filter(s => !part[s]);
   return (dark.length ? `<p class="bd-gap">The ${states(dark)} road authority feed did not answer at this update, so an incident there may be missing.</p>` : '') +
-    a.filter(s => part[s]).map(s => `<p class="bd-gap">${D.states[s]}: ${esc(part[s])} only at this update, so a crash there may be missing.</p>`).join(''); };
+    a.filter(s => part[s]).map(s => `<p class="bd-gap">${D.states[s]}: ${esc(part[s])} are live. ${esc(D.notes[s])}</p>`).join(''); };
+const works = l => l.works.length ? `<div class="bd-gap"><b>Roadworks slowing traffic</b>${l.works.map(t => `<p class="bd-dim" style="margin-top:6px">${esc(t)}</p>`).join('')}</div>` : '';
 const detail = (l, n) => { const alt = l.alt && D.legs.find(x => x.ids[0] === l.alt[0] && x.ids.length === 1), rest = l.it.length - n;
   const extra = [rest > 0 ? `and ${rest} more, shown on the map` : '', l.more ? `${l.more} more on city or linked roads away from this route${l.shut ? `, ${l.shut} of them closed` : ''}` : '', l.plan ? `${many(l.plan, 'planned roadwork')} on this leg` : ''].filter(Boolean);
-  return `<h4>${named(l.name)} ${pill(l.lv)}</h4><p class="bd-dim">Via ${esc(l.via)}</p>${l.fr ? `<p class="bd-dim">${l.st} · Main freight: ${esc(l.fr)}</p>` : ''}${strip(l)}<div class="bd-two">` +
-    (l.it.slice(0, n).map(([i, k]) => inc(i, l, k)).join('') || (l.blind.length ? '' : '<p>No unplanned incidents reported on this route at the last update.</p>')) + '</div>' + blind(l.blind) +
-    extra.map(t => `<p class="bd-dim bd-gap">${t}</p>`).join('') + (alt ? `<p class="bd-gap">Other way: ${esc(l.alt[1])} ${pill(alt.lv)}</p>` : '') +
+  const slow = works(l);
+  return `<h4>${named(l.name)} ${pill(l)}</h4><p class="bd-dim">Via ${esc(l.via)}</p>${l.fr ? `<p class="bd-dim">${l.st} · Main freight: ${esc(l.fr)}</p>` : ''}${strip(l)}<div class="bd-two">` +
+    (l.it.slice(0, n).map(([i, k]) => inc(i, l, k)).join('') || (l.blind.length ? '' : '<p>No unplanned incidents reported on this route at the last update.</p>')) + '</div>' + slow + blind(l.blind) +
+    extra.map(t => `<p class="bd-dim bd-gap">${t}</p>`).join('') + (alt ? `<p class="bd-gap">Other way: ${esc(l.alt[1])} ${pill(alt)}</p>` : '') +
     `<p class="bd-gap"><a class="bd-ln" href="corridor/${l.ids[0]}">Everything on this leg, and email alerts</a></p><button type="button" class="bd-btn" data-map="${l.n}">Show on map</button>`; };
-const cityHtml = c => `<h4>${esc(c.name)} ${pill(c.lv)}</h4><div class="bd-two">${c.it.map(n => inc(n)).join('') || (c.blind ? '' : '<p>No unplanned incidents on major roads at the last update.</p>')}</div>` +
+const cityHtml = c => `<h4>${esc(c.name)} ${pill(c)}</h4><div class="bd-two">${c.it.map(n => inc(n)).join('') || (c.blind ? '' : '<p>No unplanned incidents on major roads at the last update.</p>')}</div>` +
   (c.blind ? blind([c.st]) : '');
 
 /* ---------- the sheet (phone) and the preview (web) ---------- */
@@ -62,8 +65,8 @@ const back = t => `<button type="button" class="bd-back" id="bd-back">${t}</butt
 const draw = () => { const a = shown(), kind = only === null ? '' : D.names[only] + ' ';
   list.innerHTML = spot === 'key' ? back('Back') + '<h2 tabindex="-1">What the colours mean</h2><div class="bd-key">' + $('#bd-key').innerHTML + '</div>'
     : spot ? back('Back') + `<h2 tabindex="-1">${spot.length > 1 ? spot.length + ' incidents here' : 'Incident'}</h2>` + spot.map(n => inc(n)).join('')
-    : sel ? back('All legs') + `<h2 tabindex="-1">${named(sel.name)} ${pill(sel.lv)}</h2><p class="bd-dim">Via ${esc(sel.via)}</p>${sel.fr ? `<p class="bd-dim">${sel.st} · Main freight: ${esc(sel.fr)}</p>` : ''}${strip(sel)}` +
-      (a.length ? rows(a) : `<p>${only !== null ? `No ${D.names[only]} incidents on this leg.` : sel.blind.length ? '' : 'No unplanned incidents reported on this leg at the last update.'}</p>`) + blind(sel.blind) +
+    : sel ? back('All legs') + `<h2 tabindex="-1">${named(sel.name)} ${pill(sel)}</h2><p class="bd-dim">Via ${esc(sel.via)}</p>${sel.fr ? `<p class="bd-dim">${sel.st} · Main freight: ${esc(sel.fr)}</p>` : ''}${strip(sel)}` +
+      (a.length ? rows(a) : `<p>${only !== null ? `No ${D.names[only]} incidents on this leg.` : sel.blind.length ? '' : 'No unplanned incidents reported on this leg at the last update.'}</p>`) + works(sel) + blind(sel.blind) +
       `<p class="bd-gap"><a class="bd-ln" href="corridor/${sel.ids[0]}">Everything on this leg, and email alerts</a></p>`
     : `<h2 tabindex="-1">Worst first</h2><p class="bd-dim">${many(a.length, kind + 'incident')} on the freight legs</p>${rows(a)}`;
   const more = !web() && !spot && a.length > 3; list.classList.toggle('bd-short', more && !all); $('#bd-all').hidden = !more; $('#bd-all').textContent = all ? 'Show fewer' : `Show all ${a.length}`; list.scrollTop = 0;
@@ -170,7 +173,7 @@ const rowOpen = (g, l) => { const d = $('.bd-det', g), m = $('.bd-more', g), was
   d.innerHTML = m ? `<div class="bd-cmp">${$$('.bd-leg', g).map(b => D.legs[b.dataset.leg]).map(x => `<section>${detail(x, 2)}</section>`).join('')}</div>` : detail(l, 4); };
 const metro = $('[aria-controls=bd-b3]');
 $('#bd-ml').innerHTML = D.cities.filter(c => c.it.length).map(c => `<h4>${esc(c.name)}</h4>${c.it.map(n => inc(n)).join('')}`).join('') +
-  [['No incidents reported', c => !c.it.length && !c.blind], ['No data', c => !c.it.length && c.blind]].map(([t, f]) => [t, D.cities.filter(f)]).filter(x => x[1].length).map(([t, a]) => `<p class="bd-dim bd-gap">${t}: ${a.map(c => esc(c.name)).join(', ')}</p>`).join('');
+  [['No incidents reported', c => !c.it.length && !c.blind], ['No data', c => !c.it.length && c.blind && !c.part], [D.pname, c => !c.it.length && c.part]].map(([t, f]) => [t, D.cities.filter(f)]).filter(x => x[1].length).map(([t, a]) => `<p class="bd-dim bd-gap">${t}: ${a.map(c => esc(c.name)).join(', ')}</p>`).join('');
 const layout = () => { shut(); unhint(); if (sheet.open) sheet.close(); if (mw.classList.contains('bd-big')) big(false); $('#bd-mt').hidden = false; $('#bd-ml').hidden = true; spot = null; draw(); metro.setAttribute('aria-expanded', web());
   $$('.bd-leg,.bd-city', root).forEach(b => web() ? b.removeAttribute('aria-haspopup') : b.setAttribute('aria-haspopup', 'dialog')); };
 const FOLDED = ['bd-b4', 'bd-b2'];                                              // the two boxes that start closed: northern and Tasmanian legs, regional lanes
