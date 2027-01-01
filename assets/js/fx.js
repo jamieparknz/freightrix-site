@@ -134,15 +134,16 @@ const fold=(b,box,on)=>{b.setAttribute('aria-expanded',on);box.hidden=!on};
   b.addEventListener('focusin',e=>key=e.target!==p&&e.target.matches(':focus-visible'));b.addEventListener('focusout',()=>key=false);
   const was=kept('bb');if(was!=null)off=true;face();show(was||0)})();
 
-/* ---- lists that start short: data-step is how many lines to add, data-pick picks by topic */
-$$('[data-list]').forEach(box=>{const id=box.dataset.list,step=+box.dataset.step,rows=[...box.children],more=$('#'+id+'-more'),count=$('#'+id+'-count'),pick=$('#'+id+'-pick'),bs=pick?$$('button',pick):[];
+/* ---- lists that start short: data-step is how many lines to add, data-pick picks by topic.
+   Where "more" is a link the list never grows: the link goes to the page with every line, on the topic picked */
+$$('[data-list]').forEach(box=>{const id=box.dataset.list,step=+box.dataset.step,rows=[...box.children],more=$('#'+id+'-more'),count=$('#'+id+'-count'),pick=$('#'+id+'-pick'),bs=pick?$$('button',pick):[],all=more.getAttribute('href');
   const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),hash=()=>bs.find(b=>b.dataset.v&&slug(b.dataset.v)===location.hash.slice(1))?.dataset.v||'';
-  let st=kept(id)||{v:'',n:step};if(box.dataset.hash!=null)st={v:hash(),n:st.v===hash()?st.n:step};
-  const hits=()=>rows.filter(r=>!st.v||r.dataset.v===st.v),draw=()=>{const h=hits();rows[0]?.parentElement.classList.add('on');rows.forEach(r=>r.hidden=true);h.slice(0,st.n).forEach(r=>r.hidden=false);more.hidden=h.length<=st.n;
+  let st=kept(id)||{v:'',n:step};if(all)st.n=step;if(box.dataset.hash!=null)st={v:hash(),n:st.v===hash()?st.n:step};
+  const hits=()=>rows.filter(r=>!st.v||r.dataset.v===st.v),draw=()=>{const h=hits();rows[0]?.parentElement.classList.add('on');rows.forEach(r=>r.hidden=true);h.slice(0,st.n).forEach(r=>r.hidden=false);if(all)more.href=all+(st.v?'#'+slug(st.v):'');else more.hidden=h.length<=st.n;
     if(count)count.textContent=Math.min(st.n,h.length)+' of '+h.length;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st.v))};
   const save=()=>{if(box.dataset.hash!=null)try{history.replaceState({...history.state,[id]:st},'',st.v?'#'+slug(st.v):location.pathname+location.search)}catch{}else keep(id,st)};
   bs.forEach(b=>b.addEventListener('click',()=>{st={v:b.dataset.v,n:step};draw();save();b.scrollIntoView({block:'nearest',inline:'center'})}));
-  more.addEventListener('click',()=>{const k=st.n;st={...st,n:box.dataset.all!=null?rows.length:k+step};draw();save();(hits()[k]?.matches('a,button')?hits()[k]:$('a,button',hits()[k]))?.focus()});
+  if(!all)more.addEventListener('click',()=>{const k=st.n;st={...st,n:box.dataset.all!=null?rows.length:k+step};draw();save();(hits()[k]?.matches('a,button')?hits()[k]:$('a,button',hits()[k]))?.focus()});
   if(box.dataset.hash!=null)addEventListener('hashchange',()=>{if(hash()!==st.v){st={v:hash(),n:step};draw()}});
   if(pick)pick.hidden=false;draw()});
 
