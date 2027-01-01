@@ -188,3 +188,9 @@ $$('[data-chart]').forEach(el=>{const s=JSON.parse($('#'+el.dataset.chart).textC
 const press=(box,b)=>$$('button',box).forEach(x=>x.setAttribute('aria-pressed',x===b));
 /* copy words, and say so on the button that was pressed */
 const copy=(b,text)=>{const was=b.dataset.w||(b.dataset.w=b.textContent),done=w=>{b.textContent=w;clearTimeout(b.t);b.t=setTimeout(()=>b.textContent=was,2500)};(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>done('Copied'),()=>done('Could not copy'))};
+/* ---- the home page's map: point at a delay in the list or at its pin, and both light up with their road. Both are plain links to the board */
+(()=>{const box=$('.nmap');if(!box)return;const tip=$('.tip',box),pins=$$('.pin',box),rows=$$('.roads li[data-i]');
+  const on=i=>{box.classList.toggle('on',i!=null);for(const e of[...pins,...rows])e.classList.toggle('sel',e.dataset.i===i);$$('[data-on]',box).forEach(e=>e.classList.toggle('sel',i!=null&&e.dataset.on.split(' ').includes(i)));
+    const r=rows.find(x=>x.dataset.i===i),p=pins.find(x=>x.dataset.i===i);tip.hidden=!(r&&p);if(tip.hidden)return;tip.innerHTML=`<b>${esc($('b',r).textContent)}</b>${esc($('em',r).textContent)}`;
+    const a=box.getBoundingClientRect(),b=$('.body',p).getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,top=b.top-a.top-h-10;tip.style.left=Math.max(8,Math.min(a.width-w-8,b.left+b.width/2-a.left-w/2))+'px';tip.style.top=(top>8?top:b.bottom-a.top+10)+'px'};
+  for(const e of[...pins,...rows]){e.addEventListener('pointerenter',v=>{if(v.pointerType==='mouse')on(e.dataset.i)});e.addEventListener('pointerleave',()=>on(null));e.addEventListener('focusin',()=>on(e.dataset.i));e.addEventListener('focusout',()=>on(null))}})();

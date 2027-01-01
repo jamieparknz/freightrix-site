@@ -1,4 +1,4 @@
-/* The lane map and the lane list, joined (1 Jan 2027). On the home page, the Linehaul Board and every lane page.
+/* The lane map and the lane list, joined (1 Jan 2027). On the Linehaul Board. The home page's map is at the end of fx.js.
    Needs fx.js. Without it every lane is a link to its own page, and the map is a picture of the same facts. */
 (()=>{const map=$('.map svg'),rows=$$('.lanes .row'),lanes=rows.filter(r=>r.dataset.l),phone=matchMedia('(max-width:1000px)'),board=$('#find');if(!map)return;
 const box=r=>r.nextElementSibling,wide=map.viewBox.baseVal,all=[wide.x,wide.y,wide.width,wide.height];let view=[...all],frame,sel=null;
@@ -16,12 +16,12 @@ const key=r=>r.dataset.k||r.dataset.c,find=k=>rows.find(r=>key(r)===k)||lanes.fi
 /* a road is listed from both ends: a press on the map opens the line that is showing, so after From Melbourne it is the Melbourne one */
 const onmap=k=>{const a=lanes.filter(r=>r.dataset.ids===k);return sel&&a.includes(sel)?sel:a.find(r=>!r.closest('li').hidden)||a[0]};
 const pick=(r,o={})=>{const was=sel;sel=r;rows.forEach(x=>{const on=x===r;if(x.getAttribute('aria-expanded')!==String(on)){x.setAttribute('aria-expanded',on);box(x).hidden=!on}});
-  const ids=r&&r.dataset.ids?r.dataset.ids.split(' '):!r&&board?some():null;light(ids);const fold=r&&r.closest('details');if(fold)fold.open=true;if(r&&ids&&board&&!ids.every(seen))layer('');$$('.pin.sel',map).forEach(p=>p.classList.remove('sel'));
+  const ids=r&&r.dataset.ids?r.dataset.ids.split(' '):!r&&board?some():null;light(ids);const fold=r&&r.closest('details');if(fold)only(fold);if(r&&ids&&board&&!ids.every(seen))layer('');$$('.pin.sel',map).forEach(p=>p.classList.remove('sel'));
   if(board){go(ids?around(ids):all);tell()}
   if(o.save!==false)try{history.replaceState({...history.state,lane:r?key(r):''},'',board?(r?'#'+key(r):location.pathname+location.search):undefined)}catch{}
   if(r&&o.show){if(r.closest('li').hidden)show(r);if(!(big&&big.open))r.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})}};
-/* a lane that is not showing yet, because the list is short or filtered, is brought in first */
-const show=r=>{const m=$('#lanes-more');if(m&&!m.hidden)m.click();if(r.closest('li').hidden)clear()};
+/* a lane that is not showing yet, because the list is filtered, is brought in first */
+const show=r=>{if(r.closest('li').hidden)clear()};
 const around=ids=>near($$('.ln',map).filter(p=>ids.includes(p.dataset.l)));
 rows.forEach(r=>{r.setAttribute('role','button');r.setAttribute('aria-expanded','false');
   r.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();pick(sel===r?null:r)});
@@ -45,16 +45,21 @@ function tell(){const m=$('#mnow'),on=big.open&&!!sel;m.hidden=!on;m.innerHTML=o
 /* ---- the board only: zoom, drag, choose by city or by status */
 let moved=false;
 function clear(){if(!board)return;from.value=to.value='';level='';filter()}
-let from=$('#from'),to=$('#to'),lvl=$('#lvl'),level='',hits=null;const big=board&&document.createElement('dialog'),other=$('#other');
+let from=$('#from'),to=$('#to'),lvl=$('#lvl'),level='',hits=null;const big=board&&document.createElement('dialog'),folds=$$('.fold');
+/* one fold open at a time keeps the list on one screen. A choice in From, To or status opens every fold that has an answer in it */
+function only(f){f.open=true;if(!hits)folds.forEach(x=>{if(x!==f)x.open=false})}
+const runs=(r,a,b)=>{const[x,y]=$('b',r).textContent.replace(/, (coast|inland)$/,'').split(' to '),way=(p,q)=>(!a||p===a)&&(!b||q===b);return way(x,y)||!('two'in r.dataset)&&way(y,x)};
+/* From and To only offer a trip we list: choose one, and the other keeps the places it can go with */
+function offer(){for(const[s,t]of[[from,(r,n)=>runs(r,n,to.value)],[to,(r,n)=>runs(r,from.value,n)]])for(const o of s.options)o.hidden=o.disabled=!!o.value&&!o.selected&&!lanes.some(r=>t(r,o.value))}
 /* the roads the filters leave, or null when nothing is chosen */
 function some(){return hits&&hits.length?hits.flatMap(r=>r.dataset.ids.split(' ')):null}
-function filter(){const a=from.value,b=to.value,goes=r=>{const[x,y]=$('b',r).textContent.replace(/, (coast|inland)$/,'').split(' to '),way=(p,q)=>(!a||p===a)&&(!b||q===b);return way(x,y)||!('two'in r.dataset)&&way(y,x)};let n=0;
+function filter(){const a=from.value,b=to.value,goes=r=>runs(r,a,b);let n=0;offer();
   lanes.forEach(r=>{const li=r.closest('li'),ok=goes(r)&&(!level||li.dataset.v===level);li.hidden=!ok;n+=ok});
-  for(const s of[...$$('.grp'),$('#interstate'),$('#minor'),other])s.hidden=!$$('li[data-v]',s).some(x=>!x.hidden);
-  const any=!!(a||b||level);if(any)other.open=!other.hidden;else if(hits&&!other.contains(sel))other.open=false;
+  const any=!!(a||b||level);for(const s of folds){s.hidden=!$$('li[data-v]',s).some(x=>!x.hidden);if(any)s.open=!s.hidden;else if(hits)s.open=!!sel&&s.contains(sel)}
   $('#nolane').hidden=n>0;$('#found').textContent=any&&n?n+(n===1?' lane':' lanes'):'';$$('button',lvl).forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===level));keep('lf',[a,b,level]);
   const hit=lanes.filter(r=>!r.closest('li').hidden);hits=any?hit:null;if(any)layer('');if(sel&&sel.dataset.l&&!hit.includes(sel))pick(null);if((a&&b&&a!==b)&&hit.length===1&&sel!==hit[0])pick(hit[0]);else if(!sel){const ids=some();light(ids);go(ids?around(ids):all);tell()}}
-if(board){board.hidden=lvl.hidden=false;$('.zm').hidden=$('#mopt').hidden=false;
+if(board){offer();folds.forEach(f=>$('summary',f).addEventListener('click',()=>{if(f.open||hits)return;if(sel&&!f.contains(sel))pick(null);folds.forEach(x=>{if(x!==f)x.open=false})}));
+  board.hidden=lvl.hidden=false;$('.zm').hidden=$('#mopt').hidden=false;
   from.addEventListener('change',filter);to.addEventListener('change',filter);lvl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){level=b.dataset.v;filter()}});$('#clear').addEventListener('click',()=>{clear();from.focus()});
   const zoom=(k,x=view[0]+view[2]/2,y=view[1]+view[3]/2)=>hold([x-(x-view[0])*k,y-(y-view[1])*k,view[2]*k,view[3]*k]);
   $('#zi').addEventListener('click',()=>go(zoom(.6)));$('#zo').addEventListener('click',()=>go(zoom(1.7)));$('#zw').addEventListener('click',()=>{if(sel)pick(null);go(all)});
@@ -76,5 +81,4 @@ if(board){board.hidden=lvl.hidden=false;$('.zm').hidden=$('#mopt').hidden=false;
   big.addEventListener('close',()=>{home.prepend(mapbox);home.style.minHeight='';mf.textContent='Full screen';tell();mf.focus()});
   const back=kept('lf');if(back){[from.value,to.value,level]=back;filter()}put(all);
   const hash=()=>{const r=find(decodeURIComponent(location.hash.slice(1)));if(r)pick(r,{save:false,show:true});else if(sel)pick(null,{save:false})};addEventListener('hashchange',hash);if(location.hash.length>1)hash()}
-else if(kept('lane')){const r=find(kept('lane'));if(r){if(r.closest('li').hidden)show(r);pick(r,{save:false})}}
 })();

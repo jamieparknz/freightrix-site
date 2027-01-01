@@ -10,11 +10,13 @@
 @font-face{font-family:"Schibsted Grotesk";src:url(../fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
 /* One look for everyone: dark, on every device and browser. Never ask the device which it prefers (prefers-color-scheme): Jamie, 1 Jan 2027. */
 :root{color-scheme:dark;--bg:#0b1324;--wash:#131d33;--ink:#f3f6fb;--soft:#aab6cc;--line:#263352;--edge:#7483a0;--land:#1b2743;--lane:#dfe7f5;--nodata:#7483a0;--lime:#b9f23c;--limeh:#c9fa5a;--brand:#b9f23c;--warn:#ff9838;--warnt:#ffb06a;--bad:#ff6a5c;--down:#6fd695;--up:#ff8f84;--night:#0a1020;--night0:rgba(10,16,32,0);--night8:rgba(10,16,32,.8);--edge2:rgba(255,255,255,.16);--deep:#16213b;--deeph:#1d2b4d;--deepline:rgba(255,255,255,.18);--deepsoft:#b4c0d6;--r:14px;--r2:12px;--ease:cubic-bezier(.2,.7,.2,1);
+  /* the home map, Night navigation: sea, land, borders and small roads, main roads, names, route signs, a delay, a city's light */
+  --n-sea:#121c2c;--n-land:#26344a;--n-line:#4a5b76;--n-road:#a8b6cc;--n-ink:#f0f4fb;--n-sign:#0d6b45;--n-red:#ff5a4d;--n-lamp:#ffd9a0;
   /* the type scale: five sizes for words, the reading size, and the headings. No rule below names a size of its own */
   --t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:clamp(24px,2.2vw,28px);--read:19px;--lede:clamp(18px,1.6vw,21px);--h2:clamp(28px,3vw,40px);--h1s:clamp(33px,4vw,54px);--h1:clamp(36px,4.8vw,62px);--fig:clamp(56px,7vw,92px);
   --font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--head:64px;--gut:40px}
 /* paper is white, so print has dark ink: every colour that the dark page lightens goes back */
-@media print{:root{color-scheme:light;--bg:#fff;--wash:#f3f5f9;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec;--edge:#7b879e;--land:#e5eaf2;--lane:#0a1630;--nodata:#8e9ab0;--brand:#5fa800;--warn:#e06c00;--warnt:#a84a00;--bad:#d32318;--down:#1c7a3e;--up:#b42318;--deep:#0a1630}}
+@media print{:root{color-scheme:light;--bg:#fff;--wash:#f3f5f9;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec;--edge:#7b879e;--land:#e5eaf2;--lane:#0a1630;--nodata:#8e9ab0;--brand:#5fa800;--warn:#e06c00;--warnt:#a84a00;--bad:#d32318;--down:#1c7a3e;--up:#b42318;--deep:#0a1630;--n-sea:#fff;--n-land:#e5eaf2;--n-line:#b9c2d1;--n-road:#47536d;--n-ink:#0a1630;--n-red:#d32318}}
 
 /* ---------------------------------------------------------------- 1. the page */
 *,::before,::after{box-sizing:border-box;min-width:0}
@@ -274,12 +276,28 @@ html:not(.js) .bbd{display:none}html:not(.js) .bbv{gap:8px}html:not(.js) .bbs{gr
 .map .ct1{fill:var(--bg);stroke:var(--ink);stroke-width:5px}.map text{fill:var(--ink);stroke:var(--bg);stroke-width:calc(7px/var(--z));stroke-linejoin:round;paint-order:stroke;font:700 calc(31px/var(--z)) var(--font);pointer-events:none}
 .map .on text{font-size:calc(31px/var(--z))!important;stroke-width:calc(7px/var(--z))!important}.map .mk{transform-box:fill-box;transform-origin:center;transform:scale(calc(1/var(--z)))}
 .p3{fill:var(--warn);stroke:var(--bg);stroke-width:3px}.p2{fill:var(--ink);stroke:var(--bg);stroke-width:4px}.p4,.p5,.p6{fill:var(--bad);stroke:var(--bg);stroke-width:3px}.pb{fill:none;stroke:var(--bg);stroke-width:4.5px}
+/* home: Night navigation. The land is dark and quiet, and light falls only on a delay: a glow, a red stretch of road, a pin and a ring that
+   runs out from it. The rings stop after a few seconds and start again when the delay is pointed at. The whole map is a link to the board */
+.nmap{margin-bottom:16px;border-radius:var(--r);overflow:hidden;background:var(--n-sea)}.nmap .all{position:absolute;inset:0;border-radius:var(--r)}.nmap .all:focus-visible{outline-offset:-4px}.nmap svg{position:relative;pointer-events:none}.nmap .pin{pointer-events:auto;cursor:pointer}
+.nmap :is(path,use){stroke-linecap:round;stroke-linejoin:round}.nmap :is(.nb,.net,.cs,.rd,.hot,.jam,.halo,.gl){fill:none}.nmap .land{fill:var(--n-land)}.nmap .nb{stroke:var(--n-line);stroke-width:2.5px;stroke-dasharray:7px 7px}.nmap .net{stroke:var(--n-line);stroke-width:2px}.nmap .cs{stroke:var(--n-sea);stroke-width:10px}.nmap .rd{stroke:var(--n-road);stroke-width:5px}
+.nmap .hot{stroke:var(--n-red);stroke-width:5px;opacity:.6}.nmap .jam{stroke:var(--n-red);stroke-width:11px}.nmap .halo{stroke:var(--n-red);stroke-width:34px;opacity:.22}.nmap :is(.hot,.jam,.halo,.rd,.pin,.body){transition:opacity .16s var(--ease),fill .16s var(--ease)}
+.nmap .sh rect{fill:var(--n-sign);stroke:#fff;stroke-width:2.5px}.map.nmap text{fill:var(--n-ink);stroke:var(--n-sea)}.map.nmap .sh text{fill:#fff;stroke:none}.nmap .dot{fill:var(--n-sea);stroke:var(--n-ink);stroke-width:4px}
+.nmap .lamp{fill:url(#n-lamp);opacity:.3}#n-lamp{color:var(--n-lamp)}#n-glow{color:var(--n-red)}.nmap stop{stop-color:currentColor}.nmap .glow{fill:url(#n-glow);opacity:.5;pointer-events:none}
+.nmap .body{fill:var(--n-red)!important;stroke:#fff;stroke-width:4px}.nmap .gl{stroke:#fff;stroke-width:7px}.nmap .ring{fill:none;stroke:var(--n-red);stroke-width:5px;opacity:0;pointer-events:none}
+.nmap.on :is(.pin,.hot,.jam,.halo):not(.sel){opacity:.25}.nmap.on .rd{opacity:.55}.nmap .hot.sel{opacity:1}.nmap .halo.sel{opacity:.4}.nmap .sel .glow{opacity:.9}
+.nmap .tip{position:absolute;z-index:2;max-width:250px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg);font-size:var(--t1);line-height:1.35;pointer-events:none}.nmap .tip b{display:block;font-size:var(--t2)}
+.roads .lanes .row{align-items:flex-start;padding-block:12px}.roads .lanes li{transition:background .16s var(--ease)}.roads .lanes li.sel{background:var(--wash)}.roads .row .chip{margin-top:2px}.roads .btn.more+.s{margin-top:14px}
+@media(prefers-reduced-motion:no-preference){.nmap .ring{animation:ring 2.4s ease-out 2}.nmap .ring.b{animation-delay:.8s}.nmap .sel .ring{animation:ring2 1.8s ease-out infinite}.nmap .sel .ring.b{animation-delay:.6s}.nmap .pk{animation:drop .5s var(--ease) both}
+ @keyframes ring{from{transform:scale(.2);opacity:.9}to{transform:scale(2.6);opacity:0}}@keyframes ring2{from{transform:scale(.2);opacity:1}to{transform:scale(3);opacity:0}}@keyframes drop{from{transform:translateY(-60px);opacity:0}}}
+@media print{.nmap image,.nmap .glow,.nmap .lamp,.nmap .halo{display:none}}
 /* the board's map options: the kind of lane, the towns and borders, a city to press, and the whole screen */
 .map .tn{font-weight:400;font-size:calc(26px/var(--z))}.tw{display:none;pointer-events:none}.tw.in{display:block}.tw circle{fill:var(--soft)}.bd{display:none;fill:none;stroke:var(--edge);stroke-width:calc(2px/var(--z));stroke-dasharray:calc(7px/var(--z)) calc(6px/var(--z))}.towns .bd{display:block}
 .map svg[data-show=main] :is(.ln,.hit,.pin):not([data-g~=main]),.map svg[data-show=minor] :is(.ln,.hit,.pin):not([data-g~=minor]){display:none}
 .cth{fill:transparent;cursor:pointer}.board .ct1,.mbig .ct1{pointer-events:none}@media(hover:hover){.cth:hover{fill:var(--brand);fill-opacity:.35}}
 .mopt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}.mopt .tabs{margin:0;padding:0}
-.grp{margin-top:24px}.grp h3{margin-bottom:10px;font-size:var(--t4)}#interstate{margin-top:22px}#interstate>.hd+.grp{margin-top:0}.grp .row .q{display:block}#found:empty{display:none}
+/* the list is a few closed lines, one for each sending city, so all of it stands beside the map */
+.folds{margin-top:14px;border-top:1px solid var(--line)}.fold{border-bottom:1px solid var(--line)}.fold>summary{min-height:64px;padding:9px 0}.fold>summary>span:first-child{flex:1;min-width:0}.fold>summary em{display:block;color:var(--soft);font-size:var(--t2);font-style:normal;font-weight:400}.fold>summary .chip,.fold>summary .n{flex:none}.fold>summary .ch{margin-left:0}
+.fold>.lanes{margin:0 0 14px;padding-left:16px;border-left:2px solid var(--line);border-top:0}.fold>.lanes>li:last-child{border-bottom:0}.fold .row:not(:has(.rk)) .q{display:block}#found:empty{display:none}
 dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;overflow:hidden}.mbig .mapbox{display:flex;flex-direction:column;height:100%;padding:12px 16px 16px}.mbig .map{flex:1;min-height:0}.mbig .map svg{height:100%;max-height:none;touch-action:none}
 .mnow{position:absolute;right:16px;top:76px;width:min(380px,100% - 32px);max-height:calc(100% - 170px);overflow:auto;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}.mnow .chip{margin-top:6px}@media(min-width:701px){.mbig .mapbox:has(.mnow:not([hidden])) .map{margin-right:396px}}.mnow .det{font-size:var(--t2)}
 .zm{position:absolute;right:0;bottom:0;display:flex;gap:6px}.zm button{display:grid;place-items:center;min-width:44px;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:700}@media(hover:hover){.zm button:hover{background:var(--wash)}}
@@ -326,7 +344,7 @@ dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;bo
 /* the grown field needs the room of the main links here, so they step aside while it is open */
 @media(min-width:1001px) and (max-width:1320px){.sf{width:150px}.seek>.wrap>nav{visibility:hidden}}
 @media(max-width:1180px){.top .wrap{gap:16px}.top nav a,.top nav button{padding:0 9px}}
-@media(min-width:1001px) and (max-width:1180px){.front .map text{font-size:calc(38px/var(--z))}}
+@media(min-width:1001px) and (max-width:1180px){.front .map text{font-size:calc(38px/var(--z))}.nmap .sh rect{transform:scale(1.2)}}
 @media(max-width:1000px){
  .top nav{display:none}.mb{display:grid}
  .fuel,.st,.early,.cols,.cols.even,.board,.calc,.mvv{grid-template-columns:minmax(0,1fr);gap:36px}.front{display:block}.front>*+*{margin-top:40px!important}.calc .res{position:static}.board>:first-child{position:static}
@@ -339,6 +357,7 @@ dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;bo
 @media(max-width:700px){
  :root{--head:56px;--gut:36px}.map text{font-size:calc(48px/var(--z));stroke-width:calc(10px/var(--z))}.map .tn{font-size:calc(40px/var(--z))}
  .mopt .seg{display:flex;width:100%}.mopt .seg button{flex:1}.mnow{position:static;flex:none;width:auto;max-height:42%;margin-top:10px}.zm{position:static;justify-content:flex-end;margin-top:8px}.mbig .zm{position:absolute}
+ .map.nmap text{font-size:calc(50px/var(--z))}.nmap .sh rect{transform:scale(1.55)}.nmap .pk{scale:1.5}.nmap .tip{display:none}
  body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
  .pg{padding-block:26px 48px}.ph{margin-bottom:26px}.zone{margin-top:40px;padding-top:28px}
  .hd{flex-wrap:wrap}.hd>.s{white-space:normal}
