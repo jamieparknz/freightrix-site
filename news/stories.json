@@ -4424,6 +4424,50 @@
      }
     }
    ]
+  },
+  {
+   "slug": "2026-12-07-bass-strait-freight-disruption-risk-as-strait-link-workers",
+   "first_day": "2026-12-07",
+   "updated_day": "2026-12-07",
+   "versions": [
+    {
+     "day": "2026-12-07",
+     "headline": "Strait Link Shipping workers cleared to vote on industrial action",
+     "summary": "The Fair Work Commission approved a ballot of union members at Strait Link Shipping after bargaining that began in May 2022. Voting was due to close on 15 December 2026.",
+     "who": "",
+     "when": "",
+     "story": "The Commission made the order on 24 November 2026. The Maritime Union of Australia division of the CFMEU had applied for it during talks on a new enterprise agreement.\n\nStrait Link Shipping argued the application was premature because it had not had a reasonable chance to respond to the union's latest position. Deputy President Hampton rejected that and found the union was genuinely trying to reach an agreement. The Deputy President also accepted that the company was genuinely seeking an agreement.\n\nPay increases, parental and long service leave, home port changes and recreational allowances were among the issues still unresolved.\n\nThe company wanted the ballot to run for 21 working days. The Deputy President found that would not meet the rule that a ballot be held as quickly as practicable.\n\nThe Commission will also hold a conciliation conference, which every bargaining representative must attend. A yes vote does not start industrial action by itself. The union would still have to notify the company of any action it planned.\n\nStrait Link has two freight ships that sail between Melbourne and Burnie.\n\nFREIGHTIX had found no published ballot result by 1 January 2027.",
+     "impact": "",
+     "topic": "Workforce",
+     "outlets": 1,
+     "verified": true,
+     "sources": [
+      "On Notice",
+      "Shippax"
+     ],
+     "ids": [
+      "editor-01852e33"
+     ],
+     "edited": true,
+     "source_links": [
+      {
+       "name": "On Notice",
+       "url": "https://onnotice.com.au/news/strait-link-shipping-workers-to-vote-on-industrial-action/",
+       "kind": "report"
+      },
+      {
+       "name": "Shippax",
+       "url": "https://www.shippax.com/en/news/strait-link-now-fully-owned-by-infrastructure-investor.aspx",
+       "kind": "report"
+      }
+     ],
+     "corrected": {
+      "on": "2027-01-01",
+      "note": "An earlier version of this story said the vote could disrupt Bass Strait freight. None of our sources says that, so it has been removed.",
+      "print": "bed5aeaddd721a29"
+     }
+    }
+   ]
   }
  ]
 }
