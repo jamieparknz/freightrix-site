@@ -139,6 +139,8 @@ jobs:
           EDITOR_KEY: ${{ secrets.EDITOR_KEY }}
           EDITOR_EMAILS: ${{ secrets.EDITOR_EMAILS || vars.EDITOR_EMAILS }}
           BEEHIIV_API_KEY: ${{ secrets.BEEHIIV_API_KEY }}
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}          # optional: a second source of story photos (photofinder.py)
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
           FROM_EMAIL: ${{ vars.FROM_EMAIL }}
           SITE_URL: ${{ vars.SITE_URL }}
           SENDER_IDENTITY: ${{ vars.SENDER_IDENTITY }}
