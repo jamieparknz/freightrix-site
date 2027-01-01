@@ -286,33 +286,39 @@ html:not(.js) .bbd{display:none}html:not(.js) .bbv{gap:8px}html:not(.js) .bbs{gr
 .hit{fill:none;stroke:transparent;stroke-width:calc(34px/var(--z));cursor:pointer;pointer-events:stroke}
 .map svg.on .ln{opacity:.18}.map svg.on .ln.sel{opacity:1;stroke-width:calc(10px/var(--z))}
 .map .ct1{fill:var(--bg);stroke:var(--ink);stroke-width:5px}.map text{fill:var(--ink);stroke:var(--bg);stroke-width:calc(7px/var(--z));stroke-linejoin:round;paint-order:stroke;font:700 calc(31px/var(--z)) var(--font);pointer-events:none}
-.map .on text{font-size:calc(31px/var(--z))!important;stroke-width:calc(7px/var(--z))!important}.map .mk{transform-box:fill-box;transform-origin:center;transform:scale(calc(1/var(--z)))}
+.lane .map text{font-size:calc(31px/var(--z))!important;stroke-width:calc(7px/var(--z))!important}.map .mk{transform-box:fill-box;transform-origin:center;transform:scale(calc(1/var(--z)))}
 .p3{fill:var(--warn);stroke:var(--bg);stroke-width:3px}.p2{fill:var(--ink);stroke:var(--bg);stroke-width:4px}.p4,.p5,.p6{fill:var(--bad);stroke:var(--bg);stroke-width:3px}.pb{fill:none;stroke:var(--bg);stroke-width:4.5px}
-/* home: Night navigation. The land is dark and quiet, and light falls only on a delay: a glow, a red stretch of road, a pin and a ring that
-   runs out from it. The rings stop after a few seconds and start again when the delay is pointed at. The whole map is a link to the board */
-.nmap{margin-bottom:16px;border-radius:var(--r);overflow:hidden;background:var(--n-sea)}.nmap .all{position:absolute;inset:0;border-radius:var(--r)}.nmap .all:focus-visible{outline-offset:-4px}.nmap svg{position:relative;pointer-events:none}.nmap .pin{pointer-events:auto;cursor:pointer}
-.nmap :is(path,use){stroke-linecap:round;stroke-linejoin:round}.nmap :is(.nb,.net,.cs,.rd,.hot,.jam,.halo,.gl){fill:none}.nmap .land{fill:var(--n-land)}.nmap .nb{stroke:var(--n-line);stroke-width:2.5px;stroke-dasharray:7px 7px}.nmap .net{stroke:var(--n-line);stroke-width:2px}.nmap .cs{stroke:var(--n-sea);stroke-width:10px}.nmap .rd{stroke:var(--n-road);stroke-width:5px}
-.nmap .hot{stroke:var(--n-red);stroke-width:5px;opacity:.6}.nmap .jam{stroke:var(--n-red);stroke-width:11px}.nmap .halo{stroke:var(--n-red);stroke-width:34px;opacity:.22}.nmap :is(.hot,.jam,.halo,.rd,.pin,.body){transition:opacity .16s var(--ease),fill .16s var(--ease)}
-.nmap .sh rect{fill:var(--n-sign);stroke:#fff;stroke-width:2.5px}.map.nmap text{fill:var(--n-ink);stroke:var(--n-sea)}.map.nmap .sh text{fill:#fff;stroke:none}.nmap .dot{fill:var(--n-sea);stroke:var(--n-ink);stroke-width:4px}
+/* Night navigation, on every map. The land is dark and quiet, and light falls only on a serious delay: a glow, a red stretch of road, a pin and
+   a ring that runs out from it. The rings stop after a few seconds and run again on the one that is picked. --u is a pixel of the whole map, at any zoom */
+.mapbox{position:relative}.map.nmap{border-radius:var(--r);overflow:hidden;background:var(--n-sea)}.nmap svg{--u:calc(1px/var(--z));display:block;touch-action:pan-y}.nmap svg.drag{cursor:grabbing}.nmap svg.drag *{pointer-events:none}.nmap .z{transform:scale(calc(1/var(--z)))}.nmap .z>*{--z:1}
+.nmap .all{position:absolute;inset:0;border:1px solid transparent;border-radius:var(--r)}@media(hover:hover){.nmap:hover>.all{border-color:var(--soft)}}.nmap .all:focus-visible{outline-offset:-4px;z-index:1}.roads .nmap svg{position:relative;pointer-events:none;cursor:pointer}.js .roads .nmap svg{pointer-events:auto}.nmap .pin{pointer-events:auto;cursor:pointer;outline:0}
+.nmap :is(path,use){stroke-linecap:round;stroke-linejoin:round}.nmap :is(.nb,.net,.cs,.rd,.hot,.jam,.halo,.gl){fill:none;pointer-events:none}.nmap .land{fill:var(--n-land)}.nmap .nb{stroke:var(--n-line);stroke-width:calc(2.5*var(--u));stroke-dasharray:calc(7*var(--u)) calc(7*var(--u))}.nmap .net{stroke:var(--n-line);stroke-width:calc(2*var(--u))}.nmap .cs{stroke:var(--n-sea);stroke-width:calc(11*var(--u))}.nmap .rd{stroke:var(--n-road);stroke-width:calc(5*var(--u))}
+.nmap .ln{stroke:var(--n-road)}.nmap .ln.l1{stroke:var(--nodata)}.nmap .ln.l3{stroke:var(--warn);stroke-width:calc(7*var(--u))}.nmap .ln.l4{stroke:var(--n-red);stroke-width:calc(5*var(--u))}.nmap .ln:is(.l5,.l6),.nmap .hot{stroke:var(--n-red);stroke-width:calc(6*var(--u));opacity:.7}.nmap .jam{stroke:var(--n-red);stroke-width:calc(11*var(--u))}.nmap .halo{stroke:var(--n-red);stroke-width:calc(34*var(--u));opacity:.22}
+.nmap :is(.hot,.jam,.halo,.rd,.pin,.body){transition:opacity .16s var(--ease),fill .16s var(--ease)}.nmap .sh,.nmap .ci{pointer-events:none}.nmap .sh rect{fill:var(--n-sign);stroke:#fff;stroke-width:2.5px}.map.nmap text{fill:var(--n-ink);stroke:var(--n-sea)}.map.nmap .sh text{fill:#fff;stroke:none;font-size:calc(31px/var(--z))}.nmap .ct1{fill:var(--n-sea);stroke:var(--n-ink);stroke-width:4px}
 .nmap .lamp{fill:url(#n-lamp);opacity:.3}#n-lamp{color:var(--n-lamp)}#n-glow{color:var(--n-red)}.nmap stop{stop-color:currentColor}.nmap .glow{fill:url(#n-glow);opacity:.5;pointer-events:none}
-.nmap .body{fill:var(--n-red)!important;stroke:#fff;stroke-width:4px}.nmap .gl{stroke:#fff;stroke-width:7px}.nmap .ring{fill:none;stroke:var(--n-red);stroke-width:5px;opacity:0;pointer-events:none}
-.nmap.on :is(.pin,.hot,.jam,.halo):not(.sel){opacity:.25}.nmap.on .rd{opacity:.55}.nmap .hot.sel{opacity:1}.nmap .halo.sel{opacity:.4}.nmap .sel .glow{opacity:.9}
-.nmap .tip{position:absolute;z-index:2;max-width:250px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg);font-size:var(--t1);line-height:1.35;pointer-events:none}.nmap .tip b{display:block;font-size:var(--t2)}
+.nmap .body{fill:var(--n-red);stroke:#fff;stroke-width:4px}.nmap .gl{stroke:#fff;stroke-width:7px}.nmap .ring{fill:none;stroke:var(--n-red);stroke-width:5px;opacity:0;pointer-events:none}@media(hover:hover){.nmap .pin:hover .pk{scale:1.15}}
+.nmap svg.on :is(.pin,.hot,.jam,.halo):not(.sel,.of){opacity:.25}.nmap svg.on :is(.rd,.ln:not(.sel)){opacity:.55}.nmap .hot.sel,.nmap .ln.sel{opacity:1}.nmap .halo.sel{opacity:.4}.nmap .sel .glow{opacity:.9}.nmap .low.sel .mk{transform:scale(calc(1.5/var(--z)))}
+.tip{position:absolute;z-index:3;width:max-content;max-width:250px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg);font-size:var(--t1);line-height:1.35;pointer-events:none}.tip b{display:block;font-size:var(--t2)}
+.hint{position:absolute;inset:auto 12px 12px;z-index:3;width:max-content;max-width:calc(100% - 24px);margin-inline:auto;padding:10px 16px;border-radius:99px;background:var(--bg);font-size:var(--t2);opacity:0;pointer-events:none;transition:opacity .2s}.hint.in{opacity:1}
+/* the card of the pin that was pressed: over the sea at the lower left of a wide map, under the map on a narrow one */
+.mnow{position:absolute;left:12px;bottom:12px;z-index:2;width:min(330px,100% - 90px);max-height:calc(100% - 24px);overflow:auto;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg);font-size:var(--t2);line-height:1.4}.mnow h3{margin-block:6px 4px;padding-right:12px;font-size:var(--t3)}.mnow em{display:block;font-style:normal;color:var(--soft)}.mnow .tx>p+p{margin-top:6px}.do{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:12px}.do .btn{flex:1 1 auto;min-height:44px;padding-inline:14px;white-space:nowrap}
+.roads .mnow{left:8px;right:8px;bottom:8px;width:auto;padding:12px 16px}.roads .mnow h3{margin-block:2px 0}@media(min-width:1001px){.roads .mnow em+em{display:none}}
+.mnow .x,.nx button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:10px;background:none;color:inherit;cursor:pointer}.mnow .x{float:right;margin:-10px -12px 0 8px}.nx{display:flex;flex:1 1 auto;align-items:center;justify-content:space-between;margin-inline:-8px;white-space:nowrap}@media(hover:hover){.mnow .x:hover,.nx button:hover{background:var(--wash)}}
 .roads .lanes .row{align-items:flex-start;padding-block:12px}.roads .lanes li{transition:background .16s var(--ease)}.roads .lanes li.sel{background:var(--wash)}.roads .row .chip{margin-top:2px}.roads .btn.more+.s{margin-top:14px}
 @media(prefers-reduced-motion:no-preference){.nmap .ring{animation:ring 2.4s ease-out 2}.nmap .ring.b{animation-delay:.8s}.nmap .sel .ring{animation:ring2 1.8s ease-out infinite}.nmap .sel .ring.b{animation-delay:.6s}.nmap .pk{animation:drop .5s var(--ease) both}
  @keyframes ring{from{transform:scale(.2);opacity:.9}to{transform:scale(2.6);opacity:0}}@keyframes ring2{from{transform:scale(.2);opacity:1}to{transform:scale(3);opacity:0}}@keyframes drop{from{transform:translateY(-60px);opacity:0}}}
 @media print{.nmap image,.nmap .glow,.nmap .lamp,.nmap .halo{display:none}}
 /* the board's map options: the kind of lane, the towns and borders, a city to press, and the whole screen */
-.map .tn{font-weight:400;font-size:calc(26px/var(--z))}.tw{display:none;pointer-events:none}.tw.in{display:block}.tw circle{fill:var(--soft)}.bd{display:none;fill:none;stroke:var(--edge);stroke-width:calc(2px/var(--z));stroke-dasharray:calc(7px/var(--z)) calc(6px/var(--z))}.towns .bd{display:block}
+.map .tn{font-weight:400;font-size:calc(26px/var(--z))}.tw{display:none;pointer-events:none}.tw.in{display:block}.tw circle{fill:var(--soft)}
 .map svg[data-show=main] :is(.ln,.hit,.pin):not([data-g~=main]),.map svg[data-show=minor] :is(.ln,.hit,.pin):not([data-g~=minor]){display:none}
 .cth{fill:transparent;cursor:pointer}.board .ct1,.mbig .ct1{pointer-events:none}@media(hover:hover){.cth:hover{fill:var(--brand);fill-opacity:.35}}
 .mopt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}.mopt .tabs{margin:0;padding:0}
 /* the list is a few closed lines, one for each sending city, so all of it stands beside the map */
 .folds{margin-top:14px;border-top:1px solid var(--line)}.fold{border-bottom:1px solid var(--line)}.fold>summary{min-height:64px;padding:9px 0}.fold>summary>span:first-child{flex:1;min-width:0}.fold>summary em{display:block;color:var(--soft);font-size:var(--t2);font-style:normal;font-weight:400}.fold>summary .chip,.fold>summary .n{flex:none}.fold>summary .ch{margin-left:0}
 .fold>.lanes{margin:0 0 14px;padding-left:16px;border-left:2px solid var(--line);border-top:0}.fold>.lanes>li:last-child{border-bottom:0}.fold .row:not(:has(.rk)) .q{display:block}#found:empty{display:none}
-dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;overflow:hidden}.mbig .mapbox{display:flex;flex-direction:column;height:100%;padding:12px 16px 16px}.mbig .map{flex:1;min-height:0}.mbig .map svg{height:100%;max-height:none;touch-action:none}
-.mnow{position:absolute;right:16px;top:76px;width:min(380px,100% - 32px);max-height:calc(100% - 170px);overflow:auto;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}.mnow .chip{margin-top:6px}@media(min-width:701px){.mbig .mapbox:has(.mnow:not([hidden])) .map{margin-right:396px}}.mnow .det{font-size:var(--t2)}
-.zm{position:absolute;right:0;bottom:0;display:flex;gap:6px}.zm button{display:grid;place-items:center;min-width:44px;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:700}@media(hover:hover){.zm button:hover{background:var(--wash)}}
+dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;overflow:hidden}.mbig .mapbox{display:flex;flex-direction:column;height:100%;padding:12px 16px 16px}.mbig .map{flex:1;min-height:0}.mbig .map>svg{height:100%;max-height:none;touch-action:none}
+.mbig .mnow{left:auto;right:16px;top:76px;bottom:auto;width:min(380px,100% - 32px);max-height:calc(100% - 92px)}@media(min-width:701px){.mbig .mapbox:has(.mnow:not([hidden])) .map{margin-right:396px}}
+.zm{position:absolute;right:10px;top:10px;z-index:1;display:grid;gap:6px}.zm[hidden]{display:none}.zm button{display:grid;place-items:center;min-width:44px;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:700}@media(hover:hover){.zm button:hover{background:var(--wash)}}
 @media(prefers-reduced-motion:no-preference){.ln.go{stroke-dasharray:1;animation:go 1s var(--ease) both}@keyframes go{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}
 .lanes{border-top:1px solid var(--line)}.lanes>li{border-bottom:1px solid var(--line)}
 .lanes .row{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 0;border:0;background:none;color:inherit;text-align:left;text-decoration:none}
@@ -356,8 +362,9 @@ dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;bo
 /* the grown field needs the room of the main links here, so they step aside while it is open */
 @media(min-width:1001px) and (max-width:1320px){.sf{width:150px}.seek>.wrap>nav{visibility:hidden}}
 @media(max-width:1180px){.top .wrap{gap:16px}.top nav a,.top nav button{padding:0 9px}}
-@media(min-width:1001px) and (max-width:1180px){.front .map text{font-size:calc(38px/var(--z))}.nmap .sh rect{transform:scale(1.2)}}
+@media(min-width:1001px) and (max-width:1180px){.front .map text{font-size:calc(38px/var(--z))}.nmap .sh rect{transform:scale(1.2)}.map.nmap .sh text{font-size:calc(38px/var(--z))}}
 @media(max-width:1000px){
+ .mapbox>.mnow{position:static;width:auto;max-height:none;margin-block:10px 16px}
  .top nav{display:none}.mb{display:grid}
  .fuel,.st,.early,.cols,.cols.even,.board,.calc{grid-template-columns:minmax(0,1fr);gap:36px}.front{display:block}.front>*+*{margin-top:40px!important}.calc .res{position:static}.board>:first-child{position:static}
  .now .xt{display:none}.now b{white-space:nowrap}
@@ -367,9 +374,9 @@ dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;bo
  .li,.part{grid-template-columns:minmax(0,1fr)}.gl{position:static}.tiles,.pls{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:700px){
- :root{--head:56px;--gut:36px}.map text{font-size:calc(48px/var(--z));stroke-width:calc(10px/var(--z))}.map .tn{font-size:calc(40px/var(--z))}
- .mopt .seg{display:flex;width:100%}.mopt .seg button{flex:1}.mnow{position:static;flex:none;width:auto;max-height:42%;margin-top:10px}.zm{position:static;justify-content:flex-end;margin-top:8px}.mbig .zm{position:absolute}
- .map.nmap text{font-size:calc(50px/var(--z))}.nmap .sh rect{transform:scale(1.55)}.nmap .pk{scale:1.5}.nmap .tip{display:none}
+ :root{--head:56px;--gut:36px}.map text{font-size:calc(50px/var(--z));stroke-width:calc(10px/var(--z))}.map .tn{font-size:calc(40px/var(--z))}
+ .mopt .seg{display:flex;width:100%}.mopt .seg button{flex:1}.mbig .mnow{position:static;flex:none;width:auto;max-height:42%;margin-top:10px}
+ .nmap .sh rect{transform:scale(1.55)}.map.nmap .sh text{font-size:calc(50px/var(--z))}.nmap .pk{scale:1.5}.tip{display:none}
  body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
  .pg{padding-block:26px 48px}.ph{margin-bottom:26px}.zone{margin-top:40px;padding-top:28px}
  .hd{flex-wrap:wrap}.hd>.s{white-space:normal}
