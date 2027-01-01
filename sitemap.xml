@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url><loc>https://freightix.co/about</loc></url>
 <url><loc>https://freightix.co/advertise</loc></url>
-<url><loc>https://freightix.co/brief</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/brief</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/charts</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-drw</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/corridor/adl-mgb</loc><lastmod>2027-01-02</lastmod></url>
@@ -33,17 +33,17 @@
 <url><loc>https://freightix.co/corridor/tas</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/credits</loc></url>
 <url><loc>https://freightix.co/data</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://freightix.co/diesel/adelaide</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://freightix.co/diesel/brisbane</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://freightix.co/diesel/darwin</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://freightix.co/diesel/hobart</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://freightix.co/diesel/melbourne</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://freightix.co/diesel/perth</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://freightix.co/diesel/sydney</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://freightix.co/diesel/adelaide</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/diesel/brisbane</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/diesel/darwin</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/diesel/hobart</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/diesel/melbourne</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/diesel/perth</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://freightix.co/diesel/sydney</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://freightix.co/downloads</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/esg</loc></url>
 <url><loc>https://freightix.co/feedback</loc></url>
-<url><loc>https://freightix.co/fuel</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://freightix.co/fuel</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://freightix.co/incidents</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://freightix.co/linehaul</loc><lastmod>2027-01-02</lastmod></url>
