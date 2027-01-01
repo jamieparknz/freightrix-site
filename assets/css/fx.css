@@ -3,17 +3,18 @@
 
    The rules
      type      one typeface, Schibsted Grotesk, served from this site. 400 for reading, 700 for headings and figures.
-     colour    white, navy and grey. Lime is the one main button. Amber and red are road status, green and red are price moves.
+     colour    dark for everyone: navy, white and grey. Lime is the one main button. Amber and red are road status, green and red are price moves.
      space     hairlines divide, boxes do not. A wash marks a tool or a tile you can open.
      touch     anything a finger presses is at least 44 pixels tall.
      motion    160 milliseconds, one curve, and none at all for a reader who has asked for less.  */
 @font-face{font-family:"Schibsted Grotesk";src:url(../fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
-:root{color-scheme:light;--bg:#fff;--wash:#f3f5f9;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec;--edge:#7b879e;--land:#e5eaf2;--lane:#0a1630;--nodata:#8e9ab0;--lime:#b9f23c;--limeh:#c9fa5a;--brand:#5fa800;--warn:#e06c00;--warnt:#a84a00;--bad:#d32318;--down:#1c7a3e;--up:#b42318;--deep:#0a1630;--deeph:#1d2b4d;--deepline:rgba(255,255,255,.18);--deepsoft:#b4c0d6;--r:14px;--r2:12px;--ease:cubic-bezier(.2,.7,.2,1);
+/* One look for everyone: dark, on every device and browser. Never ask the device which it prefers (prefers-color-scheme): Jamie, 1 Jan 2027. */
+:root{color-scheme:dark;--bg:#0b1324;--wash:#131d33;--ink:#f3f6fb;--soft:#aab6cc;--line:#263352;--edge:#7483a0;--land:#1b2743;--lane:#dfe7f5;--nodata:#7483a0;--lime:#b9f23c;--limeh:#c9fa5a;--brand:#b9f23c;--warn:#ff9838;--warnt:#ffb06a;--bad:#ff6a5c;--down:#6fd695;--up:#ff8f84;--deep:#16213b;--deeph:#1d2b4d;--deepline:rgba(255,255,255,.18);--deepsoft:#b4c0d6;--r:14px;--r2:12px;--ease:cubic-bezier(.2,.7,.2,1);
   /* the type scale: five sizes for words, the reading size, and the headings. No rule below names a size of its own */
   --t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:clamp(24px,2.2vw,28px);--read:19px;--lede:clamp(18px,1.6vw,21px);--h2:clamp(28px,3vw,40px);--h1s:clamp(33px,4vw,54px);--h1:clamp(36px,4.8vw,62px);--fig:clamp(56px,7vw,92px);
   --font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--head:64px;--gut:40px}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b1324;--wash:#131d33;--ink:#f3f6fb;--soft:#aab6cc;--line:#263352;--edge:#7483a0;--land:#1b2743;--lane:#dfe7f5;--nodata:#7483a0;--brand:#b9f23c;--warn:#ff9838;--warnt:#ffb06a;--bad:#ff6a5c;--down:#6fd695;--up:#ff8f84;--deep:#16213b}}
-@media print{:root{color-scheme:light;--bg:#fff;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec}}
+/* paper is white, so print has dark ink: every colour that the dark page lightens goes back */
+@media print{:root{color-scheme:light;--bg:#fff;--wash:#f3f5f9;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec;--edge:#7b879e;--land:#e5eaf2;--lane:#0a1630;--nodata:#8e9ab0;--brand:#5fa800;--warn:#e06c00;--warnt:#a84a00;--bad:#d32318;--down:#1c7a3e;--up:#b42318;--deep:#0a1630}}
 
 /* ---------------------------------------------------------------- 1. the page */
 *,::before,::after{box-sizing:border-box;min-width:0}
@@ -271,7 +272,7 @@ dialog{width:min(720px,100% - 24px);max-height:82dvh;margin:72px auto auto;paddi
 .card4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}.card4 .ld{grid-column:1/-1;max-width:640px}.card4 .ld h3{font-size:var(--t5)}.card4 img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:12px;border-radius:var(--r);background:var(--wash)}.card4 h3{font-size:var(--t4);line-height:1.12}.card4 p{margin-top:8px;color:var(--soft)}
 .rows li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}.rows li:first-child{border-top:0;padding-top:4px}.rows .s{display:block;margin-top:4px;color:var(--soft)}
 .end{padding-block:64px 24px;text-align:center}.end h2{font-size:var(--h2);letter-spacing:-.03em}.end p{margin-top:10px;color:var(--soft)}
-.peek{overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:#fff}.peek iframe{display:block;width:100%;height:760px;border:0;background:#fff}
+.peek{overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}.peek iframe{display:block;width:100%;height:760px;border:0;background:var(--bg)}
 .credits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.credits li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:var(--t1);line-height:1.45}.credits img{width:96px;height:64px;object-fit:cover;border-radius:8px}
 
 /* ---------------------------------------------------------------- 12. smaller screens */
