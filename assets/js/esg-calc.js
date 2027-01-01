@@ -15,8 +15,13 @@
   function fmt(n, dp) { return n.toLocaleString('en-AU', { minimumFractionDigits: dp, maximumFractionDigits: dp }); }
   function tonnes(n) { return fmt(n, n < 100 ? 1 : n < 1000 ? 1 : 0) + ' t'; }
 
+  /* what the reader typed comes back with Back */
+  var back = kept('esg');
+  if (back) { litres.value = back[0]; km.value = back[1]; load.value = back[2]; mult = back[3]; if (num(back[0])) range.value = num(back[0]);
+    $('ec-p').querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', +x.dataset.m === mult ? 'true' : 'false'); }); }
   var last = '';
   function calc() {
+    keep('esg', [litres.value, km.value, load.value, mult]);
     var L = num(litres.value) * mult;            // litres per year
     var kl = L / 1000;
     var s1 = kl * GJ_PER_KL * SCOPE1 / 1000;     // tonnes
@@ -65,11 +70,7 @@
     this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     calc();
   });
-  $('ec-copy').addEventListener('click', function () {
-    var btn = this, done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy this for a customer'; }, 1800); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(last).then(done, function () { window.prompt('Copy this text', last); });
-    else window.prompt('Copy this text', last);
-  });
+  $('ec-copy').addEventListener('click', function () { copy(this, last); });
   $('ec-print').addEventListener('click', function () { window.print(); });
   calc();
 })();

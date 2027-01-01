@@ -41,35 +41,25 @@
   function bars(el, rows, opt) {
     var max = rows.reduce(function (m, r) { return Math.max(m, r.n); }, 0) || 1;
     el.innerHTML = rows.map(function (r) {
-      var w = r.n ? Math.max(r.n / max * 100, 1.2) : 0;
-      var inner = '<span class="cl">' + esc(r.name) + '</span><span class="ct"><i style="width:' + w.toFixed(1) + '%"></i></span><span class="cv num">' + r.n.toLocaleString('en-AU') + '</span>';
-      if (opt.href) return '<a class="crow" href="' + opt.href(r) + '" title="' + esc(opt.title(r)) + '">' + inner + '</a>';
-      return '<button type="button" class="crow' + (r.on ? ' on' : '') + '" data-v="' + esc(r.key) + '" aria-pressed="' + (r.on ? 'true' : 'false') + '" title="' + esc(opt.title(r)) + '">' + inner + '</button>';
-    }).join('') || '<p class="cnone">Nothing in the library for this choice.</p>';
+      var inner = '<span>' + esc(r.name) + '</span><b class="num">' + r.n.toLocaleString('en-AU') + '</b><i style="width:' + (r.n ? Math.max(r.n / max * 100, 1.2) : 0).toFixed(1) + '%"></i>';
+      return opt.href ? '<a class="bar" href="' + opt.href(r) + '">' + inner + '</a>' : '<button type="button" class="bar" data-v="' + esc(r.key) + '" aria-pressed="' + (r.on ? 'true' : 'false') + '">' + inner + '</button>';
+    }).join('') || '<p class="q">Nothing in the library for this choice.</p>';
   }
 
+  /* one bar for each day, drawn at the size of the page so its words never shrink. The last bar is read until another is touched */
   function days(el, p) {
-    var n = C.days.length - p.from, W = 1000, H = 260, L = 44, B = 30, T = 14, vals = [], max = 0, i;
-    for (i = p.from; i < C.days.length; i++) { vals.push(p.byDay[i] || 0); max = Math.max(max, p.byDay[i] || 0); }
-    max = max || 1;
-    var step = max <= 10 ? 2 : max <= 50 ? 10 : max <= 200 ? 50 : max <= 500 ? 100 : 250, bw = (W - L - 8) / n, g = '', v;
-    for (v = 0; v <= max; v += step) {
-      var y = T + (1 - v / max) * (H - T - B);
-      g += '<line x1="' + L + '" x2="' + (W - 8) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '" class="cg"/><text x="' + (L - 8) + '" y="' + (y + 5).toFixed(1) + '" text-anchor="end" class="cx">' + v + '</text>';
-    }
-    var every = n <= 7 ? 1 : n <= 31 ? 5 : 14, r = '';
-    vals.forEach(function (val, k) {
-      var h = val / max * (H - T - B), x = L + k * bw, iso = C.days[p.from + k];
-      r += '<rect class="cb" tabindex="0" data-d="' + iso + '" data-n="' + val + '" x="' + (x + bw * .12).toFixed(1) + '" y="' + (H - B - h).toFixed(1) + '" width="' + (bw * .76).toFixed(1) + '" height="' + Math.max(h, val ? 2 : 0).toFixed(1) + '" rx="2"><title>' + auDate(iso, true) + ': ' + val + '</title></rect>';
-      if (k % every === 0 || k === n - 1) r += '<text x="' + (x + bw / 2).toFixed(1) + '" y="' + (H - 9) + '" text-anchor="middle" class="cx">' + (+iso.slice(8)) + ' ' + MONTH[+iso.slice(5, 7) - 1] + '</text>';
-    });
-    el.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="New ' + KIND_WORD[st.kind] + ' each day">' + g + r + '</svg>';
-    var tip = $('cday');
-    function say(t) { tip.textContent = t.getAttribute('data-n') + ' on ' + auDate(t.getAttribute('data-d'), true); }
-    el.querySelectorAll('rect.cb').forEach(function (t) {
-      t.addEventListener('mouseenter', function () { say(t); }); t.addEventListener('focus', function () { say(t); }); t.addEventListener('click', function () { say(t); });
-    });
-    tip.textContent = 'Touch or hover a bar to read that day.';
+    var n = C.days.length - p.from, W = Math.max(el.clientWidth, 280), H = W < 600 ? 230 : 280, R = 46, B = 30, T = 10, vals = C.days.slice(p.from).map(function (d, i) { return p.byDay[p.from + i] || 0; }), max = Math.max.apply(0, vals) || 1;
+    var raw = max / 3.2, mag = Math.pow(10, Math.floor(Math.log10(Math.max(raw, 1)))), step = Math.max(1, [1, 2, 5, 10].map(function (x) { return x * mag; }).find(function (x) { return x >= raw; })), hi = Math.ceil(max / step) * step, bw = (W - R) / n, g = '', r = '', v;
+    for (v = 0; v <= hi; v += step) { var y = T + (1 - v / hi) * (H - T - B); g += '<line class="g" x1="0" x2="' + (W - R) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '"/><text x="' + W + '" y="' + (y + 5).toFixed(1) + '" text-anchor="end">' + v.toLocaleString('en-AU') + '</text>'; }
+    vals.forEach(function (val, k) { var h = val / hi * (H - T - B); r += '<rect class="b" data-k="' + k + '" x="' + (k * bw + bw * .12).toFixed(1) + '" y="' + (H - B - h).toFixed(1) + '" width="' + (bw * .76).toFixed(1) + '" height="' + Math.max(h, val ? 2 : 0).toFixed(1) + '" rx="2"/>'; });
+    el.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" role="img" aria-label="New ' + KIND_WORD[st.kind] + ' each day">' + g + r + '<text x="0" y="' + (H - 6) + '">' + auDate(C.days[p.from]) + '</text><text x="' + (W - R) + '" y="' + (H - 6) + '" text-anchor="end">' + auDate(C.days[C.days.length - 1]) + '</text></svg>';
+    var tip = $('cday'), svg = el.firstChild, bs = svg.querySelectorAll('.b'), cur = n - 1;
+    function say(k) { cur = Math.max(0, Math.min(n - 1, k)); bs.forEach(function (b, i) { b.classList.toggle('on', i === cur); }); tip.textContent = vals[cur].toLocaleString('en-AU') + ' on ' + auDate(C.days[p.from + cur], true); }
+    function at(e) { var b = svg.getBoundingClientRect(); say(Math.floor((e.clientX - b.left) * W / b.width / bw)); }
+    svg.addEventListener('pointermove', at); svg.addEventListener('pointerdown', at); svg.addEventListener('pointerleave', function () { say(n - 1); });
+    el.tabIndex = 0; el.setAttribute('role', 'group'); el.setAttribute('aria-label', 'New incidents each day. The left and right arrow keys move day by day.');
+    el.onkeydown = function (e) { var m = { ArrowLeft: cur - 1, ArrowRight: cur + 1, Home: 0, End: n - 1 }[e.key]; if (m !== undefined) { e.preventDefault(); say(m); } };
+    say(n - 1);
   }
 
   function draw() {
@@ -81,34 +71,34 @@
     $('chead').textContent = st.kind === 'rail' ? (p.total.toLocaleString('en-AU') + ' rail notices in ' + per + (st.state === 'ALL' ? '.' : ' in ' + where + '.'))
       : top && top.n ? top.name + ' had the most new ' + KIND_WORD[st.kind] + ' in ' + per + (st.state === 'ALL' ? '' : ' in ' + where) + ': ' + top.n.toLocaleString('en-AU') + '.'
         : 'No new ' + KIND_WORD[st.kind] + ' on the main lanes in ' + per + (st.state === 'ALL' ? '.' : ' in ' + where + '.');
-    $('cperiod').textContent = auDate(C.days[p.from]) + ' to ' + auDate(C.days[C.days.length - 1]) + ' · ' + where;
+    $('cperiod').textContent = auDate(C.days[p.from]) + ' to ' + auDate(C.days[C.days.length - 1]) + ', ' + where;
     $('ctotal').textContent = p.total.toLocaleString('en-AU');
     $('ctotalw').textContent = 'new ' + KIND_WORD[st.kind] + (st.state === 'ALL' ? '' : ' in ' + where);
     // the busiest ten: a row of zeros tells a reader nothing, and the table under the charts lists every lane
     bars($('clanes'), st.kind === 'rail' ? [] : lanes.filter(function (l) { return l.n; }).slice(0, 10), { href: function (r) { return 'corridor/' + r.id; }, title: function (r) { return r.name + ': ' + r.n + '. Open this lane.'; } });
     $('clanewrap').hidden = st.kind === 'rail';
     bars($('cstates'), states, { title: function (r) { return r.name + ': ' + r.n + '. Show only ' + r.name + '.'; } });
-    $('cstates').querySelectorAll('button.crow').forEach(function (b) {
-      b.addEventListener('click', function () { st.state = st.state === b.getAttribute('data-v') ? 'ALL' : b.getAttribute('data-v'); sync(); });
+    $('cstates').querySelectorAll('button.bar').forEach(function (b) {
+      b.addEventListener('click', function () { st.state = st.state === b.getAttribute('data-v') ? 'ALL' : b.getAttribute('data-v'); sync(); var again = document.querySelector('#cstates [data-v="' + b.getAttribute('data-v') + '"]'); if (again) again.focus(); });
     });
     days($('cdays'), p);
-    var tb = lanes.map(function (l) { return '<tr><td><a href="corridor/' + l.id + '">' + esc(l.name) + '</a></td><td class="num">' + l.n.toLocaleString('en-AU') + '</td></tr>'; }).join('');
-    $('ctable').innerHTML = '<table><thead><tr><th>Lane</th><th>New ' + esc(KIND_WORD[st.kind]) + '</th></tr></thead><tbody>' + tb + '</tbody></table>';
+    var tb = lanes.map(function (l) { return '<tr><td><a href="corridor/' + l.id + '">' + esc(l.name) + '</a></td><td class="e">' + l.n.toLocaleString('en-AU') + '</td></tr>'; }).join('');
+    $('ctable').innerHTML = '<table class="tbl"><thead><tr><th scope="col">Lane</th><th scope="col" class="e">New ' + esc(KIND_WORD[st.kind]) + '</th></tr></thead><tbody>' + tb + '</tbody></table>';
   }
 
   function sync() {
     document.querySelectorAll('[data-f]').forEach(function (b) {
       var on = String(st[b.getAttribute('data-f')]) === b.getAttribute('data-v');
-      b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     try {
       var u = new URLSearchParams(); if (st.days !== 7) u.set('days', st.days); if (st.state !== 'ALL') u.set('state', st.state); if (st.kind !== 'all') u.set('kind', st.kind);
-      history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
+      history.replaceState(history.state, '', location.pathname + (u.toString() ? '?' + u : ''));
     } catch (e) {}
     draw();
   }
   document.querySelectorAll('[data-f]').forEach(function (b) {
     b.addEventListener('click', function () { var f = b.getAttribute('data-f'), v = b.getAttribute('data-v'); st[f] = f === 'days' ? +v : v; sync(); });
   });
-  sync();
+  sync(); onWidth($('cdays'), function () { days($('cdays'), pick()); });
 })();
