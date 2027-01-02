@@ -175,6 +175,23 @@
       "on": "2026-12-31",
       "note": "An earlier version did not say that Everyday Rewards came back online on 12 December, or that MilkRun's return covers Australia only. Its New Zealand service is still offline.",
       "print": "27b30fc79f497869"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/StateLibQld_1_100020_Bryce_Customs_Agents.jpg/1920px-StateLibQld_1_100020_Bryce_Customs_Agents.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_100020_Bryce_Customs_Agents.jpg",
+      "what": "StateLibQld 1 100020 Bryce Customs Agents",
+      "alt": "Child riding a rocking horse on the back of a delivery truck, Brisbane The truck belongs to Bryce Ltd. which operated as The City and Suburban Parcel Delivery service, and as customs agents. Here the ",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "parcel delivery truck Australia",
+      "auto": true,
+      "states": [
+       "QLD"
+      ]
      }
     }
    ],
