@@ -175,23 +175,6 @@
       "on": "2026-12-31",
       "note": "An earlier version did not say that Everyday Rewards came back online on 12 December, or that MilkRun's return covers Australia only. Its New Zealand service is still offline.",
       "print": "27b30fc79f497869"
-     },
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Railways_delivery_van%28GN12147%29.jpg/1920px-Railways_delivery_van%28GN12147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "State Government Photographer",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "page": "https://commons.wikimedia.org/wiki/File:Railways_delivery_van(GN12147).jpg",
-      "what": "Railways delivery van",
-      "alt": "Railways delivery van",
-      "caption": "",
-      "kind": "file",
-      "source": "Wikimedia Commons",
-      "subject": "delivery van Australia",
-      "auto": true,
-      "states": [
-       "SA"
-      ]
      }
     }
    ],
@@ -1330,25 +1313,25 @@
        "kind": "original"
       }
      ],
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/V8_Supercars_truck%2C_30_November_2011.jpg/1920px-V8_Supercars_truck%2C_30_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "vijay chennupati from sydney, australia",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:V8_Supercars_truck,_30_November_2011.jpg",
-      "what": "V8 Supercars truck, 30 November 2011",
-      "alt": "V8 Supercars truck, 30 November 2011",
-      "caption": "",
-      "kind": "file",
-      "source": "Wikimedia Commons",
-      "subject": "B-double truck Australia",
-      "auto": true,
-      "states": []
-     },
      "corrected": {
       "on": "2026-12-31",
       "note": "An earlier version said Road Freight NSW chief executive Simon O'Hara spoke about the importance of industry representation. O'Hara said the outcome was a chance to advance talks on dangerous goods access across the wider NSW road network.",
       "print": "45d7905acc833ba3"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Road_train_Tanami_track.jpg/1920px-Road_train_Tanami_track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Summerdrought",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Road_train_Tanami_track.jpg",
+      "what": "Road train Tanami track",
+      "alt": "Road train on the Tanami track in 2011.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "road train Australia",
+      "auto": true,
+      "states": []
      }
     }
    ],
@@ -3463,25 +3446,27 @@
        "kind": "original"
       }
      ],
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Holden_race_truck%2C_30_November_2012.jpg/1920px-Holden_race_truck%2C_30_November_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "vijay chennupati from sydney, australia",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Holden_race_truck,_30_November_2012.jpg",
-      "what": "Holden race truck, 30 November 2012",
-      "alt": "Holden team truck",
-      "caption": "",
-      "kind": "file",
-      "source": "Wikimedia Commons",
-      "subject": "B-double truck Australia",
-      "auto": true,
-      "states": []
-     },
      "corrected": {
       "on": "2026-12-31",
       "note": "An earlier version showed a date from a different story. It also said South Australia accepts any mass management accreditation, and that certified suspension is needed for all of the higher limits. Mass management accreditation counts only if granted before 1 August 2026, and suspension only changes the tri axle limit.",
       "print": "1e7e80c75cc519de"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/A-Triple_road_trains_in_Queensland%2C_Australia%2C_2024%2C_02.jpg/1920px-A-Triple_road_trains_in_Queensland%2C_Australia%2C_2024%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A-Triple_road_trains_in_Queensland,_Australia,_2024,_02.jpg",
+      "what": "A-Triple road trains in Queensland, Australia, 2024, 02",
+      "alt": "A-Triple road trains in Queensland, Australia, 2024",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "road train Australia",
+      "auto": true,
+      "states": [
+       "QLD"
+      ]
      }
     }
    ]
@@ -3628,21 +3613,6 @@
       "news-6148733860"
      ],
      "edited": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hino_Team_Sugawara_truck_part.jpg/1920px-Hino_Team_Sugawara_truck_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Syced",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "page": "https://commons.wikimedia.org/wiki/File:Hino_Team_Sugawara_truck_part.jpg",
-      "what": "Hino Team Sugawara truck part",
-      "alt": "Dakar racing",
-      "caption": "",
-      "kind": "file",
-      "source": "Wikimedia Commons",
-      "subject": "Hino truck",
-      "auto": true,
-      "states": []
-     },
      "source_links": [
       {
        "name": "Hino Motor Sales Australia",
@@ -3664,6 +3634,21 @@
       "on": "2026-12-31",
       "note": "An earlier version said Hino had expanded this recall. It has not. The recall always covered 1,460 trucks and only the build dates were corrected. We also removed a line about metal fragments that is not in the reports of Hino's notice.",
       "print": "ddf26014a1f82362"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Somerville_Public_Works_Hino_truck_on_Somerville_Community_Path.jpg/1920px-Somerville_Public_Works_Hino_truck_on_Somerville_Community_Path.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "4300streetcar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Somerville_Public_Works_Hino_truck_on_Somerville_Community_Path.jpg",
+      "what": "Somerville Public Works Hino truck on Somerville Community Path",
+      "alt": "A Somerville Public Works Hino truck on the Somerville Community Path.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "Hino truck",
+      "auto": true,
+      "states": []
      }
     }
    ]
@@ -3996,20 +3981,20 @@
       "at": "2026-12-07T08:08+00:00"
      },
      "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Abandoned_service_station_in_Norseman%2C_Western_Australia.jpg/1920px-Abandoned_service_station_in_Norseman%2C_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Chuq",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Altona_oil_refinery_2.jpg/1920px-Altona_oil_refinery_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Sgroey",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Abandoned_service_station_in_Norseman,_Western_Australia.jpg",
-      "what": "Abandoned service station in Norseman, Western Australia",
-      "alt": "Abandoned service station in Norseman, Western Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Altona_oil_refinery_2.jpg",
+      "what": "Altona oil refinery 2",
+      "alt": "Altona oil refinery (Oil refinery southeast of Melbourne, Australia)",
       "caption": "",
       "kind": "file",
       "source": "Wikimedia Commons",
-      "subject": "service station Australia",
+      "subject": "oil refinery Australia",
       "auto": true,
       "states": [
-       "WA"
+       "VIC"
       ]
      }
     }
@@ -4385,21 +4370,6 @@
       "news-1669577542"
      ],
      "edited": true,
-     "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jim_Beam_Racing_truck%2C_30_November_2012.jpg/1920px-Jim_Beam_Racing_truck%2C_30_November_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "vijay chennupati from sydney, australia",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Jim_Beam_Racing_truck,_30_November_2012.jpg",
-      "what": "Jim Beam Racing truck, 30 November 2012",
-      "alt": "Jim Beam team truck",
-      "caption": "",
-      "kind": "file",
-      "source": "Wikimedia Commons",
-      "subject": "B-double truck Australia",
-      "auto": true,
-      "states": []
-     },
      "source_links": [
       {
        "name": "National Heavy Vehicle Regulator (NHVR)",
@@ -4421,6 +4391,23 @@
       "on": "2026-12-31",
       "note": "An earlier version gave 39 as the total for Victoria in November. It counts only the movements the NHVR coordinated.",
       "print": "6dfd918b0f6cafed"
+     },
+     "auto_photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Footscraytrucks.jpg/1920px-Footscraytrucks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "BlackCab",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Footscraytrucks.jpg",
+      "what": "Footscraytrucks",
+      "alt": "Heavy vehicles queue for traffic lights on Whitehall Street, Footscray, Melbourne.",
+      "caption": "",
+      "kind": "file",
+      "source": "Wikimedia Commons",
+      "subject": "B-double truck Australia",
+      "auto": true,
+      "states": [
+       "VIC"
+      ]
      }
     }
    ]
@@ -4468,20 +4455,20 @@
      },
      "checked": "2027-01-01",
      "auto_photo": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Coode_Island_Container_Docks_-_panoramio.jpg/1920px-Coode_Island_Container_Docks_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Stephen Digby",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Coode_Island_Container_Docks_-_panoramio.jpg",
-      "what": "Coode Island Container Docks - panoramio",
-      "alt": "Coode Island Container Docks",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kota_Layar%2C_Gage_Roads%2C_2015_%2803%29.JPG/1920px-Kota_Layar%2C_Gage_Roads%2C_2015_%2803%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kota_Layar,_Gage_Roads,_2015_(03).JPG",
+      "what": "Kota Layar, Gage Roads, 2015 (03)",
+      "alt": "Container ship Kota Layar passing through an ocean yacht race in Gage Roads on her way to the entrance of the inner harbour of Fremantle Harbour , Western Australia.",
       "caption": "",
       "kind": "file",
       "source": "Wikimedia Commons",
       "subject": "container ship Australia port",
       "auto": true,
       "states": [
-       "VIC"
+       "WA"
       ]
      }
     }

@@ -290,6 +290,19 @@ html:not(.js) .bbd{display:none}html:not(.js) .bbv{gap:8px}html:not(.js) .bbs{gr
 .ct li{display:grid;grid-template-columns:minmax(0,1fr) auto 88px;gap:16px;align-items:center;min-height:48px;border-bottom:1px solid var(--line)}.ct li:first-child{border-top:1px solid var(--line)}.ct b{font-size:var(--t3)}.ct .e{text-align:right;white-space:nowrap}.ct :is(a,button){display:flex;align-items:center;width:100%;min-height:48px;padding:0;border:0;background:none;text-align:left;text-decoration:none}.ct small{display:block;font-size:var(--t1);font-weight:400;color:var(--soft)}.ct [aria-pressed=true]{font-weight:700}@media(hover:hover){.ct :is(a,button):hover{text-decoration:underline;text-underline-offset:3px}}
 .chart{position:relative;margin-top:18px}.chart svg{width:100%;height:auto;overflow:visible;touch-action:pan-y}.chart text{font:400 var(--t1) var(--font);fill:var(--soft)}.chart .l{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.chart .l2{fill:none;stroke:var(--nodata);stroke-width:2.5;stroke-linejoin:round}.chart .g{stroke:var(--line)}.chart .x{stroke:var(--soft)}.chart .d{fill:var(--lime);stroke:var(--ink);stroke-width:3}.chart .d2{fill:var(--bg);stroke:var(--nodata);stroke-width:3}.chart .b{fill:var(--nodata)}.chart .b.on{fill:var(--ink)}.chart .z{stroke:var(--soft)}.chart .bl{stroke:var(--brand);stroke-width:2;stroke-dasharray:6 5}
 .cr{margin-top:6px;min-height:20px}
+/* the same list as picture cards, on the home page. A story without a photo is its headline, set larger, on a panel: never a stand-in drawing */
+.vista .sign{border-radius:var(--r)}
+/* a story's small picture beside its headline in "Also in the news" */
+.gists li:has(.th){grid-template-columns:36px minmax(0,1fr) 108px auto}.gists li:has(.th) .ch{grid-area:1/4}.gists .th{grid-area:1/3;align-self:center;width:108px;height:72px;margin-block:12px;object-fit:cover;border-radius:var(--r);background:var(--wash)}
+/* a photo of our own choosing: the wide one that leads to the Linehaul Board, and the one over the diesel prices */
+.vista{position:relative}.vista>img{width:100%;height:clamp(360px,38vw,560px);object-fit:cover;object-position:50% 96%;background:var(--wash)}
+.vista .wrap{position:absolute;inset:0;display:flex;align-items:center}.vista .sign{max-width:420px;padding:28px 30px 26px}.vista h2{font-size:var(--h2);letter-spacing:-.03em}.vista p{margin:10px 0 20px}
+.by{margin-top:8px;font-size:var(--t1);line-height:1.4;color:var(--soft)}.sign .by{margin-top:18px}
+/* a scene: a photo across the page with something on it. The news sheet is white on a highway, the sign up is beside a road train */
+.scene{position:relative;isolation:isolate;overflow:hidden}.scene>img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;background:var(--wash)}
+.scene>.wrap{position:relative;z-index:1;padding-block:88px}.sheet{margin-inline:-36px;padding:36px;border-radius:20px}.sheet .partner{margin-bottom:0}
+.join{padding-block:56px}
+.fuel .ph1{margin-bottom:24px}.fuel .ph1 img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 60%;border-radius:var(--r);background:var(--wash)}
 /* listen */
 .hear{background:var(--deep);color:#fff}.hear .wrap{display:grid;grid-template-columns:400px minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
 .hear img{align-self:stretch;width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:30% 18%}.hear .q{color:var(--deepsoft)}.hear :is(h1,h2){margin:8px 0 12px;font-size:var(--h2);letter-spacing:-.03em}.hear h1{font-size:var(--h1);letter-spacing:-.038em;line-height:.96}.hear .tx{padding-block:48px}.hear .btn{margin-top:22px}
@@ -421,6 +434,10 @@ dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;bo
  .acts>.btn{flex:1 1 auto}.form>.btn{width:100%}.copyrow{flex-direction:column}
  .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}.res{margin-inline:-6px;padding:22px 20px 24px}.newl .t{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}.tbl{font-size:var(--t1)}.tbl th,.tbl td{padding-right:10px}
  dialog{margin-top:12px;max-height:calc(100dvh - 24px)}
+
+ .gists li{grid-template-columns:28px minmax(0,1fr) auto}.gists li:has(.th){grid-template-columns:28px minmax(0,1fr) 64px auto}.gists button,.gists .num1{font-size:var(--t3)}.gists .th{width:64px;height:48px}
+ .scene>.wrap{padding-block:130px 0}.scene>img{height:220px}.join{padding-block:36px}.sheet{margin-inline:-18px;padding:28px 18px 32px;border-radius:20px 20px 0 0}
+ .vista>img{height:260px}.vista{padding-bottom:28px}.vista>img{object-position:82% 92%}.vista .wrap{position:static;margin-top:-16px}.vista .sign{position:relative;max-width:none;padding:22px 20px 20px}
 }
 @media(max-width:359px){.top .sb{display:none}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
@@ -428,4 +445,4 @@ dialog.mbig{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;bo
 /* the customer letter from the levy calculator: built in the page, seen only on paper */
 .letter{display:none}.letter h1{font-size:26pt}.letter .nh{display:flex;justify-content:space-between;margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid #000}.letter .biz{font-weight:700}.letter .lv{margin:10px 0 4px;font-size:54pt;font-weight:700;letter-spacing:-.04em;line-height:1}.letter p{margin-top:10px}.letter table{width:100%;margin:14px 0;border-collapse:collapse}.letter td{padding:6px 0;border-bottom:1px solid #ccc;vertical-align:top}.letter td:last-child{padding-left:12px;text-align:right;font-weight:700;white-space:nowrap}.letter .small{font-size:9pt}
 @media print{body:has(>.letter)>*:not(.letter){display:none!important}.letter{display:block;color:#000;font-size:11pt}}
-@media print{.ah>canvas,.ah>img,.ah .ic,.mvv img,.pph,.ah::after,.mvv>div::after{display:none!important}.ah,.mvv>div,.pls>li{min-height:0!important;background:none!important}.top,.tb,.pl,.su,footer,.jump,.acts{display:none!important}body{padding:0}}
+@media print{.ah>canvas,.ah>img,.ah .ic,.mvv img,.pph,.ah::after,.mvv>div::after{display:none!important}.ah,.mvv>div,.pls>li{min-height:0!important;background:none!important}.top,.tb,.pl,.su,.scene>img,.vista,footer,.jump,.acts{display:none!important}body{padding:0}}
