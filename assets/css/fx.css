@@ -3,20 +3,22 @@
 
    The rules
      type      one typeface, Schibsted Grotesk, served from this site. 400 for reading, 700 for headings and figures.
-     colour    dark for everyone: navy, white and grey. Lime is the one main button. Amber and red are road status, green and red are price moves.
+     colour    dark for everyone: navy, white and grey. On the home page Latest sits on a light blue band (.sky), for everyone too. Lime is the one main button. Amber and red are road status, green and red are price moves.
      space     hairlines divide, boxes do not. A wash marks a tool or a tile you can open.
      touch     anything a finger presses is at least 44 pixels tall.
      motion    160 milliseconds, one curve, and none at all for a reader who has asked for less.  */
 @font-face{font-family:"Schibsted Grotesk";src:url(../fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
 /* One look for everyone: dark, on every device and browser. Never ask the device which it prefers (prefers-color-scheme): Jamie, 1 Jan 2027. */
-:root{color-scheme:dark;--bg:#0b1324;--wash:#131d33;--ink:#f3f6fb;--soft:#aab6cc;--line:#263352;--edge:#7483a0;--land:#1b2743;--lane:#dfe7f5;--nodata:#7483a0;--lime:#b9f23c;--limeh:#c9fa5a;--brand:#b9f23c;--warn:#ff9838;--warnt:#ffb06a;--bad:#ff6a5c;--down:#6fd695;--up:#ff8f84;--night:#0a1020;--night0:rgba(10,16,32,0);--night8:rgba(10,16,32,.8);--edge2:rgba(255,255,255,.16);--deep:#16213b;--deeph:#1d2b4d;--deepline:rgba(255,255,255,.18);--deepsoft:#b4c0d6;--r:14px;--r2:12px;--ease:cubic-bezier(.2,.7,.2,1);
+:root{color-scheme:dark;--bg:#0b1324;--wash:#131d33;--ink:#f3f6fb;--soft:#aab6cc;--line:#263352;--edge:#7483a0;--land:#1b2743;--lane:#dfe7f5;--nodata:#7483a0;--lime:#b9f23c;--limeh:#c9fa5a;--brand:#b9f23c;--warn:#ff9838;--warnt:#ffb06a;--bad:#ff6a5c;--down:#6fd695;--up:#ff8f84;--pale:#d2e4fc;--night:#0a1020;--night0:rgba(10,16,32,0);--night8:rgba(10,16,32,.8);--edge2:rgba(255,255,255,.16);--deep:#0a2152;--deeph:#1d2b4d;--deepline:rgba(255,255,255,.18);--deepsoft:#b4c0d6;--r:14px;--r2:12px;--ease:cubic-bezier(.2,.7,.2,1);
   /* the home map, Night navigation: sea, land, borders and small roads, main roads, names, route signs, a delay, a city's light */
   --n-sea:#121c2c;--n-land:#26344a;--n-line:#4a5b76;--n-road:#a8b6cc;--n-ink:#f0f4fb;--n-sign:#0d6b45;--n-red:#ff5a4d;--n-lamp:#ffd9a0;
   /* the type scale: five sizes for words, the reading size, and the headings. No rule below names a size of its own */
   --t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:clamp(24px,2.2vw,28px);--read:19px;--lede:clamp(18px,1.6vw,21px);--h2:clamp(28px,3vw,40px);--h1s:clamp(33px,4vw,54px);--h1:clamp(36px,4.8vw,62px);--fig:clamp(56px,7vw,92px);
   --font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--head:64px;--gut:40px}
 /* paper is white, so print has dark ink: every colour that the dark page lightens goes back */
-@media print{:root{color-scheme:light;--bg:#fff;--wash:#f3f5f9;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec;--edge:#7b879e;--land:#e5eaf2;--lane:#0a1630;--nodata:#8e9ab0;--brand:#5fa800;--warn:#e06c00;--warnt:#a84a00;--bad:#d32318;--down:#1c7a3e;--up:#b42318;--deep:#0a1630;--n-sea:#fff;--n-land:#e5eaf2;--n-line:#b9c2d1;--n-road:#47536d;--n-ink:#0a1630;--n-red:#d32318}}
+/* the light blue band: the same names with light blue values, so every part inside it follows. The home page only */
+.sky{--bg:#d2e4fc;--wash:#bcd5f6;--ink:#0a1630;--soft:#364766;--line:#a6c2e8;--edge:#50658a;--brand:#0a1630;--down:#0f5f2c;--up:#a11d13;--warnt:#7a3600;--warn:#8a3d00;--bad:#a11d13;--nodata:#50658a;background:var(--bg);color:var(--ink)}
+@media print{:root,.sky{color-scheme:light;--bg:#fff;--wash:#f3f5f9;--ink:#0a1630;--soft:#47536d;--line:#dfe4ec;--edge:#7b879e;--land:#e5eaf2;--lane:#0a1630;--nodata:#8e9ab0;--brand:#5fa800;--warn:#e06c00;--warnt:#a84a00;--bad:#d32318;--down:#1c7a3e;--up:#b42318;--deep:#0a1630;--n-sea:#fff;--n-land:#e5eaf2;--n-line:#b9c2d1;--n-road:#47536d;--n-ink:#0a1630;--n-red:#d32318}}
 
 /* ---------------------------------------------------------------- 1. the page */
 *,::before,::after{box-sizing:border-box;min-width:0}
@@ -169,7 +171,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--brand);curs
    narrow, the photo is on top and fades down into the navy; from 640 pixels it is on the left and fades across. Only the crop in use is fetched. */
 .su{container-type:inline-size;width:100%;border:1px solid var(--edge2);border-radius:20px;background:var(--night);color:var(--ink);overflow:hidden}
 .suc{position:relative;padding:244px 24px 16px}.suc>*{position:relative}
-.suc::before{content:"";position:absolute;inset:0 0 auto;height:331px;background:linear-gradient(var(--night0) 205px,var(--night8) 252px,var(--night) 327px),url(../brand/card/sunrise-landsborough-sm.jpg) 62% 0/cover no-repeat}
+.suc::before{content:"";position:absolute;inset:0 0 auto;height:331px;background:var(--fade,linear-gradient(var(--night0) 205px,var(--night8) 252px,var(--night) 327px)),url(../brand/card/sunrise-landsborough-sm.jpg) 62% 0/cover no-repeat}
 .su h2{font-size:var(--h2);letter-spacing:-.03em;word-spacing:0;line-height:1.03}.suc>p{margin-top:10px}.suc>p a{white-space:nowrap}.su form{margin-top:18px}
 .su .lab{display:block;margin-bottom:6px;font-size:var(--t2);font-weight:700}
 .fl{display:flex;flex-wrap:wrap;gap:8px}.fl input{color-scheme:light;flex:999 1 215px;min-height:52px;padding:0 14px;border:2px solid #fff;border-radius:var(--r2);background:#fff;color:#0a1630;font-size:var(--t2)}.fl input::placeholder{color:#47536d;opacity:1}
@@ -177,7 +179,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--brand);curs
 .su .pk{gap:4px 22px;margin-top:8px}.su .pk input{accent-color:var(--lime)}
 .su .ft{margin-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px;font-size:var(--t1)}.su .ft a{display:inline-block;padding-block:12px}.su .msg{margin:0;font-size:var(--t1)}.su .msg:is(.ok,.bad){flex-basis:100%;margin-top:8px;font-size:var(--t2)}
 .su [aria-invalid=true]{border-color:var(--bad)}
-@container (min-width:640px){.suc{padding:36px 36px 20px 51%}.suc::before{inset:0 auto 0 0;width:56%;height:auto;background:linear-gradient(90deg,var(--night0) 64%,var(--night) 98%),url(../brand/card/sunrise-landsborough.jpg) 84% 57%/cover no-repeat}}
+@container (min-width:640px){.suc{padding:36px 36px 20px 51%}.suc::before{inset:0 auto 0 0;width:56%;height:auto;background:var(--fade,linear-gradient(90deg,var(--night0) 64%,var(--night) 98%)),url(../brand/card/sunrise-landsborough.webp) var(--at,84% 57%/cover) no-repeat}}
 .band-su{margin-top:64px}
 aside .su h2{font-size:var(--t5);margin-bottom:0}
 @media(hover:hover){.fl button:hover{background:var(--limeh)}}
@@ -233,8 +235,19 @@ dialog{width:min(720px,100% - 24px);max-height:82dvh;margin:72px auto auto;paddi
 .now b{display:block;font-size:var(--t3);line-height:1.25}.now .s{display:block}.now .xt{margin-left:auto;text-align:right}.now .hm .m{width:22px;height:22px}
 .pi{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--lime);color:#0a1630}
 @media(hover:hover){.now a:hover b{text-decoration:underline;text-underline-offset:3px}}
-.front{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-rows:auto auto 1fr;gap:0 48px;padding-block:28px 64px}
-.front>.lead{grid-area:1/1}.front>.roads{grid-area:1/2/3/3}.front>.also{grid-area:2/1/4/2;margin-top:44px}.front>.join{grid-area:3/2;margin-top:36px;display:grid;align-content:start}
+.front{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 48px;padding-block:28px 56px}
+.front>.lead{grid-area:1/1}.front>.roads{grid-area:1/2/3/3}
+/* the home page in bands, each its own contrast: the front is night navy, Also in the news light blue, the sign up box a sunrise from edge to edge,
+   Latest light blue, Leesa a lighter navy, diesel night navy again */
+@media(min-width:1001px){.also .gists{display:grid;grid-auto-flow:column;grid-template-rows:repeat(var(--rows),auto);grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.also .gists li{align-content:start}}
+.join .su{border:0;border-radius:0}
+/* the sign up band is short: the sunrise at one end, the words, then one white field with its button inside it */
+.join .fl{flex-wrap:nowrap;gap:0;padding:5px;border-radius:14px;background:#fff}.join .fl input{flex:1 1 auto;min-width:0;min-height:46px;border:0}.join .fl button{flex:none;min-height:46px;border-radius:10px}.join .fl:has([aria-invalid=true]){box-shadow:0 0 0 3px var(--bad)}
+.join .su form{margin-top:14px}.join .su .pk{margin-top:4px}.join .su .ft{margin-top:0}
+@container (max-width:639px){.join .fl input{padding-inline:10px 4px}.join .fl button{padding-inline:16px}.join .su .pk{gap:0 16px}.join .suc{padding-top:120px}.join .suc::before{height:190px;--fade:linear-gradient(var(--night0) 70px,var(--night8) 118px,var(--night) 180px)}}
+@container (min-width:1001px){.join .suc{--g:max(36px,(100cqw - 1240px)/2);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:0 56px;padding:24px var(--g) 10px calc(var(--g) + 300px)}
+ .join .suc>h2{grid-area:1/1;align-self:end}.join .suc>p{grid-area:2/1;align-self:start}.join .suc>form{grid-area:1/2/3/3;margin:0}
+ .join .suc::before{width:calc(var(--g) + 270px);--fade:linear-gradient(90deg,var(--night0) 40%,rgba(10,16,32,.1) 52%,rgba(10,16,32,.35) 66%,rgba(10,16,32,.7) 82%,rgba(10,16,32,.93) 94%,var(--night));--at:50% 60%/cover}}
 .lead img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:var(--wash)}
 .lead :is(h1,h2){margin-top:20px;font-size:var(--h1s);letter-spacing:-.035em;line-height:1.02}
 .lead .x{margin-top:12px;font-size:var(--t3);line-height:1.5;color:var(--soft);max-width:38em}
@@ -263,6 +276,10 @@ html:not(.js) .bbd{display:none}html:not(.js) .bbv{gap:8px}html:not(.js) .bbs{gr
 .li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.li a{display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:18px;height:100%;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .li :is(h2,h3){text-wrap:pretty;font-size:var(--t4);line-height:1.2}.li p{margin-bottom:6px;font-size:var(--t2);color:var(--soft)}.li img{width:132px;height:92px;object-fit:cover;border-radius:10px;background:var(--wash)}
 @media(hover:hover){.li a:hover :is(h2,h3),.gists button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}}
+/* on the light blue band the stories are cards, picture first */
+@media(min-width:701px){.sky .li{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px;margin-top:20px}.sky .li a{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:14px;padding:0;border:0}.sky .li img{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r)}.sky .more{margin-top:36px}}
+@media(min-width:701px) and (max-width:1000px){.sky .li{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sky .btn{border-color:var(--ink)}.band .hd h2{font-size:var(--h2);letter-spacing:-.03em}.band.sky{border-top:0}.band.sky+*{border-top:0}
 /* the newest story at the top of the news page */
 .newl .t{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:center}.newl img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:var(--wash)}.newl h2{margin:10px 0 12px;font-size:var(--h2);letter-spacing:-.03em;line-height:1.04}.newl .x{font-size:var(--t3);color:var(--soft)}
 .li img.fit,.lead img.fit,.card4 img.fit,.newl img.fit,.early img.fit{object-fit:contain}.li img.tall,.lead img.tall,.card4 img.tall,.newl img.tall,.early img.tall{object-position:50% 25%}
@@ -274,10 +291,14 @@ html:not(.js) .bbd{display:none}html:not(.js) .bbv{gap:8px}html:not(.js) .bbs{gr
 .chart{position:relative;margin-top:18px}.chart svg{width:100%;height:auto;overflow:visible;touch-action:pan-y}.chart text{font:400 var(--t1) var(--font);fill:var(--soft)}.chart .l{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.chart .l2{fill:none;stroke:var(--nodata);stroke-width:2.5;stroke-linejoin:round}.chart .g{stroke:var(--line)}.chart .x{stroke:var(--soft)}.chart .d{fill:var(--lime);stroke:var(--ink);stroke-width:3}.chart .d2{fill:var(--bg);stroke:var(--nodata);stroke-width:3}.chart .b{fill:var(--nodata)}.chart .b.on{fill:var(--ink)}.chart .z{stroke:var(--soft)}.chart .bl{stroke:var(--brand);stroke-width:2;stroke-dasharray:6 5}
 .cr{margin-top:6px;min-height:20px}
 /* listen */
-.hear{background:var(--deep);color:#fff}.hear .wrap{display:grid;grid-template-columns:320px minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
-.hear img{align-self:stretch;width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%}.hear .q{color:var(--deepsoft)}.hear :is(h1,h2){margin:8px 0 12px;font-size:var(--h2);letter-spacing:-.03em}.hear h1{font-size:var(--h1);letter-spacing:-.038em;line-height:.96}.hear .tx{padding-block:48px}.hear .btn{margin-top:22px}
+.hear{background:var(--deep);color:#fff}.hear .wrap{display:grid;grid-template-columns:400px minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hear img{align-self:stretch;width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:30% 18%}.hear .q{color:var(--deepsoft)}.hear :is(h1,h2){margin:8px 0 12px;font-size:var(--h2);letter-spacing:-.03em}.hear h1{font-size:var(--h1);letter-spacing:-.038em;line-height:.96}.hear .tx{padding-block:48px}.hear .btn{margin-top:22px}
 .chs{padding-block:40px}.chs button{display:flex;gap:0;align-items:center;width:100%;min-height:48px;padding:0;border:0;border-top:1px solid var(--deepline);background:none;color:#fff;text-align:left}.chs button b{width:52px;flex:none;font-weight:400;color:var(--deepsoft)}.chs [aria-current]{color:var(--lime);font-weight:700}.chs [aria-current] b{color:var(--lime)}
 .hear :focus-visible{outline-color:var(--lime);outline-offset:1px}@media(hover:hover){.chs button:hover{text-decoration:underline;text-underline-offset:3px}}
+
+/* her picture fades across into the band, as the sunrise does in the sign up box */
+@media(min-width:701px){.hear img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 70%,transparent)}}
+@media(max-width:700px){.hear img{-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}}
 
 /* ---------------------------------------------------------------- 9. the lane map and the lane list (home, Linehaul Board, every lane page) */
 .map{position:relative}.map svg{--z:1;width:100%;height:auto;overflow:hidden}.map .land{fill:var(--land)}
