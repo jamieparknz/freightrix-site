@@ -117,12 +117,10 @@ $$('form[data-to]').forEach(f=>f.addEventListener('submit',async e=>{e.preventDe
   const d=Object.fromEntries(new FormData(f));if(f.dataset.kind){d.kind=f.dataset.kind;d.page=document.referrer||location.pathname}
   b.disabled=true;say(m,'Sending');const r=await post(f.dataset.to,d);b.disabled=false;say(m,r.ok?f.dataset.thanks:(r.error||'Something went wrong. Please try again.'),!!r.ok);if(r.ok)f.reset()}));
 
-/* ---- things that open in place: a fold, a short version of a story. What is open is put back when a reader returns */
-const fold=(b,box,on)=>{b.setAttribute('aria-expanded',on);box.hidden=!on};
+/* ---- things that open in place: a fold. What is open is put back when a reader returns */
 (()=>{const open=new Set(kept('open')||[]),note=()=>keep('open',[...open]);
   const at=()=>{let d;try{d=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch{}if(d&&d.tagName==='DETAILS')d.open=true};at();addEventListener('hashchange',at);
-  $$('main details').forEach((d,i)=>{const k='d'+i;if(open.has(k))d.open=true;d.addEventListener('toggle',()=>{d.open?open.add(k):open.delete(k);note()})});
-  $$('.gists button').forEach((b,i)=>{const k='g'+i,box=$('.gist',b.closest('li'));fold(b,box,open.has(k));b.addEventListener('click',()=>{const on=box.hidden;fold(b,box,on);on?open.add(k):open.delete(k);note()})})})();
+  $$('main details').forEach((d,i)=>{const k='d'+i;if(open.has(k))d.open=true;d.addEventListener('toggle',()=>{d.open?open.add(k):open.delete(k);note()})});})();
 
 /* ---- the billboard: the next story every seven seconds. It waits for a pointer or the keyboard on it and for a hidden tab. A reader can pause it
    or pick a story (WCAG 2.2.2), and the seven seconds start again after every change. It starts paused for a reader who asked for less motion */
