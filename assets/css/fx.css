@@ -66,7 +66,7 @@ html:not(.js) :is(.chs,#dpMode,.calc,#levycharts,#trip .give,.res .acts,[data-pl
 .ph.pic>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
 .ph.pic::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(10,16,32,0) 18%,rgba(10,16,32,.5) 52%,rgba(10,16,32,.9))}
 .ph.pic .lede,.ph.pic .meta,.ph.pic .by{color:#fff}.ph.pic .by{margin-top:14px;text-align:right;opacity:.92}.ph.pic .by a{color:inherit}
-@media(max-width:700px){.ph.pic{min-height:220px;padding:20px 18px 10px;border-radius:16px}.ph.pic .by{text-align:left}}
+@media(max-width:700px){.ph.pic{min-height:220px;padding:20px 18px 10px;border-radius:16px}.ph.pic::before{background:linear-gradient(rgba(10,16,32,.4),rgba(10,16,32,.78) 45%,rgba(10,16,32,.92))}.ph.pic .by{text-align:left}}
 @media print{.ph.pic{min-height:0;padding:0;background:none;color:inherit}.ph.pic>img,.ph.pic::before,.ph.pic .by{display:none}.ph.pic .lede,.ph.pic .meta{color:inherit}}
 .h3{font-size:var(--t4);line-height:1.15}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:36px 64px;align-items:start}
@@ -134,7 +134,7 @@ summary::-webkit-details-marker{display:none}summary h2,summary h3{font-size:inh
 /* About: our own photos in our navy, and figures falling through them (js/about.js). White line icons. Lime only where a figure lands and where a pillar begins */
 .ah{position:relative;display:flex;align-items:flex-end;min-height:min(620px,78vh);overflow:hidden;background:var(--night);isolation:isolate}.ah>img,.ah>canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%}.ah>img{object-fit:cover;object-position:70% 62%}
 .ah::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(11,19,36,0) 62%,var(--bg)),linear-gradient(90deg,rgba(10,16,32,.86),rgba(10,16,32,.5) 46%,rgba(10,16,32,0) 74%)}
-.ah>.wrap{padding-block:120px 56px}.ah h1{max-width:9.4em;font-size:var(--h1);letter-spacing:-.042em;line-height:.98}.ah .lede{margin-top:18px;font-size:var(--t4)}
+.ah>.wrap{padding-block:120px 56px}.ah h1{max-width:9.4em;font-size:var(--h1);letter-spacing:-.042em;line-height:.98}.ah .lede{margin-top:18px;font-size:var(--t4)}.ah .by{margin-top:18px;color:#fff;opacity:.9}.ah .by a{color:inherit}
 .ah .ic{position:absolute;right:max(20px,(100% - 1240px)/2);bottom:48px;border:1px solid var(--edge2);background:var(--night8)}
 .ab{padding-top:0}.mvv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;border:1px solid var(--line);border-radius:20px;background:var(--line);overflow:hidden}
 .mvv>div{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:500px;padding:230px 40px 40px;background:var(--night);isolation:isolate}.mvv img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}.mvv>div::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(10,16,32,0) 40px,rgba(10,16,32,.8) 225px,var(--night) 420px)}
